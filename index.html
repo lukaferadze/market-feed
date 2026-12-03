@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Market Feed</title>
+<style>
+:root{--bg:#f1f4f9;--p:#fff;--t:#0f172a;--m:#475569;--l:#e1e7f0;--a:#1d4ed8;--g:#15803d;--r:#b91c1c;--y:#b45309}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1220;--p:#121a2b;--t:#e6edf7;--m:#9fb0c8;--l:#24304a;--a:#7aa2ff;--g:#4cc38a;--r:#ff7a6b;--y:#f0b429}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+header{max-width:1500px;margin:0 auto;padding:20px 20px 8px}h1{margin:0;font-size:22px}.sub{color:var(--m);font-size:13px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.cp{min-height:40px;padding:0 14px;border:1px solid var(--l);background:var(--p);color:var(--m);border-radius:999px;font:600 13px inherit;font-family:inherit;cursor:pointer}
+.cp.on{background:var(--a);color:#fff;border-color:var(--a)}
+main{max-width:1500px;margin:0 auto;padding:12px 20px 40px;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:start}
+.col{background:var(--p);border:1px solid var(--l);border-radius:14px;padding:14px}
+.col h2{margin:0 0 10px;font-size:16px;padding-left:10px;border-left:4px solid var(--c)}.col h2 span{color:var(--m);font-weight:400;font-size:13px}
+.it{padding:12px 0;border-top:1px solid var(--l)}.it:first-of-type{border-top:0}
+.it b{display:block;font-size:15px;margin-bottom:4px}.it p{margin:0;white-space:pre-wrap;word-break:break-word;color:var(--t)}
+.mt{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px;color:var(--m);margin-top:6px}
+.mt a{color:var(--a);text-decoration:none}.src{font-weight:700;color:var(--c)}
+.empty{color:var(--m);padding:10px 0}
+</style></head><body>
+<header><h1>Market Feed</h1><div class="sub" id="up">Loading…</div><div class="bar" id="bar"></div></header>
+<main id="m"></main>
+<script>
+const SEC=[['geopolitical','Geopolitical news','#b91c1c'],['economic','Economic news','#1d4ed8'],['fundamental','Fundamental news','#b45309'],['crypto','Crypto news','#15803d']];
+const SRC=[['all','All sources'],['Ninja News','Ninja News'],['BRICS News','BRICS News'],['Cointelegraph','Cointelegraph']];
+let posts=[],src='all';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ago=t=>{const m=Math.round((Date.now()-new Date(t))/6e4);return m<1?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' d ago'};
+function draw(){
+  document.getElementById('bar').innerHTML=SRC.map(([k,n])=>`<button class="cp ${k==src?'on':''}" data-s="${k}">${n}</button>`).join('');
+  document.getElementById('m').innerHTML=SEC.map(([k,n,c])=>{
+    const L=posts.filter(p=>p.section==k&&(src=='all'||p.source==src));
+    return `<section class="col" style="--c:${c}"><h2>${n} <span>${L.length}</span></h2>`+(L.map(p=>`<article class="it"><b>${esc(p.title)}</b>${p.body?`<p>${esc(p.body)}</p>`:''}<div class="mt"><span class="src">${esc(p.source)}</span><span title="${new Date(p.time).toLocaleString()}">${ago(p.time)}</span><a href="${esc(p.url)}" target="_blank" rel="noopener">Open in Telegram ↗</a></div></article>`).join('')||'<div class="empty">No posts yet.</div>')+'</section>'}).join('');
+}
+async function load(){
+  try{const r=await fetch('posts.json?'+Date.now());posts=(await r.json()).posts||[];
+    document.getElementById('up').textContent=posts.length?'Latest post '+ago(posts[0].time)+' · refreshes every 5 minutes':'No posts yet. The first update runs within 15 minutes of setup.'}
+  catch(e){document.getElementById('up').textContent='Could not load posts.json'}
+  draw()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b){src=b.dataset.s;draw()}});
+load();setInterval(load,3e5);
+</script></body></html>
