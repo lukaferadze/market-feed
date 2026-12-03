@@ -1,0 +1,534 @@
+{
+ "posts": [
+  {
+   "id": "bricsnews/19961",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-03T13:02:05+00:00",
+   "url": "https://t.me/bricsnews/19961",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇸🇻🇭🇹 President Bukele says Salvadoran and Haitian forces have seized a power plant and Coast Guard headquarters in Haiti.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73704",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-03T12:48:51+00:00",
+   "url": "https://t.me/cointelegraph/73704",
+   "section": "crypto",
+   "title": "JUST IN: Cloudflare moves its deadline for full post-quantum cryptography adoption from 2029 to 2027.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "ninjanewstr/12365",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-03T12:16:52+00:00",
+   "url": "https://t.me/ninjanewstr/12365",
+   "section": "fundamental",
+   "title": "Cloudflare, kuantum sonrası güvenliğe tam geçiş için belirlediği hedef tarihi 2029’dan 2027’ye çekti.",
+   "body": "Şirket, bu karara gerekçe olarak yapay zekâ destekli kriptografik keşifleri ve ABD Ulusal Güvenlik Ajansı’nın (NSA) uyarısını gösterdi.\nCloudflare, RSA ve eliptik eğri kriptografisine dayanan sistemlerini kuantum saldırılarına dayanıklı alternatiflere taşıyacak."
+  },
+  {
+   "id": "cointelegraph/73703",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-03T12:12:17+00:00",
+   "url": "https://t.me/cointelegraph/73703",
+   "section": "crypto",
+   "title": "JUST IN: Bitcoin falls below $52,000.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/73701",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-03T12:00:29+00:00",
+   "url": "https://t.me/cointelegraph/73701",
+   "section": "crypto",
+   "title": "JUST IN: Circle partners with Kenya’s Nairobi Securities Exchange to explore USDC and Arc for cross-border investments and settlements.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/19960",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-03T11:14:00+00:00",
+   "url": "https://t.me/bricsnews/19960",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷🇨🇳 Iran uses Chinese satellite powered by AI trained on Nvidia $NVDA chips to attack US forces, CNBC reports.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/19959",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-03T10:23:50+00:00",
+   "url": "https://t.me/bricsnews/19959",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺🇫🇷🇬🇧 Russia claims French President Macron and British Prime Minister Burnham are planning a nuclear war against Russia.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73700",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-03T09:53:40+00:00",
+   "url": "https://t.me/cointelegraph/73700",
+   "section": "crypto",
+   "title": "JUST IN: Bitcoin falls below $53,000.",
+   "body": "Crypto liquidations hit $1.45 billion over the past 24 hours.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/73699",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-03T09:41:34+00:00",
+   "url": "https://t.me/cointelegraph/73699",
+   "section": "crypto",
+   "title": "JUST IN: Bitcoin drops below $55,000.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/19958",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-03T09:00:00+00:00",
+   "url": "https://t.me/bricsnews/19958",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷 Oil tanker explodes after hitting Iranian sea mine in the Strait of Hormuz.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73698",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-03T08:52:23+00:00",
+   "url": "https://t.me/cointelegraph/73698",
+   "section": "crypto",
+   "title": "Satoshi Nakamoto addressed Bitcoin’s cryptographic risks 16 years ago.",
+   "body": "In 2010, Satoshi outlined how Bitcoin could replace SHA-256 if compromised and how users could migrate to stronger digital signatures if existing ones gradually weakened.\nHow serious is the quantum threat to Bitcoin?\nRead more: https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/73697",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-03T07:43:36+00:00",
+   "url": "https://t.me/cointelegraph/73697",
+   "section": "crypto",
+   "title": "JUST IN: Solana developers are targeting March 31, 2027, to bring quantum-resistant asset security to mainnet.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "ninjanewstr/12364",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-03T07:01:35+00:00",
+   "url": "https://t.me/ninjanewstr/12364",
+   "section": "fundamental",
+   "title": "Türkiye Kasım Enflasyonunu açıkladı!",
+   "body": "Aylık enflasyon: Yüzde 1,11\nYıllık enflasyon: Yüzde 30,08"
+  },
+  {
+   "id": "bricsnews/19957",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-03T06:48:12+00:00",
+   "url": "https://t.me/bricsnews/19957",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇯🇵🇨🇳 Japan scrambles fighter jets after Chinese aircraft enters its airspace.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73695",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-03T06:47:11+00:00",
+   "url": "https://t.me/cointelegraph/73695",
+   "section": "crypto",
+   "title": "JUST IN: Cloudflare CEO Matthew Prince says his team was briefed on a \"big deal\" threat and urges an urgent move to post-quantum encryption.",
+   "body": "On which systems are affected, he said: \"Assume anything that uses RSA or Elliptic Curve cryptography.\"\nNews | Markets | YouTube"
+  },
+  {
+   "id": "ninjanewstr/12363",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-03T06:30:04+00:00",
+   "url": "https://t.me/ninjanewstr/12363",
+   "section": "crypto",
+   "title": "Günlük Haber Bülteni: Günaydınlar!",
+   "body": "💰 Kripto Paralar\nABD spot Bitcoin ETF'lerinden 10 işlem gününde 4,18 milyar dolar net çıkış yaşandı. Glassnode’a göre Bitcoin’in fiyatı, ETF yatırımcılarının tahmini ortalama alım maliyetinin %25 altında.\nABD Para Birimi Denetleme Ofisi (OCC), Trump ailesi destekli World Liberty Financial'ın stablecoin'i USD1'in 0,94 dolara kadar gerilemesinin ardından ihraççı şirketi incelemeyi planladığını açıkladı.\nBinance, hack saldırısının ardından dondurulan varlıkların bir bölümünü geri almaya başladığını açıkladı. Borsa, kripto saklama şirketi BitGo'dan da fon transferi yapıldığını belirtti.\nABD finansal piyasa düzenleyicisi FINRA, Alpaca'ya tokenlaştırılmış hisseleri saklama ve takas etme yetkisi verdi. Şirket, bu onayla dijital menkul kıymetleri geleneksel hisselerle aynı düzenlenmiş aracı kurum altyapısında işleyebilecek.\n🏦 Fed & Makro Gündem\nABD'de kasım ayı ADP özel sektör istihdamı 76 bin kişi artarak 80 binlik beklentinin altında kaldı. Ekim ayına ilişkin istihdam artışı 86 binden 67 bine revize edildi.\nFed'in 8–9 Aralık toplantısında 25 baz puan faiz artırması piyasalarda neredeyse tamamen fiyatlanıyor. CME FedWatch verilerine göre 50 baz puanlık artış olasılığı yaklaşık %8,5 seviyesinde bulunuyor.\n📈 ABD Borsaları / Şirket & AI Haberleri\nNvidia CEO'su Jensen Huang'ın ABD Kongresi'ndeki kapalı oturumunun ardından şirket üzerindeki siyasi baskı devam etti. Milletvekilleri, Huang'ın Çin istihbaratıyla bağlantılı olduğu öne sürülen bir kişiyle ilişkisine dair açıklamalarından ikna olmadıklarını belirtti. Huang'ın bugün Senato Bankacılık Komitesinde ifade vermesi bekleniyor.\n🌍 Jeopolitik / Siyasi Başlıklar\nİran, Hürmüz Boğazı'nda bir petrol tankerinin deniz mayınına çarparak alev aldığını açıkladı. İran Donanması, geminin kimlik ve navigasyon sistemlerini kapatarak yasaklı bölgeye girdiğini öne sürdü.\n📅 Bugün:\n10.00 — Türkiye TÜFE Enflasyonu (Kasım)\n16.30 — ABD Haftalık İşsizlik Maaşı Başvuruları\n📅 Yarın:\n16.30 — ABD Tarım Dışı İstihdam (Kasım)\n16.30 — ABD İşsizlik Oranı (Kasım)"
+  },
+  {
+   "id": "cointelegraph/73693",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-03T06:19:03+00:00",
+   "url": "https://t.me/cointelegraph/73693",
+   "section": "crypto",
+   "title": "NOW: Over $309M in long positions were liquidated within an hour as $BTC fell below $57K.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/73691",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-03T04:45:43+00:00",
+   "url": "https://t.me/cointelegraph/73691",
+   "section": "crypto",
+   "title": "TODAY: Telegram founder Pavel Durov introduces new Telegram News Feed feature.",
+   "body": "Premium users in most countries get access from today.\nOther announcements at Blockchain Life 2026 include AI translation in over 100 languages, a TON-based prediction market and native GRAM staking.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/19956",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-03T04:36:22+00:00",
+   "url": "https://t.me/bricsnews/19956",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇩 Indonesia discovers over $200 billion worth of rare earth reserves, President says.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73690",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-03T03:39:43+00:00",
+   "url": "https://t.me/cointelegraph/73690",
+   "section": "crypto",
+   "title": "HUGE: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issue a joint statement in support of US government guid…",
+   "body": "HUGE: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issue a joint statement in support of US government guidance that urges a fast move to post-quantum cryptography.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/19955",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-03T03:04:13+00:00",
+   "url": "https://t.me/bricsnews/19955",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸 US blocks World Bank and IMF leaders from attending G20 summit.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73689",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-03T02:29:36+00:00",
+   "url": "https://t.me/cointelegraph/73689",
+   "section": "crypto",
+   "title": "NOW: Vitalik Buterin says last week's cryptography announcements should have shared full results openly instead of vague hints.",
+   "body": "He warns the field is turning into a \"toxic social game.\"\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/73687",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-03T01:22:46+00:00",
+   "url": "https://t.me/cointelegraph/73687",
+   "section": "crypto",
+   "title": "JUST IN: OpenAI and SpaceX have reached a new agreement to bring OpenAI models, including Astra, to Build, the coding tool formerly known…",
+   "body": "JUST IN: OpenAI and SpaceX have reached a new agreement to bring OpenAI models, including Astra, to Build, the coding tool formerly known as Cursor.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/19954",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-03T00:18:43+00:00",
+   "url": "https://t.me/bricsnews/19954",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇳 United Nations warns of signs of famine in Sudan, Somalia and South Sudan.",
+   "body": "Famine is an extreme shortage of food across a region or country, causing widespread starvation, severe malnutrition and death.\n@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73686",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-03T00:07:11+00:00",
+   "url": "https://t.me/cointelegraph/73686",
+   "section": "crypto",
+   "title": "JUST IN: President Trump's top officials will meet Friday on executive options to index capital gains for inflation, per Washington Exami…",
+   "body": "JUST IN: President Trump's top officials will meet Friday on executive options to index capital gains for inflation, per Washington Examiner.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "ninjanewstr/12362",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-03T00:03:00+00:00",
+   "url": "https://t.me/ninjanewstr/12362",
+   "section": "fundamental",
+   "title": "Google’ın Gemini modeli, rakiplerin sıkı önlemleri sonrası Çin’de en çok hedeflenen distilasyon konusu oldu. $GOOGL",
+   "body": "Google DeepMind şüpheli hesapları engelliyor ve distilasyona karşı önlemler hazırlıyor. Çinli AI şirketleri Gemini’yi distile etmede sınırlı kazanımlar ve artan zorluklarla karşılaşıyor."
+  },
+  {
+   "id": "bricsnews/19953",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-02T23:34:50+00:00",
+   "url": "https://t.me/bricsnews/19953",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱🇺🇸🇮🇷 Israel pressures US to launch strikes on Iran.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/19952",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-02T23:10:10+00:00",
+   "url": "https://t.me/bricsnews/19952",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇸🇦 Explosions reported in Riyadh, Saudi Arabia.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/19951",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-02T21:47:05+00:00",
+   "url": "https://t.me/bricsnews/19951",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷🇺🇸 Iran is continuing efforts to assassinate US officials, according to intelligence reports sent daily to President Donald Tr…",
+   "body": "JUST IN: 🇮🇷🇺🇸 Iran is continuing efforts to assassinate US officials, according to intelligence reports sent daily to President Donald Trump's advisors.\n@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73684",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-02T20:40:01+00:00",
+   "url": "https://t.me/cointelegraph/73684",
+   "section": "crypto",
+   "title": "TODAY: President Trump urges Congress to approve a $1.5 trillion military budget, citing China’s alleged military spending of over $4 tri…",
+   "body": "TODAY: President Trump urges Congress to approve a $1.5 trillion military budget, citing China’s alleged military spending of over $4 trillion.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/19950",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-02T18:26:40+00:00",
+   "url": "https://t.me/bricsnews/19950",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇵🇰🇷🇺 Pakistan Prime Minister Sharif says Russia has \"infinite economic potential\" in energy, agriculture, AI and technology.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/19949",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-02T16:24:44+00:00",
+   "url": "https://t.me/bricsnews/19949",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷🇺🇸 Iranian leaders pledge to break through US naval blockade.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/19948",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-02T13:09:22+00:00",
+   "url": "https://t.me/bricsnews/19948",
+   "section": "geopolitical",
+   "title": "JUST IN: LNG tanker struck by unknown projectile in Strait of Hormuz.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/19946",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-02T11:10:53+00:00",
+   "url": "https://t.me/bricsnews/19946",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇬🇧 NATO tells UK to prepare for war by 2030.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/19945",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-02T10:49:16+00:00",
+   "url": "https://t.me/bricsnews/19945",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱 Pope Leo condemns Israeli settler attacks on churches in the West Bank as racist and anti-Christian.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/19944",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-02T08:48:47+00:00",
+   "url": "https://t.me/bricsnews/19944",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇦🇪🇸🇩 UAE withdraws from Quad, the four-nation group working to secure ceasefire in Sudan involving US, Saudi Arabia and Egypt.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/19942",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-02T08:04:28+00:00",
+   "url": "https://t.me/bricsnews/19942",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇦 President Zelensky says Ukraine will always be grateful to Warren Buffett following news of his death.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12361",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-02T06:39:00+00:00",
+   "url": "https://t.me/ninjanewstr/12361",
+   "section": "crypto",
+   "title": "Günlük Haber Bülteni: Günaydınlar!",
+   "body": "💰 Kripto Paralar\nBitcoin, kasım ayındaki sert düşüşün ardından salı günü 61.000 doların üzerine yükseldi.\nFidelity, Hyperliquid'in HYPE tokenı için Fidelity Hyperliquid Fund adlı bir fon kuruluşu kaydı yaptırdığını doğruladı. Delaware'de 19 Kasım'da gerçekleştirilen kayıt, olası bir ETF başvurusunun ilk adımlarından biri olabilir.\nABD'de Demokrat Temsilciler Steven Horsford ve Josh Gottheimer, CLARITY Act'in 2027'de yeniden gündeme getirilebileceğini açıkladı. Gottheimer, iki parti arasında anlaşma sağlanabileceğini söyledi.\nWorld Liberty Financial, Dolomite platformunda WLFI teminatıyla aldığı kredinin kalan borcunu kapattı. Proje, yaklaşık 20 milyon dolarlık ETH satışının ardından teminat olarak tuttuğu WLFI tokenlarını geri çekti.\n🏦 Fed & Makro Gündem\nTürkiye ekonomisi üçüncü çeyrekte yıllık %3 büyüyerek %2,7'lik beklentiyi aştı. Ekonomi, bir önceki çeyreğe göre %0,6 büyüdü. Büyümeyi tarım ve hizmet sektörleri destekledi.\nFed'in gelecek haftaki toplantısında faiz artıracağı beklentisi güçlü kalmaya devam ediyor. Piyasalar 25 baz puanlık artışı büyük ölçüde fiyatlıyor. Cuma günü açıklanacak tarım dışı istihdam verisi, karar öncesindeki son önemli iş gücü göstergesi olacak.\n📈 ABD Borsaları / Şirket & AI Haberleri\nBitcoin madencilik şirketi Hut 8, bir yapay zekâ geliştiricisiyle 7,2 milyar dolarlık veri merkezi kiralama anlaşması imzaladı. Anlaşma 18 yılı kapsıyor.\nAnthropic, kuantum sonrası şifreleme sistemlerine ilişkin araştırmasının sonuçlarını yayımladı. Claude'un yardımıyla geliştirilen teorik kuantum algoritmasının bazı matematik problemlerinde iyileştirme sağladığı açıklandı.\nBağımsız kriptografi uzmanlarından oluşan CIRG, mevcut şifreleme standartlarını kırabilecek pratik bir tehdit bulunmadığını belirtti.\n🌍 Jeopolitik / Siyasi Başlıklar\nTrump, ABD'nin İran'la yeni bir anlaşma değil, savaşın kalıcı biçimde sona ermesini istediğini söyledi. Açıklama, Hürmüz Boğazı'ndaki saldırıların devam ettiği bir dönemde geldi. Taraflar arasında deniz ablukasını ve gemi geçişlerini düzenleyecek yeni bir anlaşma açıklanmadı.\n📅 Bugün:\n16.15 — ABD ADP Özel Sektör İstihdam Verisi (Kasım)\n📅 Yarın:\n10.00 — Türkiye TÜFE Enflasyonu (Kasım)"
+  },
+  {
+   "id": "ninjanewstr/12360",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-02T02:27:54+00:00",
+   "url": "https://t.me/ninjanewstr/12360",
+   "section": "fundamental",
+   "title": "Rep. Khanna, Huang’ın Ticaret Bakanlığı’ndan izin aldığını söyledi. $NVDA",
+   "body": ""
+  },
+  {
+   "id": "ninjanewstr/12359",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-02T02:04:12+00:00",
+   "url": "https://t.me/ninjanewstr/12359",
+   "section": "fundamental",
+   "title": "MOOLENAAR: Huang, Trump ile çeyrek başına bir ya da iki kez konuştuğunu söyledi. $NVDA",
+   "body": "MOOLENAAR: Huang, Başkan ile mesajlaşmadığını söyledi. $NVDA\nMOOLENAAR: Huang, karar vericinin sık sık Teter olduğunu söyledi. $NVDA"
+  },
+  {
+   "id": "ninjanewstr/12358",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-02T01:52:01+00:00",
+   "url": "https://t.me/ninjanewstr/12358",
+   "section": "fundamental",
+   "title": "ABD Temsilciler Meclisi’nin Nvidia CEO’su Huang ile yaptığı sorgu yaklaşık 12 saat sonra sona erdi. $NVDA",
+   "body": "Rep. Khanna, Huang’ın Blackwell çiplerinin Çin’e ulaşıp ulaşmadığını bilmediğini söyledi. $NVDA\nRep. Mast, Huang’ın en sık kullandığı ifadenin “Hatırlamıyorum” olduğunu belirtti. $NVDA"
+  },
+  {
+   "id": "ninjanewstr/12357",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-02T01:26:08+00:00",
+   "url": "https://t.me/ninjanewstr/12357",
+   "section": "fundamental",
+   "title": "Lutnick, Beyaz Saray talimatının ardından Kongre’de ifade vereceğini söyledi.",
+   "body": ""
+  },
+  {
+   "id": "ninjanewstr/12356",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-01T23:01:12+00:00",
+   "url": "https://t.me/ninjanewstr/12356",
+   "section": "fundamental",
+   "title": "Berkshire Hathaway, onursal başkanı Warren E. Buffett’in vefatını duyurdu.",
+   "body": "$BRK.B."
+  },
+  {
+   "id": "ninjanewstr/12355",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-01T21:05:54+00:00",
+   "url": "https://t.me/ninjanewstr/12355",
+   "section": "fundamental",
+   "title": "MongoDB’nin 3Ç geliri $781.7M oldu, beklenti $761.7M idi. $MDB.",
+   "body": "3Ç EPS 74¢ olarak açıklandı; geçen yıl hisse başına 2.0¢ zarardı. $MDB.\nŞirket, Atlas ve EA gücü nedeniyle tam yıl FY2027 beklentisini yükseltti. $MDB."
+  },
+  {
+   "id": "ninjanewstr/12354",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-01T21:05:36+00:00",
+   "url": "https://t.me/ninjanewstr/12354",
+   "section": "fundamental",
+   "title": "Marvell Technology'nin 3Ç net geliri $3.16B oldu, tahminlerle uyumlu geldi. $MRVL.",
+   "body": "3Ç düzeltilmiş EPS'i $1.11 ile beklentiyi karşıladı. $MRVL."
+  },
+  {
+   "id": "ninjanewstr/12353",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-01T21:01:20+00:00",
+   "url": "https://t.me/ninjanewstr/12353",
+   "section": "fundamental",
+   "title": "Okta'nın 3Ç düzeltilmiş EPS'i $1.04 oldu, beklenti 94¢ idi. $OKTA.",
+   "body": "3Ç geliri $834M ile $815.8M beklentisini aştı. $OKTA.\nŞirket, FY düzeltilmiş EPS beklentisini $3.98-$4 ve 4Ç beklentisini 97¢-99¢ olarak açıkladı. $OKTA."
+  },
+  {
+   "id": "ninjanewstr/12351",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-01T14:01:23+00:00",
+   "url": "https://t.me/ninjanewstr/12351",
+   "section": "crypto",
+   "title": "Fidelity, Delaware’da Hyperliquid fonunu kayda geçirmek için başvurdu; bu, HYPE ETF başlatma yolunda ilk adım. $HYPE",
+   "body": ""
+  },
+  {
+   "id": "ninjanewstr/12350",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-01T06:46:25+00:00",
+   "url": "https://t.me/ninjanewstr/12350",
+   "section": "crypto",
+   "title": "Günlük Haber Bülteni: Günaydınlar!",
+   "body": "💰 Kripto Paralar\nABD spot Bitcoin ETF’lerinde kasım ayı net çıkışları 5,40 milyar $'ı aştı.\nStrategy, geçen hafta 71,5 milyon dolar karşılığında 1.195 BTC satın aldı. Şirketin toplam Bitcoin varlığı 852.500 BTC'ye yükseldi.\nBitmine, geçen hafta 7.640 ETH daha satın alarak toplam varlığını 6,09 milyon ETH'ye yükseltti. Şirket, dolaşımdaki Ethereum arzının yaklaşık %4,98'ini elinde tutuyor.\nMSCI'ın Strategy'yi endekslerinden çıkarma kararı 30 Kasım seans kapanışında yürürlüğe girdi. Karar, MSCI endekslerini takip eden fonların MSTR pozisyonlarını azaltmasını gerektiriyor.\nTrump ailesinin desteklediği World Liberty Financial'ın WLFI tokenı, hafta sonundaki sert düşüşün ardından 0,013 dolarla yeni dip seviyesini gördü.\n🏦 Fed & Makro Gündem\nFed'in aralık toplantısında 25 baz puanlık faiz artışı yapması piyasalarda neredeyse tamamen fiyatlanıyor.\nABD tahvil faizleri, Wall Street'teki toparlanmanın etkisiyle pazartesi günü yükseldi. İki yıllık tahvil faizi gün içinde %4,77'ye ulaştı. 10 yıllık tahvil faizi ise yaklaşık %4,93 seviyesinde seyretti.\nCuma günü haftanın en önemlisi verisi olan istihdam verileri açıklanacak.\n🌍 Jeopolitik / Siyasi Başlıklar\nAssociated Press'e göre İsrail Başbakanı Binyamin Netanyahu, İran'a yeni saldırı düzenleme planından ABD'nin desteğini alamayınca vazgeçti. Netanyahu'nun saldırı için Washington'dan destek istediği belirtildi.\nPetrol fiyatları kasım ayında sert geriledi. Brent petrol yaklaşık %19, WTI ise %21 değer kaybetti.\n📅 Bugün:\n13.00 — Euro Bölgesi TÜFE Enflasyonu (Kasım, öncü)\n📅 Yarın:\n16.15 — ABD ADP Özel Sektör İstihdam Verisi (Kasım)"
+  },
+  {
+   "id": "ninjanewstr/12349",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-11-30T22:48:01+00:00",
+   "url": "https://t.me/ninjanewstr/12349",
+   "section": "fundamental",
+   "title": "CIRG:",
+   "body": "Anthropic'in kuantum saldırısı, mevcut kuantum sonrası şifreleme standartlarını kırabilecek seviyenin oldukça uzağında.\nAnthropic'in geliştirdiği kuantum saldırı algoritmasının yakın gelecekte daha da gelişmesini beklemek makul.\nAnthropic, yaygın olarak kullanılan kafes tabanlı şifreleme sistemlerine yönelik kuantum dışı saldırı yöntemlerinde herhangi bir ilerleme kaydedemedi."
+  },
+  {
+   "id": "ninjanewstr/12348",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-11-30T21:05:24+00:00",
+   "url": "https://t.me/ninjanewstr/12348",
+   "section": "fundamental",
+   "title": "Rubrik, 3Ç toplam geliri $461.5M açıkladı, beklenti $430.4M idi.",
+   "body": "3Ç abonelik ARR $1.78B oldu, beklenti $1.76B idi. $RBRK\n3Ç düzeltilmiş EPS 27C geldi; beklenti 8.2C idi. FY düzeltilmiş EPS beklentisini 70C-72C’ye yükseltti."
+  },
+  {
+   "id": "ninjanewstr/12347",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-11-30T20:52:14+00:00",
+   "url": "https://t.me/ninjanewstr/12347",
+   "section": "fundamental",
+   "title": "SpaceX, Teksas’taki dev veri merkezinde Bloom Energy sistemlerini kullanacak. $BE",
+   "body": ""
+  },
+  {
+   "id": "ninjanewstr/12346",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-11-30T18:48:32+00:00",
+   "url": "https://t.me/ninjanewstr/12346",
+   "section": "fundamental",
+   "title": "Lighter, ABD’deki kullanıcılar için mobil uygulamasını Apple App Store’da kullanıma sundu.",
+   "body": ""
+  },
+  {
+   "id": "ninjanewstr/12345",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-11-30T16:01:57+00:00",
+   "url": "https://t.me/ninjanewstr/12345",
+   "section": "fundamental",
+   "title": "Nvidia, yönetim kurulunda kapsamlı değişiklikleri değerlendiriyor. $NVDA",
+   "body": ""
+  }
+ ]
+}
