@@ -1,6 +1,36 @@
 {
  "posts": [
   {
+   "id": "bricsnews/19986",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-05T06:42:44+00:00",
+   "url": "https://t.me/bricsnews/19986",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺🇺🇸 Russia says US destructive actions in space are pushing the world closer to a \"point of no return.\"",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73747",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-05T01:09:01+00:00",
+   "url": "https://t.me/cointelegraph/73747",
+   "section": "crypto",
+   "title": "REKT: Over $3.65B in leveraged position were wiped out from the market in just 24 hours.",
+   "body": "$3.1B of those were longs.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/19984",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-05T00:21:09+00:00",
+   "url": "https://t.me/bricsnews/19984",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇰🇵 President Trump says he may meet North Korea's Supreme Leader Kim Jong Un soon.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "cointelegraph/73746",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
