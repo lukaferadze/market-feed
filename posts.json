@@ -1,6 +1,76 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20002",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-05T21:17:27+00:00",
+   "url": "https://t.me/bricsnews/20002",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱 Israel's Gadi Eisenkot plans to hold a parliamentary vote next week to remove Prime Minister Netanyahu from power.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73753",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-05T21:00:57+00:00",
+   "url": "https://t.me/cointelegraph/73753",
+   "section": "crypto",
+   "title": "WILD: $BTC is about to drop out of the top 20 list of assets ranked by market cap.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20001",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-05T19:57:45+00:00",
+   "url": "https://t.me/bricsnews/20001",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇬🇧🇨🇳 Head of United Kingdom's MI6 spy agency warns of \"catastrophic risks\" with AI and calls for emergency communication channel…",
+   "body": "JUST IN: 🇬🇧🇨🇳 Head of United Kingdom's MI6 spy agency warns of \"catastrophic risks\" with AI and calls for emergency communication channels with China.\n@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20000",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-05T19:16:24+00:00",
+   "url": "https://t.me/bricsnews/20000",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷🇺🇸 Iranian Navy commander threatens to sink US warships if they approach the Strait of Hormuz.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73752",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-05T18:02:57+00:00",
+   "url": "https://t.me/cointelegraph/73752",
+   "section": "crypto",
+   "title": "NEW: CZ says the next 1 billion crypto users will be machines, and every single one of them will need a wallet, via Eric Balchunas.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "ninjanewstr/12396",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-05T17:42:58+00:00",
+   "url": "https://t.me/ninjanewstr/12396",
+   "section": "fundamental",
+   "title": "Anthropic ve OpenAI, Kriptografik Zayıflıklar Hakkında Ortak Açıklama Yaptı: Halka Yönelik Acil Bir Tehdit Oluşturmuyor",
+   "body": "Anthropic ve OpenAI, ortak bir açıklamada, son aylarda araştırmacılarının henüz piyasaya sürülmemiş yapay zekâ modellerini test ederken interneti korumak için kullanılan bazı kriptografik yöntemlerin temelindeki matematikte zayıflıklar keşfettiğini belirtti. Bu zayıflıklar her zaman var olmuştu, ABD Ulusal Standartlar ve Teknoloji Enstitüsü’nün (NIST) kuantum sonrası kriptografi standartlarını etkilemiyor, halka yönelik acil bir tehdit oluşturmuyor ve Anthropic’in kafes kriptografisi üzerine yakın zamanda yayımladığı makalelerle ilgisi bulunmuyor.\nHer iki şirket de bulgularını ABD hükümetine bildirdi ve hükümetin kuantum sonrası kriptografiye geçişi hızlandırma çağrısını destekliyor."
+  },
+  {
+   "id": "cointelegraph/73751",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-05T17:00:42+00:00",
+   "url": "https://t.me/cointelegraph/73751",
+   "section": "crypto",
+   "title": "JUST IN: Willy Woo dumped 80% of his $BTC.",
+   "body": "He decides on the rest next week.\nNews | Markets | YouTube"
+  },
+  {
    "id": "bricsnews/19999",
    "channel": "bricsnews",
    "source": "BRICS News",
