@@ -1,6 +1,106 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20013",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-06T21:01:48+00:00",
+   "url": "https://t.me/bricsnews/20013",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇦🇺 Australia isolates man suspected of having the country's first Ebola case.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73764",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-06T20:31:08+00:00",
+   "url": "https://t.me/cointelegraph/73764",
+   "section": "crypto",
+   "title": "WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-q…",
+   "body": "WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-quantum attackers.\nTornado Cash users are told to calmly withdraw in the coming weeks, but who's waiting?\nNews | Markets | YouTube"
+  },
+  {
+   "id": "ninjanewstr/12397",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-06T19:52:53+00:00",
+   "url": "https://t.me/ninjanewstr/12397",
+   "section": "fundamental",
+   "title": "NSA baskısıyla Anthropic, OpenAI ve Google, hassas kriptografi çalışmalarını zaten durdurdu. $GOOGL",
+   "body": ""
+  },
+  {
+   "id": "bricsnews/20011",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-06T19:14:07+00:00",
+   "url": "https://t.me/bricsnews/20011",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱 Gadi Eisenkot successfully forms new Israeli government, paving the way to replace Benjamin Netanyahu as Prime Minister.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20009",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-06T18:36:06+00:00",
+   "url": "https://t.me/bricsnews/20009",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇾🇪🇸🇦 Yemeni Houthi drone strikes Saudi Arabia's Faisaliah Tower in Riyadh.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73762",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-06T18:34:08+00:00",
+   "url": "https://t.me/cointelegraph/73762",
+   "section": "crypto",
+   "title": "NEW: Nasdaq and NYSE Arca go 23/5 tonight, with overnight trading kicking off at 9pm ET.",
+   "body": "Crypto's been doing 24/7 for 17 years, but sure, welcome.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20008",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-06T17:45:34+00:00",
+   "url": "https://t.me/bricsnews/20008",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇷🇺 US-registered government plane lands in Moscow with no official visit announced.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20007",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-06T16:27:30+00:00",
+   "url": "https://t.me/bricsnews/20007",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇨🇳 SpaceX launches US spy satellites into orbit amid growing space threats from China.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73757",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-06T16:04:47+00:00",
+   "url": "https://t.me/cointelegraph/73757",
+   "section": "crypto",
+   "title": "JUST IN: Donald Trump says US rates are \"far too high\" and calls for a \"giant\" Fed rate cut, days before the Fed's Dec 8-9 meeting.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20006",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-06T15:25:09+00:00",
+   "url": "https://t.me/bricsnews/20006",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇷🇺 CIA Director says Russian President Putin was misled about conditions on the battlefield.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "cointelegraph/73756",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
