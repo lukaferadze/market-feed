@@ -1,6 +1,26 @@
 {
  "posts": [
   {
+   "id": "cointelegraph/73754",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-06T01:03:34+00:00",
+   "url": "https://t.me/cointelegraph/73754",
+   "section": "crypto",
+   "title": "UPDATE: There is now more $ETH exiting staking than there is entering.",
+   "body": "This hasn't happened since December 2025.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20003",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-06T00:38:48+00:00",
+   "url": "https://t.me/bricsnews/20003",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇮🇷 CIA says Iran's oil revenue will drop to zero by year-end.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "bricsnews/20002",
    "channel": "bricsnews",
    "source": "BRICS News",
