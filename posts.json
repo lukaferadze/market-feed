@@ -1,6 +1,106 @@
 {
  "posts": [
   {
+   "id": "ninjanewstr/12399",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-07T11:46:49+00:00",
+   "url": "https://t.me/ninjanewstr/12399",
+   "section": "fundamental",
+   "title": "Tesla, SpaceX'i satın almak için yürüttüğü görüşmeleri sonlandırdı. $TSLA",
+   "body": ""
+  },
+  {
+   "id": "bricsnews/20020",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-07T11:11:52+00:00",
+   "url": "https://t.me/bricsnews/20020",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇬🇧 British Air Force shoots down drone flying toward UK's largest warship.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73779",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-07T10:21:39+00:00",
+   "url": "https://t.me/cointelegraph/73779",
+   "section": "crypto",
+   "title": "JUST IN: The UK’s FCA and Bank of England target mid-2028 for a near-final regulatory framework for tokenized securities, with the full r…",
+   "body": "JUST IN: The UK’s FCA and Bank of England target mid-2028 for a near-final regulatory framework for tokenized securities, with the full regime expected to take effect in 2029.\nhttps://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/73777",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-07T08:31:52+00:00",
+   "url": "https://t.me/cointelegraph/73777",
+   "section": "crypto",
+   "title": "ETF FLOWS: Only XRP spot ETFs recorded net inflows last week, while BTC, ETH and SOL spot ETFs saw net outflows.",
+   "body": "BTC: -$1.80B\nETH: -$364.61M\nSOL: -$5.42M\nXRP: +$2.83M\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20019",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-07T07:31:30+00:00",
+   "url": "https://t.me/bricsnews/20019",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇩🇪🇺🇦🇷🇺 Germany to reportedly provide Ukraine with coordinates of targets to strike inside Russia.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12398",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-07T07:00:50+00:00",
+   "url": "https://t.me/ninjanewstr/12398",
+   "section": "crypto",
+   "title": "Haftalık Haber Bülteni: İyi haftalar!",
+   "body": "Geçen hafta piyasalarda:\nBitcoin hafta sonu 42.000 doların altını gördü.\nABD spot Bitcoin ETF'lerinden geçen hafta yaklaşık 1,8 milyar dolar net çıkış yaşandı.\nBitcoin geliştiricileri, kuantum bilgisayarların oluşturabileceği risklere karşı yeni imza yöntemlerine ilişkin çalışmaları hızlandırdı. Ocak 2027'ye kadar teknik önerilerin hazırlanması hedefleniyor.\nARK Invest, kripto şirketlerindeki sert satışların ardından Coinbase ve Circle hisselerinden yaklaşık 26 milyon dolarlık alım yaptı.\nBinance, kuantum sonrası güvenlik çalışmalarını desteklemek için en az 10 milyon dolarlık fon ayıracağını açıkladı. Şirket, Bitcoin varlıklarını açık anahtarları daha önce ifşa edilmemiş adreslere taşıma çalışmalarını da başlatıyor.\nWall Street Journal'a göre OpenAI, dördüncü çeyreğe ilişkin şirket içi gelir hedeflerinin gerisinde kalıyor. Haber, yapay zeka yatırımlarının kârlılığına ilişkin endişeleri artırdı.\nBu hafta Fed faiz kararı, ABD enflasyonu ve TCMB toplantısı takip edilecek.\nFed'in 9 Aralık toplantısında 25 baz puan faiz artırarak politika faizini %4–4,25 aralığına yükseltmesi bekleniyor. Zayıf istihdam verisinin ardından yatırımcılar 2027'deki ek faiz artırımlarına ilişkin beklentilerini azalttı.\nBu hafta ayrıca, Fed'in güncellenmiş ekonomik projeksiyonları ve faiz beklentilerini gösteren noktasal grafik açıklanacak. Piyasalar, Fed'in 2027 yılına ilişkin büyüme, enflasyon ve faiz tahminlerinde yapacağı değişiklikleri takip edecek.\n📅 Bugün:\nPiyasaları etkileyecek önemli makro veri bulunmuyor.\n📅 Yarın:\nFed'in iki günlük FOMC toplantısı başlayacak."
+  },
+  {
+   "id": "cointelegraph/73775",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-07T06:58:49+00:00",
+   "url": "https://t.me/cointelegraph/73775",
+   "section": "crypto",
+   "title": "LATEST: Elon Musk thinks Bitcoin has \"plenty of time\" to deal with the AI threat to its cryptography.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/73774",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-07T06:36:36+00:00",
+   "url": "https://t.me/cointelegraph/73774",
+   "section": "crypto",
+   "title": "UPDATE: Bitcoin holders had more than 12 million BTC underwater on Saturday, the most pain since 2019 and worse than the FTX bottom, per…",
+   "body": "UPDATE: Bitcoin holders had more than 12 million BTC underwater on Saturday, the most pain since 2019 and worse than the FTX bottom, per Glassnode.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/73772",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-07T05:47:23+00:00",
+   "url": "https://t.me/cointelegraph/73772",
+   "section": "crypto",
+   "title": "TODAY: Vitalik Buterin says Ethereum will speed up its shift to hash-based security after signs that elliptic curves like BN254 have been…",
+   "body": "TODAY: Vitalik Buterin says Ethereum will speed up its shift to hash-based security after signs that elliptic curves like BN254 have been significantly weakened.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20018",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-07T03:28:07+00:00",
+   "url": "https://t.me/bricsnews/20018",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇦 Ukrainian President Zelensky warns Russian President Putin will try to bring down the UK's financial system.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "cointelegraph/73770",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
