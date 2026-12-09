@@ -1,6 +1,116 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20053",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-09T11:19:07+00:00",
+   "url": "https://t.me/bricsnews/20053",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇳🇺🇸 China says it is \"gravely concerned\" by reports of CIA helping US AI companies with classified intelligence.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73835",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-09T10:05:59+00:00",
+   "url": "https://t.me/cointelegraph/73835",
+   "section": "crypto",
+   "title": "LATEST: CecuroAudit uses multi-agent AI to help DeFi teams detect and address smart contract vulnerabilities before their code becomes im…",
+   "body": "LATEST: CecuroAudit uses multi-agent AI to help DeFi teams detect and address smart contract vulnerabilities before their code becomes immutable.\nDecentralized perpetual futures exchange Plether used Cecuro to identify security flaws ahead of its planned Arbitrum One launch.\nhttps://cointelegraph.com/commissioned/how-cecuro-helps-defi-teams-secure-smart-contracts-before-launch\n[Brought to you by Cecuro]\nNews | Markets | YouTube"
+  },
+  {
+   "id": "ninjanewstr/12414",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-09T08:18:22+00:00",
+   "url": "https://t.me/ninjanewstr/12414",
+   "section": "fundamental",
+   "title": "BLOOMBERG: Cboe, tokenizasyon alanındaki fırsatları değerlendirmek üzere Ondo Finance ile iş birliği yapıyor.",
+   "body": ""
+  },
+  {
+   "id": "cointelegraph/73832",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-09T07:45:07+00:00",
+   "url": "https://t.me/cointelegraph/73832",
+   "section": "crypto",
+   "title": "ETF FLOWS: BTC spot ETFs saw net inflows on Dec. 8, while ETH, SOL and XRP spot ETFs saw net outflows.",
+   "body": "BTC: $418.13M\nETH: -$10.4M\nSOL: -$12.22M\nXRP: -$17.62M\nNews | Markets | YouTube"
+  },
+  {
+   "id": "ninjanewstr/12413",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-09T07:08:46+00:00",
+   "url": "https://t.me/ninjanewstr/12413",
+   "section": "economic",
+   "title": "Günlük Haber Bülteni: Günaydınlar!",
+   "body": "Piyasalar yeni güne Fed'in faiz kararı öncesindeki temkinli görünümle giriyor. Bugün Fed'in faiz kararı ve 2027 yılına ilişkin tahminleri takip edilecek.\n💰 Kripto Paralar\nABD Çalışma Bakanlığı, 401(k) emeklilik planlarına kripto paralar dahil alternatif varlıkların eklenmesini kolaylaştıran nihai düzenlemeyi yayımladı.\nAnthropic, Claude'un yaygın şifreleme sistemlerini kırmak için kullanılmasını yasakladı. Şirket, uygulamalara şifreleme eklenmesi veya mevcut güvenlik açıklarının düzeltilmesi gibi meşru çalışmaların kısıtlanmayacağını açıkladı.\nABD Menkul Kıymetler ve Borsa Komisyonu (SEC), kripto varlıklara yönelik aracı kurumların finansal sorumluluk kurallarında değişiklik teklif etti. Teklif, kripto varlıkların saklanması, müşteri varlıklarının korunması ve sermaye yeterliliğini kapsıyor.\nTether, Ethena Labs'e stratejik yatırım yapmayı planladığını açıkladı. Ethena, 2027'nin ilk çeyreğinde kurumsal müşterilere Bitcoin, Ethereum, tokenlaştırılmış altın ve seçili gerçek dünya varlıkları karşılığında USDT kredisi sunacak.\n🏦 Fed & Makro Gündem\nFed'in bugün 25 baz puanlık faiz artırımı yaparak politika faizini %4–4,25 aralığına yükseltmesi bekleniyor. Reuters anketine katılan 93 ekonomistin tamamı bu yönde tahminde bulundu.\nABD 10 yıllık tahvil faizi Fed kararı öncesinde %5'in hemen altına geriledi. Getiri yaklaşık %4,99 seviyesinde bulunurken dolar endeksi 104,69'a yükseldi.\n📈 ABD Borsaları / Şirket & AI Haberleri\nNvidia'nın ertelenen üçüncü çeyrek SEC raporunu bugün sunması gerekiyor. Şirket, finansal raporlama süreçlerindeki iç kontrol sorunları nedeniyle 10-Q dosyasını geciktirmişti. Jensen Huang'ın perşembe günü ABD Temsilciler Meclisi İstihbarat Komitesinde ifade vermesi bekleniyor.\nNvidia hisseleri son dört işlem gününde %16'dan fazla değer kaybetti.\n🌍 Jeopolitik / Siyasi Başlıklar\nABD Hazine Bakanlığı, İran'ın petrol ihracatına aracılık ettiği öne sürülen yeni bir deniz taşımacılığı ağına yaptırım uyguladı. Washington, ağın İran için milyonlarca dolarlık petrol sevkiyatı gerçekleştirdiğini belirtti.\nHazine Bakanı Scott Bessent, İran'a yönelik ekonomik baskının devam edeceğini açıkladı.\n📅 Bugün:\n22.00 — Fed Faiz Kararı (Aralık)\n22.00 — Fed Ekonomik Projeksiyonları ve Noktasal Grafik\n22.30 — Fed Başkanı Kevin Warsh'ın Basın Toplantısı\n📅 Yarın:\n14.00 — TCMB Faiz Kararı (Aralık)\n16.30 — ABD TÜFE Enflasyonu (Kasım)\n16.30 — ABD Çekirdek TÜFE Enflasyonu (Kasım)"
+  },
+  {
+   "id": "cointelegraph/73831",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-09T05:53:46+00:00",
+   "url": "https://t.me/cointelegraph/73831",
+   "section": "crypto",
+   "title": "LATEST: Ethereum Foundation enters \"war mode\" to make Ethereum post-quantum secure, and backs a Q1 2027 Mainnet launch for the Hegotá upg…",
+   "body": "LATEST: Ethereum Foundation enters \"war mode\" to make Ethereum post-quantum secure, and backs a Q1 2027 Mainnet launch for the Hegotá upgrade.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20052",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-09T05:37:30+00:00",
+   "url": "https://t.me/bricsnews/20052",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇻🇳🇺🇸 Vietnam says it has completed a trade deal with the US.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73829",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-09T04:42:32+00:00",
+   "url": "https://t.me/cointelegraph/73829",
+   "section": "crypto",
+   "title": "LATEST: Trump's family fortune fell more than $100 million on Tuesday to $6.1 billion, its lowest level this year, as the crypto selloff…",
+   "body": "LATEST: Trump's family fortune fell more than $100 million on Tuesday to $6.1 billion, its lowest level this year, as the crypto selloff hits their wealth, per Bloomberg.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20049",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-09T04:06:52+00:00",
+   "url": "https://t.me/bricsnews/20049",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇳 China unveils new low-cost attack drones that can be mass-produced at a rate of one every 15 minutes.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73826",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-09T03:04:48+00:00",
+   "url": "https://t.me/cointelegraph/73826",
+   "section": "crypto",
+   "title": "JUST IN: Arthur Hayes says Bitcoin likely bottomed at $41,000 and expects fears of AI cracking encryption to push the Fed to print more m…",
+   "body": "JUST IN: Arthur Hayes says Bitcoin likely bottomed at $41,000 and expects fears of AI cracking encryption to push the Fed to print more money.\nHe also calls Zcash $ZEC \"high beta Bitcoin.\"\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/73824",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-09T01:20:17+00:00",
+   "url": "https://t.me/cointelegraph/73824",
+   "section": "crypto",
+   "title": "NOW: President Trump calls on the Federal Reserve to cut rates and says the US should pay the lowest interest rate of any country in the…",
+   "body": "NOW: President Trump calls on the Federal Reserve to cut rates and says the US should pay the lowest interest rate of any country in the world.\n\"Every point of Interest costs 660 Billion Dollars.\"\nNews | Markets | YouTube"
+  },
+  {
    "id": "cointelegraph/73822",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -2209,96 +2319,6 @@
    "section": "geopolitical",
    "title": "JUST IN: LNG tanker struck by unknown projectile in Strait of Hormuz.",
    "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/19946",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-02T11:10:53+00:00",
-   "url": "https://t.me/bricsnews/19946",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇬🇧 NATO tells UK to prepare for war by 2030.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/19945",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-02T10:49:16+00:00",
-   "url": "https://t.me/bricsnews/19945",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇱 Pope Leo condemns Israeli settler attacks on churches in the West Bank as racist and anti-Christian.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/19944",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-02T08:48:47+00:00",
-   "url": "https://t.me/bricsnews/19944",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇦🇪🇸🇩 UAE withdraws from Quad, the four-nation group working to secure ceasefire in Sudan involving US, Saudi Arabia and Egypt.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/19942",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-02T08:04:28+00:00",
-   "url": "https://t.me/bricsnews/19942",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇦 President Zelensky says Ukraine will always be grateful to Warren Buffett following news of his death.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12361",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-02T06:39:00+00:00",
-   "url": "https://t.me/ninjanewstr/12361",
-   "section": "crypto",
-   "title": "Günlük Haber Bülteni: Günaydınlar!",
-   "body": "💰 Kripto Paralar\nBitcoin, kasım ayındaki sert düşüşün ardından salı günü 61.000 doların üzerine yükseldi.\nFidelity, Hyperliquid'in HYPE tokenı için Fidelity Hyperliquid Fund adlı bir fon kuruluşu kaydı yaptırdığını doğruladı. Delaware'de 19 Kasım'da gerçekleştirilen kayıt, olası bir ETF başvurusunun ilk adımlarından biri olabilir.\nABD'de Demokrat Temsilciler Steven Horsford ve Josh Gottheimer, CLARITY Act'in 2027'de yeniden gündeme getirilebileceğini açıkladı. Gottheimer, iki parti arasında anlaşma sağlanabileceğini söyledi.\nWorld Liberty Financial, Dolomite platformunda WLFI teminatıyla aldığı kredinin kalan borcunu kapattı. Proje, yaklaşık 20 milyon dolarlık ETH satışının ardından teminat olarak tuttuğu WLFI tokenlarını geri çekti.\n🏦 Fed & Makro Gündem\nTürkiye ekonomisi üçüncü çeyrekte yıllık %3 büyüyerek %2,7'lik beklentiyi aştı. Ekonomi, bir önceki çeyreğe göre %0,6 büyüdü. Büyümeyi tarım ve hizmet sektörleri destekledi.\nFed'in gelecek haftaki toplantısında faiz artıracağı beklentisi güçlü kalmaya devam ediyor. Piyasalar 25 baz puanlık artışı büyük ölçüde fiyatlıyor. Cuma günü açıklanacak tarım dışı istihdam verisi, karar öncesindeki son önemli iş gücü göstergesi olacak.\n📈 ABD Borsaları / Şirket & AI Haberleri\nBitcoin madencilik şirketi Hut 8, bir yapay zekâ geliştiricisiyle 7,2 milyar dolarlık veri merkezi kiralama anlaşması imzaladı. Anlaşma 18 yılı kapsıyor.\nAnthropic, kuantum sonrası şifreleme sistemlerine ilişkin araştırmasının sonuçlarını yayımladı. Claude'un yardımıyla geliştirilen teorik kuantum algoritmasının bazı matematik problemlerinde iyileştirme sağladığı açıklandı.\nBağımsız kriptografi uzmanlarından oluşan CIRG, mevcut şifreleme standartlarını kırabilecek pratik bir tehdit bulunmadığını belirtti.\n🌍 Jeopolitik / Siyasi Başlıklar\nTrump, ABD'nin İran'la yeni bir anlaşma değil, savaşın kalıcı biçimde sona ermesini istediğini söyledi. Açıklama, Hürmüz Boğazı'ndaki saldırıların devam ettiği bir dönemde geldi. Taraflar arasında deniz ablukasını ve gemi geçişlerini düzenleyecek yeni bir anlaşma açıklanmadı.\n📅 Bugün:\n16.15 — ABD ADP Özel Sektör İstihdam Verisi (Kasım)\n📅 Yarın:\n10.00 — Türkiye TÜFE Enflasyonu (Kasım)"
-  },
-  {
-   "id": "ninjanewstr/12360",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-02T02:27:54+00:00",
-   "url": "https://t.me/ninjanewstr/12360",
-   "section": "fundamental",
-   "title": "Rep. Khanna, Huang’ın Ticaret Bakanlığı’ndan izin aldığını söyledi. $NVDA",
-   "body": ""
-  },
-  {
-   "id": "ninjanewstr/12359",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-02T02:04:12+00:00",
-   "url": "https://t.me/ninjanewstr/12359",
-   "section": "fundamental",
-   "title": "MOOLENAAR: Huang, Trump ile çeyrek başına bir ya da iki kez konuştuğunu söyledi. $NVDA",
-   "body": "MOOLENAAR: Huang, Başkan ile mesajlaşmadığını söyledi. $NVDA\nMOOLENAAR: Huang, karar vericinin sık sık Teter olduğunu söyledi. $NVDA"
-  },
-  {
-   "id": "ninjanewstr/12358",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-02T01:52:01+00:00",
-   "url": "https://t.me/ninjanewstr/12358",
-   "section": "fundamental",
-   "title": "ABD Temsilciler Meclisi’nin Nvidia CEO’su Huang ile yaptığı sorgu yaklaşık 12 saat sonra sona erdi. $NVDA",
-   "body": "Rep. Khanna, Huang’ın Blackwell çiplerinin Çin’e ulaşıp ulaşmadığını bilmediğini söyledi. $NVDA\nRep. Mast, Huang’ın en sık kullandığı ifadenin “Hatırlamıyorum” olduğunu belirtti. $NVDA"
-  },
-  {
-   "id": "ninjanewstr/12357",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-02T01:26:08+00:00",
-   "url": "https://t.me/ninjanewstr/12357",
-   "section": "fundamental",
-   "title": "Lutnick, Beyaz Saray talimatının ardından Kongre’de ifade vereceğini söyledi.",
-   "body": ""
   }
  ]
 }
