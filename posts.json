@@ -1,6 +1,196 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20074",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-10T15:52:53+00:00",
+   "url": "https://t.me/bricsnews/20074",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱 Israeli Prime Minister Netanyahu officially vacates the Prime Minister's Office in Jerusalem.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73862",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-10T15:25:01+00:00",
+   "url": "https://t.me/cointelegraph/73862",
+   "section": "crypto",
+   "title": "JUST IN: Clear Street, a US clearing firm processing approximately $10 trillion annually, will use Avalanche to instantly settle trades o…",
+   "body": "JUST IN: Clear Street, a US clearing firm processing approximately $10 trillion annually, will use Avalanche to instantly settle trades on an upcoming NYSE-affiliated tokenized securities platform.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/73860",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-10T14:37:48+00:00",
+   "url": "https://t.me/cointelegraph/73860",
+   "section": "crypto",
+   "title": "JUST IN: President Trump says the US will extend its trade truce with China.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20073",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-10T14:27:54+00:00",
+   "url": "https://t.me/bricsnews/20073",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸 President Trump says reducing US military presence overseas would make America safer.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12434",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-10T13:33:18+00:00",
+   "url": "https://t.me/ninjanewstr/12434",
+   "section": "fundamental",
+   "title": "Nasdaq, Canton Network üzerinden tokenized hisse senetleri için ihraççı odaklı yeni bir venue başlatacak, hedef Q2 2027.",
+   "body": ""
+  },
+  {
+   "id": "cointelegraph/73859",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-10T13:31:59+00:00",
+   "url": "https://t.me/cointelegraph/73859",
+   "section": "crypto",
+   "title": "BREAKING: US inflation comes in at 3.7%, in line with expectations.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "ninjanewstr/12433",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-10T13:30:06+00:00",
+   "url": "https://t.me/ninjanewstr/12433",
+   "section": "economic",
+   "title": "ABD Ekim CPI yıllık %3,7 (Beklenti: %3,9)",
+   "body": "Çekirdek yıllık %2,9 (Beklenti: %2,8)"
+  },
+  {
+   "id": "cointelegraph/73857",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-10T13:16:03+00:00",
+   "url": "https://t.me/cointelegraph/73857",
+   "section": "crypto",
+   "title": "JUST IN: Coinbase expects 100% of Bitcoin stored on its platform to be quantum-resistant by Jan. 19, 2027.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/73855",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-10T11:54:03+00:00",
+   "url": "https://t.me/cointelegraph/73855",
+   "section": "crypto",
+   "title": "ETF FLOWS: BTC and ETH spot ETFs saw net inflows on Dec. 8, while SOL spot ETFs recorded net outflows.",
+   "body": "BTC: $177.11M\nETH: $6.14M\nSOL: -$9.39M\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20072",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-10T11:20:31+00:00",
+   "url": "https://t.me/bricsnews/20072",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺🇺🇸 President Putin says the US wants to improve relations with Russia.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12432",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-10T11:00:16+00:00",
+   "url": "https://t.me/ninjanewstr/12432",
+   "section": "fundamental",
+   "title": "Türkiye Bir Hafta Vadeli Repo Faiz Oranı (Aralık) %36 olarak açıklandı.",
+   "body": "TCMB politika faizini %36 seviyesinde sabit tuttu.\nÖnceki: %36"
+  },
+  {
+   "id": "bricsnews/20071",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-10T10:42:31+00:00",
+   "url": "https://t.me/bricsnews/20071",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱🇮🇷 Israel's Mossad reportedly planned to involve Iranian Kurds in an operation against Tehran.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20070",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-10T10:16:28+00:00",
+   "url": "https://t.me/bricsnews/20070",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺🇬🇧 Russian President Putin says former UK Prime Minister Boris Johnson blocked a peace deal with Ukraine in 2022.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20068",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-10T09:40:22+00:00",
+   "url": "https://t.me/bricsnews/20068",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺 President Putin says Russia's nuclear arsenal is several times larger than NATO's combined arsenal.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12431",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-10T07:30:03+00:00",
+   "url": "https://t.me/ninjanewstr/12431",
+   "section": "crypto",
+   "title": "Günlük Haber Bülteni: Günaydınlar!",
+   "body": "Piyasalar yeni güne Fed'in faiz artırımı ve sert mesajlarının ardından temkinli giriyor. Gözler bugün açıklanacak ABD enflasyon verisinde.\n💰 Kripto Paralar\nCoin365 verilerine göre ABD spot Bitcoin ETF'lerine çarşamba günü net 177,1 milyon dolarlık giriş oldu. Fidelity'nin FBTC fonu 130,1 milyon dolarla girişlere öncülük etti. Spot Ethereum ETF'lerine ise 6,1 milyon dolar girdi.\nGoogle Quantum AI ve İsveç'teki KTH araştırmacıları, gelecekteki kuantum bilgisayar ağlarının bir Bitcoin özel anahtarını 21 saniyede çözebileceğini hesapladı. CoinDesk'e göre bu saldırı için gereken donanım bugün mevcut değil. Saldırı gerçek bir Bitcoin anahtarı üzerinde de gösterilmedi.\nBitcoin, rapor sonrası çarşamba günü 51 bin dolara yaklaştı, ancak Fed kararının ardından bir saat içinde %3 düşüşle 49.400 dolara geriledi. The Block'a göre Ether de %3 kayıpla 1.470 dolara indi. Bitcoin perşembe sabahı Asya seansında 49 bin doların hemen altında işlem gördü.\n🏦 Fed & Makro Gündem\nFed, politika faizini oybirliğiyle 25 baz puan artırarak %4,00-4,25 aralığına çıkardı. Medyan projeksiyon, politika faizinin 2027 sonunda %4,6'ya yükselmesini öngörüyor. The Block'a göre bir katılımcı dışında tüm üyeler 2027'de iki ila üç artırım daha bekliyor.\nFed Başkanı Warsh, projeksiyonlarda PCE enflasyonunun bu yıl %3,7, gelecek yıl %2,4 olarak öngörüldüğünü söyledi. ABD Hazinesi verilerine göre 10 yıllık tahvil faizi çarşamba günü %4,92'ye, 2 yıllık faiz %4,78'e geriledi.\n📈 ABD Borsaları / Şirket & AI Haberleri\nWall Street, Fed kararı sonrası dalgalı seyrin ardından yatay kapandı. S&P 500 %0,01 artışla 7.258,07 puandan, Nasdaq %0,16 yükselişle 24.063,38 puandan kapattı. Dow Jones %0,01 düşüşle 50.735,17 puana indi. Micron %11 yükselirken Microsoft yaklaşık %4 geriledi.\nBroadcom, dördüncü çeyrekte gelirini yıllık %97 artırarak 35,4 milyar dolara çıkardı. Şirket ilk çeyrek için 38,7 milyar dolar gelir öngördü, hisse kapanış sonrası %2,85 yükseldi. Adobe ise beklentileri aşmasına rağmen zayıf 2027 öngörüsüyle kapanış sonrası %6,5'ten fazla düştü.\nNvidia destekli Nscale, finansman gecikmeleri nedeniyle Batı Virginia'daki Monarch Compute veri merkezi inşaatını geçici olarak durduruyor. Reuters'a göre şirket, finansmanın 2027'nin ilk çeyreğinde tamamlanmasını bekliyor. Nasdaq vadelileri haberin ardından perşembe sabahı %1 geriledi.\n🥇 Altın & Gümüş\nOns altın çarşamba günü %1,97 yükselişle 3.833 dolardan kapattı. Gümüş %4,24 artışla 47 dolara çıktı.\n🌍 Jeopolitik / Siyasi Başlıklar\nABD, Ukrayna, Avrupa ülkeleri, NATO ve AB temsilcileri savaşın sona erdirilmesi ve savaş sonrası güvenlik sistemi için yeni bir görüşme turu yaptı. ABD özel temsilcisi Witkoff, Ukrayna'nın güvenlik garantilerinde Avrupa'nın öncü rol üstlenmesi gerektiğini söyledi. Görüşmeler Brüksel'de askerî düzeyde sürecek.\n📅 Bugün Takvimde Öne Çıkanlar (Perşembe, 10 Aralık)\n🇹🇷 14:00 — TCMB faiz kararı\n🇺🇸 16:30 — ABD TÜFE (kasım), beklenti yıllık %3,7, çekirdek %2,9\n🇺🇸 16:30 — ABD haftalık işsizlik maaşı başvuruları\n⏭️ Yarın Takvimde Öne Çıkanlar (Cuma, 11 Aralık)\nÖnemli bir ABD verisi bulunmuyor."
+  },
+  {
+   "id": "bricsnews/20067",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-10T07:18:25+00:00",
+   "url": "https://t.me/bricsnews/20067",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇳🇪🇺🇨🇦 Indian Prime Minister Modi travels to Europe and Canada to secure major trade deals.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73853",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-10T05:10:54+00:00",
+   "url": "https://t.me/cointelegraph/73853",
+   "section": "crypto",
+   "title": "NEW: Digital euro accounts will be capped at around €3,000 per person, ECB President Christine Lagarde says, aiming to ease banks' fears…",
+   "body": "NEW: Digital euro accounts will be capped at around €3,000 per person, ECB President Christine Lagarde says, aiming to ease banks' fears that the currency could drain their deposits.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/73852",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-10T04:24:57+00:00",
+   "url": "https://t.me/cointelegraph/73852",
+   "section": "crypto",
+   "title": "TODAY: OpenAI says a typical ChatGPT query uses about 0.002 mL of water on-site, meaning one bottle of water covers roughly 250,000 queri…",
+   "body": "TODAY: OpenAI says a typical ChatGPT query uses about 0.002 mL of water on-site, meaning one bottle of water covers roughly 250,000 queries and a single shower about 30 million.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/73850",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-10T03:01:24+00:00",
+   "url": "https://t.me/cointelegraph/73850",
+   "section": "crypto",
+   "title": "NOW: Vitalik Buterin says Ethereum should push beyond 128-bit security to harden its hardest-to-change parts, like the block structure an…",
+   "body": "NOW: Vitalik Buterin says Ethereum should push beyond 128-bit security to harden its hardest-to-change parts, like the block structure and state tree.\nHe's proposing the execution and consensus layers upgrade to SHA3-384, part of a big round of changes he wants finalized in 2027-2028.\nNews | Markets | YouTube"
+  },
+  {
    "id": "cointelegraph/73848",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -2269,286 +2459,6 @@
    "section": "crypto",
    "title": "JUST IN: President Trump criticized Senator Elizabeth Warren over her questioning of Nvidia CEO Jensen Huang at a Senate Banking Committe…",
    "body": "JUST IN: President Trump criticized Senator Elizabeth Warren over her questioning of Nvidia CEO Jensen Huang at a Senate Banking Committee hearing.\nTrump called Huang the “Babe Ruth” of the chip industry.\nHe urged Congress to end its investigation if no significant findings emerge, allowing Nvidia to maintain its technological lead over China.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/19962",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-03T16:14:56+00:00",
-   "url": "https://t.me/bricsnews/19962",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸 US expects AI to accelerate hypersonic weapons production.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12370",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-03T15:53:02+00:00",
-   "url": "https://t.me/ninjanewstr/12370",
-   "section": "fundamental",
-   "title": "Trump yönetimi, prediction markets için tüketici koruma düzenlemeleri önermeye hazırlanıyor.",
-   "body": "Düzenlemeler, bu piyasaları spor bahis sitelerine daha çok benzetebilir."
-  },
-  {
-   "id": "ninjanewstr/12369",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-03T15:24:26+00:00",
-   "url": "https://t.me/ninjanewstr/12369",
-   "section": "fundamental",
-   "title": "Jensen Huang: Hayatımda kişisel hatalar yaptım...",
-   "body": "Alice Huang'a hiçbir zaman hassas veya gizli bilgi vermedim. Onun Çinli bir casus olduğuna inanmıyordum.\n- Küresel yapay zekâ ekosisteminin ABD teknolojilerine dayanması halinde en büyük faydayı ABD sağlayacaktır.\n- En gelişmiş çiplere erişimde öncelik ABD’ye verilmelidir.\n- İhracat kurallarına uyum, ulusal güvenlik açısından kritik öneme sahiptir.\n- Nvidia, ticaret düzenlemelerine uyum sağlamak için yatırımlar yaptı.\n- Hiçbir şirket tek başına kaçakçılığı tamamen önleyemez.\n- Kaçakçılık, tek bir şirketin kontrol edemeyeceği kadar karmaşık bir sorundur."
-  },
-  {
-   "id": "ninjanewstr/12368",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-03T15:01:30+00:00",
-   "url": "https://t.me/ninjanewstr/12368",
-   "section": "fundamental",
-   "title": "NVIDIA CEO’su Jensen Huang’ın Senato’daki açık oturumu başladı. $NVDA",
-   "body": ""
-  },
-  {
-   "id": "ninjanewstr/12367",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-03T15:00:07+00:00",
-   "url": "https://t.me/ninjanewstr/12367",
-   "section": "crypto",
-   "title": "Binance, kriptografik bağımlılıklarını kapsamlı bir şekilde incelemeye aldığını açıkladı.",
-   "body": "Binance CEO’su Yi He de bugün yaptığı açıklamada, son gelişmelerin Bitcoin ve Ethereum için doğrudan bir tehdit oluşturmadığını ancak kuantum çağına hazırlık yapılması gerektiğini vurguladı."
-  },
-  {
-   "id": "ninjanewstr/12366",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-03T13:54:38+00:00",
-   "url": "https://t.me/ninjanewstr/12366",
-   "section": "crypto",
-   "title": "Warren, Bitcoin hakkında: “Kimseye endişelenmemesi gerektiğini söylemeyeceğim.”",
-   "body": ""
-  },
-  {
-   "id": "bricsnews/19961",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-03T13:02:05+00:00",
-   "url": "https://t.me/bricsnews/19961",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇸🇻🇭🇹 President Bukele says Salvadoran and Haitian forces have seized a power plant and Coast Guard headquarters in Haiti.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73704",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-03T12:48:51+00:00",
-   "url": "https://t.me/cointelegraph/73704",
-   "section": "crypto",
-   "title": "JUST IN: Cloudflare moves its deadline for full post-quantum cryptography adoption from 2029 to 2027.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "ninjanewstr/12365",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-03T12:16:52+00:00",
-   "url": "https://t.me/ninjanewstr/12365",
-   "section": "fundamental",
-   "title": "Cloudflare, kuantum sonrası güvenliğe tam geçiş için belirlediği hedef tarihi 2029’dan 2027’ye çekti.",
-   "body": "Şirket, bu karara gerekçe olarak yapay zekâ destekli kriptografik keşifleri ve ABD Ulusal Güvenlik Ajansı’nın (NSA) uyarısını gösterdi.\nCloudflare, RSA ve eliptik eğri kriptografisine dayanan sistemlerini kuantum saldırılarına dayanıklı alternatiflere taşıyacak."
-  },
-  {
-   "id": "cointelegraph/73703",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-03T12:12:17+00:00",
-   "url": "https://t.me/cointelegraph/73703",
-   "section": "crypto",
-   "title": "JUST IN: Bitcoin falls below $52,000.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73701",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-03T12:00:29+00:00",
-   "url": "https://t.me/cointelegraph/73701",
-   "section": "crypto",
-   "title": "JUST IN: Circle partners with Kenya’s Nairobi Securities Exchange to explore USDC and Arc for cross-border investments and settlements.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/19960",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-03T11:14:00+00:00",
-   "url": "https://t.me/bricsnews/19960",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇷🇨🇳 Iran uses Chinese satellite powered by AI trained on Nvidia $NVDA chips to attack US forces, CNBC reports.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/19959",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-03T10:23:50+00:00",
-   "url": "https://t.me/bricsnews/19959",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇺🇫🇷🇬🇧 Russia claims French President Macron and British Prime Minister Burnham are planning a nuclear war against Russia.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73700",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-03T09:53:40+00:00",
-   "url": "https://t.me/cointelegraph/73700",
-   "section": "crypto",
-   "title": "JUST IN: Bitcoin falls below $53,000.",
-   "body": "Crypto liquidations hit $1.45 billion over the past 24 hours.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73699",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-03T09:41:34+00:00",
-   "url": "https://t.me/cointelegraph/73699",
-   "section": "crypto",
-   "title": "JUST IN: Bitcoin drops below $55,000.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/19958",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-03T09:00:00+00:00",
-   "url": "https://t.me/bricsnews/19958",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇷 Oil tanker explodes after hitting Iranian sea mine in the Strait of Hormuz.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73698",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-03T08:52:23+00:00",
-   "url": "https://t.me/cointelegraph/73698",
-   "section": "crypto",
-   "title": "Satoshi Nakamoto addressed Bitcoin’s cryptographic risks 16 years ago.",
-   "body": "In 2010, Satoshi outlined how Bitcoin could replace SHA-256 if compromised and how users could migrate to stronger digital signatures if existing ones gradually weakened.\nHow serious is the quantum threat to Bitcoin?\nRead more: https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73697",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-03T07:43:36+00:00",
-   "url": "https://t.me/cointelegraph/73697",
-   "section": "crypto",
-   "title": "JUST IN: Solana developers are targeting March 31, 2027, to bring quantum-resistant asset security to mainnet.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "ninjanewstr/12364",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-03T07:01:35+00:00",
-   "url": "https://t.me/ninjanewstr/12364",
-   "section": "fundamental",
-   "title": "Türkiye Kasım Enflasyonunu açıkladı!",
-   "body": "Aylık enflasyon: Yüzde 1,11\nYıllık enflasyon: Yüzde 30,08"
-  },
-  {
-   "id": "bricsnews/19957",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-03T06:48:12+00:00",
-   "url": "https://t.me/bricsnews/19957",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇯🇵🇨🇳 Japan scrambles fighter jets after Chinese aircraft enters its airspace.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73695",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-03T06:47:11+00:00",
-   "url": "https://t.me/cointelegraph/73695",
-   "section": "crypto",
-   "title": "JUST IN: Cloudflare CEO Matthew Prince says his team was briefed on a \"big deal\" threat and urges an urgent move to post-quantum encryption.",
-   "body": "On which systems are affected, he said: \"Assume anything that uses RSA or Elliptic Curve cryptography.\"\nNews | Markets | YouTube"
-  },
-  {
-   "id": "ninjanewstr/12363",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-03T06:30:04+00:00",
-   "url": "https://t.me/ninjanewstr/12363",
-   "section": "crypto",
-   "title": "Günlük Haber Bülteni: Günaydınlar!",
-   "body": "💰 Kripto Paralar\nABD spot Bitcoin ETF'lerinden 10 işlem gününde 4,18 milyar dolar net çıkış yaşandı. Glassnode’a göre Bitcoin’in fiyatı, ETF yatırımcılarının tahmini ortalama alım maliyetinin %25 altında.\nABD Para Birimi Denetleme Ofisi (OCC), Trump ailesi destekli World Liberty Financial'ın stablecoin'i USD1'in 0,94 dolara kadar gerilemesinin ardından ihraççı şirketi incelemeyi planladığını açıkladı.\nBinance, hack saldırısının ardından dondurulan varlıkların bir bölümünü geri almaya başladığını açıkladı. Borsa, kripto saklama şirketi BitGo'dan da fon transferi yapıldığını belirtti.\nABD finansal piyasa düzenleyicisi FINRA, Alpaca'ya tokenlaştırılmış hisseleri saklama ve takas etme yetkisi verdi. Şirket, bu onayla dijital menkul kıymetleri geleneksel hisselerle aynı düzenlenmiş aracı kurum altyapısında işleyebilecek.\n🏦 Fed & Makro Gündem\nABD'de kasım ayı ADP özel sektör istihdamı 76 bin kişi artarak 80 binlik beklentinin altında kaldı. Ekim ayına ilişkin istihdam artışı 86 binden 67 bine revize edildi.\nFed'in 8–9 Aralık toplantısında 25 baz puan faiz artırması piyasalarda neredeyse tamamen fiyatlanıyor. CME FedWatch verilerine göre 50 baz puanlık artış olasılığı yaklaşık %8,5 seviyesinde bulunuyor.\n📈 ABD Borsaları / Şirket & AI Haberleri\nNvidia CEO'su Jensen Huang'ın ABD Kongresi'ndeki kapalı oturumunun ardından şirket üzerindeki siyasi baskı devam etti. Milletvekilleri, Huang'ın Çin istihbaratıyla bağlantılı olduğu öne sürülen bir kişiyle ilişkisine dair açıklamalarından ikna olmadıklarını belirtti. Huang'ın bugün Senato Bankacılık Komitesinde ifade vermesi bekleniyor.\n🌍 Jeopolitik / Siyasi Başlıklar\nİran, Hürmüz Boğazı'nda bir petrol tankerinin deniz mayınına çarparak alev aldığını açıkladı. İran Donanması, geminin kimlik ve navigasyon sistemlerini kapatarak yasaklı bölgeye girdiğini öne sürdü.\n📅 Bugün:\n10.00 — Türkiye TÜFE Enflasyonu (Kasım)\n16.30 — ABD Haftalık İşsizlik Maaşı Başvuruları\n📅 Yarın:\n16.30 — ABD Tarım Dışı İstihdam (Kasım)\n16.30 — ABD İşsizlik Oranı (Kasım)"
-  },
-  {
-   "id": "cointelegraph/73693",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-03T06:19:03+00:00",
-   "url": "https://t.me/cointelegraph/73693",
-   "section": "crypto",
-   "title": "NOW: Over $309M in long positions were liquidated within an hour as $BTC fell below $57K.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73691",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-03T04:45:43+00:00",
-   "url": "https://t.me/cointelegraph/73691",
-   "section": "crypto",
-   "title": "TODAY: Telegram founder Pavel Durov introduces new Telegram News Feed feature.",
-   "body": "Premium users in most countries get access from today.\nOther announcements at Blockchain Life 2026 include AI translation in over 100 languages, a TON-based prediction market and native GRAM staking.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/19956",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-03T04:36:22+00:00",
-   "url": "https://t.me/bricsnews/19956",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇩 Indonesia discovers over $200 billion worth of rare earth reserves, President says.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73690",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-03T03:39:43+00:00",
-   "url": "https://t.me/cointelegraph/73690",
-   "section": "crypto",
-   "title": "HUGE: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issue a joint statement in support of US government guid…",
-   "body": "HUGE: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issue a joint statement in support of US government guidance that urges a fast move to post-quantum cryptography.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/19955",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-03T03:04:13+00:00",
-   "url": "https://t.me/bricsnews/19955",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸 US blocks World Bank and IMF leaders from attending G20 summit.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73689",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-03T02:29:36+00:00",
-   "url": "https://t.me/cointelegraph/73689",
-   "section": "crypto",
-   "title": "NOW: Vitalik Buterin says last week's cryptography announcements should have shared full results openly instead of vague hints.",
-   "body": "He warns the field is turning into a \"toxic social game.\"\nNews | Markets | YouTube"
   }
  ]
 }
