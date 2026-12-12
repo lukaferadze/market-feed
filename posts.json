@@ -1,6 +1,256 @@
 {
  "posts": [
   {
+   "id": "ninjanewstr/12445",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-12T01:00:53+00:00",
+   "url": "https://t.me/ninjanewstr/12445",
+   "section": "fundamental",
+   "title": "Anthropic, Nasdaq-100 endeksine dahil edildi. CoreWeave ise endeksten çıkarıldı. $ANT $CRWV",
+   "body": ""
+  },
+  {
+   "id": "bricsnews/20100",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-11T23:44:39+00:00",
+   "url": "https://t.me/bricsnews/20100",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇨🇺 US prepares plans for military action to replace Cuba's leadership.",
+   "body": "The plans are currently pending approval from President Trump.\n@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12444",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-11T23:31:40+00:00",
+   "url": "https://t.me/ninjanewstr/12444",
+   "section": "fundamental",
+   "title": "OpenAI dördüncü çeyrek iş geliri hedefinin yüzde 42 gerisinde kaldı. (WSJ)",
+   "body": ""
+  },
+  {
+   "id": "ninjanewstr/12443",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-11T23:31:00+00:00",
+   "url": "https://t.me/ninjanewstr/12443",
+   "section": "fundamental",
+   "title": "OpenAI'nin kilit müşterilerine yaptığı satışlar kasımda sert düştü. (WSJ)",
+   "body": ""
+  },
+  {
+   "id": "bricsnews/20099",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-11T23:23:11+00:00",
+   "url": "https://t.me/bricsnews/20099",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇸🇦 President Trump will reportedly block a multibillion-dollar nuclear energy deal with Saudi Arabia unless the kingdom normal…",
+   "body": "JUST IN: 🇺🇸🇸🇦 President Trump will reportedly block a multibillion-dollar nuclear energy deal with Saudi Arabia unless the kingdom normalizes relations with Israel.\n@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12442",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-11T22:02:37+00:00",
+   "url": "https://t.me/ninjanewstr/12442",
+   "section": "fundamental",
+   "title": "OpenAI, Anthropic'in başarılı halka arzının ardından 2027 başı için IPO planlıyor.",
+   "body": ""
+  },
+  {
+   "id": "bricsnews/20098",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-11T21:13:05+00:00",
+   "url": "https://t.me/bricsnews/20098",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸 Multiple casualties confirmed following shooting at Islamic Center in Milwaukee, Wisconsin during Friday prayer.",
+   "body": "The shooter had an AR and was wearing a bullet-proof vest & helmet.\nAn armed bystander returned fire, incapacitating the attacker.\n@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20097",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-11T20:59:31+00:00",
+   "url": "https://t.me/bricsnews/20097",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱 Benjamin Netanyahu changes his X bio to \"the next Prime Minister of Israel.\"",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12441",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-11T19:26:16+00:00",
+   "url": "https://t.me/ninjanewstr/12441",
+   "section": "economic",
+   "title": "Fed Guvernörü Waller, kripto camiasının merkez kurumların dışında “güvensiz” bir sistem kurma hedefinin çoktan geride kaldığını belirtti.",
+   "body": ""
+  },
+  {
+   "id": "cointelegraph/73888",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-11T19:10:01+00:00",
+   "url": "https://t.me/cointelegraph/73888",
+   "section": "crypto",
+   "title": "JUST IN: OpenAI rolls out GPT-6.3 Astra with triple the usage limits for Plus, Pro and Business users, while keeping API pricing unchanged.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "ninjanewstr/12440",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-11T19:00:26+00:00",
+   "url": "https://t.me/ninjanewstr/12440",
+   "section": "fundamental",
+   "title": "OpenAI, GPT-6.3 Astra modelini duyurdu.",
+   "body": ""
+  },
+  {
+   "id": "cointelegraph/73886",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-11T17:55:01+00:00",
+   "url": "https://t.me/cointelegraph/73886",
+   "section": "crypto",
+   "title": "INSIGHT: Ki Young Ju says quantum-resistant Bitcoin could become the strongest bullish narrative of the next cycle, with tangible progres…",
+   "body": "INSIGHT: Ki Young Ju says quantum-resistant Bitcoin could become the strongest bullish narrative of the next cycle, with tangible progress expected in 2027.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20096",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-11T17:51:30+00:00",
+   "url": "https://t.me/bricsnews/20096",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇻🇪🇺🇸 Venezuela receives US Treasury assistance to repay nearly $3,000,000,000 in debt.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12439",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-11T17:31:14+00:00",
+   "url": "https://t.me/ninjanewstr/12439",
+   "section": "fundamental",
+   "title": "ABD Senatosu, hükümet kapanmasını önlemek için fonlama tasarısını ilerletti; tasarının Cuma günü geçmesi bekleniyor.",
+   "body": ""
+  },
+  {
+   "id": "cointelegraph/73885",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-11T17:15:01+00:00",
+   "url": "https://t.me/cointelegraph/73885",
+   "section": "crypto",
+   "title": "ALERT: Bill Gates predicts a sharp rise in cyberattacks in 2027, warning that AI-powered threats could become a weekly occurrence.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/73883",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-11T17:10:01+00:00",
+   "url": "https://t.me/cointelegraph/73883",
+   "section": "crypto",
+   "title": "NEW: Goldman Sachs is asking the SEC to withdraw registration for its proposed Bitcoin Premium Income ETF.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/73882",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-11T16:35:01+00:00",
+   "url": "https://t.me/cointelegraph/73882",
+   "section": "crypto",
+   "title": "JUST IN: Coinbase CEO Brian Armstrong says countries can grow their GDP by privatizing education and teaching young people how to build p…",
+   "body": "JUST IN: Coinbase CEO Brian Armstrong says countries can grow their GDP by privatizing education and teaching young people how to build products and start companies.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20094",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-11T16:20:10+00:00",
+   "url": "https://t.me/bricsnews/20094",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇳🇺🇸 Chinese President Xi accepts President Trump's invitation to attend the G20 Summit in Miami.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73880",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-11T15:20:01+00:00",
+   "url": "https://t.me/cointelegraph/73880",
+   "section": "crypto",
+   "title": "UPDATE: US lawmakers from both parties are seeking to question Trump administration officials over Nvidia chip export policies and the ha…",
+   "body": "UPDATE: US lawmakers from both parties are seeking to question Trump administration officials over Nvidia chip export policies and the handling of sensitive intelligence.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20093",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-11T13:31:53+00:00",
+   "url": "https://t.me/bricsnews/20093",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇺🇦 US closes its embassy in Kyiv, Ukraine over fears of a Russian airstrike.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12438",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-11T13:00:47+00:00",
+   "url": "https://t.me/ninjanewstr/12438",
+   "section": "crypto",
+   "title": "SEC, ABD’deki aracı kurumlarda tutulan Bitcoin’lerin iflas durumunda daha güçlü şekilde korunmasını sağlayacak yeni bir düzenleme önerdi.",
+   "body": ""
+  },
+  {
+   "id": "bricsnews/20092",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-11T11:12:19+00:00",
+   "url": "https://t.me/bricsnews/20092",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇮🇷 President Trump says he has no plans to make any major decisions on Iran before January.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73878",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-11T10:29:44+00:00",
+   "url": "https://t.me/cointelegraph/73878",
+   "section": "crypto",
+   "title": "ALERT: Ledger urges Bitcoin Taproot users who have sent BTC using Bitcoin app versions older than 2.6.0 to move their funds immediately d…",
+   "body": "ALERT: Ledger urges Bitcoin Taproot users who have sent BTC using Bitcoin app versions older than 2.6.0 to move their funds immediately due to potential security risks.\nRecovery phrases and other Bitcoin address types remain unaffected.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20091",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-11T09:44:39+00:00",
+   "url": "https://t.me/bricsnews/20091",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇳🇬 Nigeria confirms it has been hacked in major cybersecurity breach, leaking top world leaders' travel documents and passports.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73876",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-11T08:32:59+00:00",
+   "url": "https://t.me/cointelegraph/73876",
+   "section": "crypto",
+   "title": "ETF FLOWS: ETH and SOL spot ETFs saw net inflows on Dec. 8, while BTC spot ETFs recorded net outflows.",
+   "body": "BTC: -$41.05M\nETH: $19.04M\nSOL: $6.80M\nNews | Markets | YouTube"
+  },
+  {
    "id": "ninjanewstr/12437",
    "channel": "ninjanewstr",
    "source": "Ninja News",
@@ -2028,406 +2278,6 @@
    "url": "https://t.me/bricsnews/19986",
    "section": "geopolitical",
    "title": "JUST IN: 🇷🇺🇺🇸 Russia says US destructive actions in space are pushing the world closer to a \"point of no return.\"",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73747",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-05T01:09:01+00:00",
-   "url": "https://t.me/cointelegraph/73747",
-   "section": "crypto",
-   "title": "REKT: Over $3.65B in leveraged position were wiped out from the market in just 24 hours.",
-   "body": "$3.1B of those were longs.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/19984",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-05T00:21:09+00:00",
-   "url": "https://t.me/bricsnews/19984",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇰🇵 President Trump says he may meet North Korea's Supreme Leader Kim Jong Un soon.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73746",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-04T23:59:07+00:00",
-   "url": "https://t.me/cointelegraph/73746",
-   "section": "crypto",
-   "title": "JUST IN: Trump Media moved 575.5 $BTC in two hours as Bitcoin fell below $48K, with 150 BTC sent straight to a Binance deposit address.",
-   "body": "The other 425.5 BTC went to the same wallet that took 481.3 BTC from them a day earlier.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/19983",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-04T23:49:30+00:00",
-   "url": "https://t.me/bricsnews/19983",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇮🇷 US officials believe Iran responsible for shooting down US military F-16 fighter jet.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12393",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-04T23:29:23+00:00",
-   "url": "https://t.me/ninjanewstr/12393",
-   "section": "fundamental",
-   "title": "Trump, İran hakkında savaşın ikinci döneminin sonuna gelmeden sona ereceğini söyledi.",
-   "body": ""
-  },
-  {
-   "id": "ninjanewstr/12392",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-04T23:26:16+00:00",
-   "url": "https://t.me/ninjanewstr/12392",
-   "section": "crypto",
-   "title": "Trump, Huang’un milletvekillerinin ona sert davranmayı haklı bulmuş olabileceğini söyledi. $NVDA.",
-   "body": "Trump Media, Blockchain.com’dan aldığı $200 mln kredi için margin call aldı ve bunu karşılamak için $25 mln transfer etti. $DJT."
-  },
-  {
-   "id": "cointelegraph/73744",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-04T23:05:01+00:00",
-   "url": "https://t.me/cointelegraph/73744",
-   "section": "crypto",
-   "title": "NOW: $1.47 billion in crypto positions liquidated in the past hour.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/19981",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-04T23:04:36+00:00",
-   "url": "https://t.me/bricsnews/19981",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇮🇷 US military F-16 fighter jet crashes near Iran, pilot rescued by drone boat.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73742",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-04T22:57:02+00:00",
-   "url": "https://t.me/cointelegraph/73742",
-   "section": "crypto",
-   "title": "HUGE: Bitcoin plunges over 14% in 24 hours, hitting a low of $44,700.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "ninjanewstr/12390",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-04T22:14:44+00:00",
-   "url": "https://t.me/ninjanewstr/12390",
-   "section": "fundamental",
-   "title": "Strategy (MSTR) Cuma günü 64,40 dolardan kapandı ve haftalık düşüşü yaklaşık %20 oldu.",
-   "body": "Hisse, Şubat 2024'ten bu yana ilk kez 70 doların altında kapandı."
-  },
-  {
-   "id": "ninjanewstr/12389",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-04T21:56:10+00:00",
-   "url": "https://t.me/ninjanewstr/12389",
-   "section": "fundamental",
-   "title": "NVIDIA soruşturması, Puri’nin Super Micro yöneticisiyle ilişkisini de kapsıyor. $NVDA $SMCI",
-   "body": ""
-  },
-  {
-   "id": "ninjanewstr/12388",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-04T21:46:24+00:00",
-   "url": "https://t.me/ninjanewstr/12388",
-   "section": "fundamental",
-   "title": "NVIDIA, finansal raporlamaya ilişkin iç kontrollerinde önemli zayıflıklar tespit etti. $NVDA",
-   "body": "NVIDIA yönetim kurulu, CEO Huang’ı çıkar çatışması iddiasıyla inceliyor. $NVDA"
-  },
-  {
-   "id": "ninjanewstr/12387",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-04T20:31:10+00:00",
-   "url": "https://t.me/ninjanewstr/12387",
-   "section": "crypto",
-   "title": "Kuantum ve yapay zeka kaynaklı şifreleme endişeleri kripto para piyasasındaki satış baskısını artırırken Bitcoin 48 bin doların da altına…",
-   "body": "Kuantum ve yapay zeka kaynaklı şifreleme endişeleri kripto para piyasasındaki satış baskısını artırırken Bitcoin 48 bin doların da altına geriledi.\nSon 24 saatte 1,16 milyar dolarlık pozisyon likide edildi.\nToplam likidasyonların yaklaşık %45’i (515,9 milyon dolar) yalnızca son 4 saatte gerçekleşti."
-  },
-  {
-   "id": "ninjanewstr/12386",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-04T20:22:51+00:00",
-   "url": "https://t.me/ninjanewstr/12386",
-   "section": "fundamental",
-   "title": "ABD’li yetkililer, Çin destekli hackerları CIA ve FBI’a yönelik son ağ ihlalleriyle ilişkilendirdi.",
-   "body": "Saldırılarda Artex adlı gelişmiş bir AI hack aracı kullanıldı."
-  },
-  {
-   "id": "ninjanewstr/12385",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-04T20:18:53+00:00",
-   "url": "https://t.me/ninjanewstr/12385",
-   "section": "fundamental",
-   "title": "Fidelity Hyperliquid Fund, Nasdaq IPO için başvurdu; staking ödüllü HYPE token ETP için şartlar henüz belirlenmedi. $FIS • $PURR.",
-   "body": ""
-  },
-  {
-   "id": "ninjanewstr/12384",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-04T20:12:16+00:00",
-   "url": "https://t.me/ninjanewstr/12384",
-   "section": "fundamental",
-   "title": "Trump: Süper zekâ konusunda dikkatli olmak gerekiyor; 'fazla' süper olmamalı.",
-   "body": ""
-  },
-  {
-   "id": "ninjanewstr/12383",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-04T20:11:39+00:00",
-   "url": "https://t.me/ninjanewstr/12383",
-   "section": "fundamental",
-   "title": "Trump: Süper zeka konusunda dikkatli olmak gerekiyor, ‘çok’ süper olmamalı.",
-   "body": ""
-  },
-  {
-   "id": "ninjanewstr/12382",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-04T20:00:54+00:00",
-   "url": "https://t.me/ninjanewstr/12382",
-   "section": "fundamental",
-   "title": "Anthropic ve OpenAI sistemleri, Çinli devlet destekli hackerlara karşı savunmasız. $ANT.",
-   "body": "NSA, AI laboratuvarı yazılımlarının küresel şifreleme standartlarını tehlikeye atabileceği uyarısında bulundu."
-  },
-  {
-   "id": "bricsnews/19980",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-04T19:55:38+00:00",
-   "url": "https://t.me/bricsnews/19980",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇷🇬🇧🇺🇸 Iran asks UK to mediate peace agreement with US, Telegraph reports.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/19979",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-04T19:37:46+00:00",
-   "url": "https://t.me/bricsnews/19979",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇵🇰🇺🇸🇮🇷 Pakistan offers to host talks for US and Iran.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73741",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-04T18:49:22+00:00",
-   "url": "https://t.me/cointelegraph/73741",
-   "section": "crypto",
-   "title": "LATEST: Bitcoin falls to the 19th spot among the world’s largest assets with a market cap of $1.002 trillion.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73740",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-04T18:03:01+00:00",
-   "url": "https://t.me/cointelegraph/73740",
-   "section": "crypto",
-   "title": "BIG: Bitcoin falls below $50K for the first time in over two years.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73739",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-04T17:50:01+00:00",
-   "url": "https://t.me/cointelegraph/73739",
-   "section": "crypto",
-   "title": "ALERT: Binance warns that a vulnerability in outdated versions of Chrome on Android could expose users’ saved logins and passwords simply…",
-   "body": "ALERT: Binance warns that a vulnerability in outdated versions of Chrome on Android could expose users’ saved logins and passwords simply by opening a malicious webpage.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73737",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-04T17:45:01+00:00",
-   "url": "https://t.me/cointelegraph/73737",
-   "section": "crypto",
-   "title": "NEW: Tether CEO Paolo Ardoino opposes freezing Satoshi Nakamoto’s Bitcoin wallet, calling it “the prize of the quantum hackathon.”",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/19978",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-04T17:39:59+00:00",
-   "url": "https://t.me/bricsnews/19978",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇩🇪 Europe's largest Hanukkah menorah, standing 33 feet tall, is unveiled in Berlin, Germany.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12381",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-04T17:20:49+00:00",
-   "url": "https://t.me/ninjanewstr/12381",
-   "section": "fundamental",
-   "title": "Demokratlar, World Liberty Financial için OCC ve CFTC soruşturması çağrısı yaptı.",
-   "body": ""
-  },
-  {
-   "id": "cointelegraph/73735",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-04T16:26:01+00:00",
-   "url": "https://t.me/cointelegraph/73735",
-   "section": "crypto",
-   "title": "JUST IN: House Democrats are calling for an investigation into Trump-backed World Liberty Financial and a delay in its bank charter appro…",
-   "body": "JUST IN: House Democrats are calling for an investigation into Trump-backed World Liberty Financial and a delay in its bank charter approval following the $WLFI selloff and $USD1 depeg.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/19977",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-04T16:05:01+00:00",
-   "url": "https://t.me/bricsnews/19977",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇨🇳🇺🇸 New report reveals China is outspending the United States on military equipment.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73734",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-04T15:56:01+00:00",
-   "url": "https://t.me/cointelegraph/73734",
-   "section": "crypto",
-   "title": "LATEST: Nvidia repeatedly ignored warning signs that its customers had ties to China despite U.S.",
-   "body": "restrictions on advanced AI chip exports, according to The New York Times.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/19976",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-04T15:25:50+00:00",
-   "url": "https://t.me/bricsnews/19976",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇩🇪🇮🇱 Germany expected to approve over $1,000,000,000 in weapons exports to Israel by the end of 2026.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73733",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-04T15:00:00+00:00",
-   "url": "https://t.me/cointelegraph/73733",
-   "section": "crypto",
-   "title": "INSIGHT: “The world is facing the largest challenge to encryption since World War II,” says Franklin Crypto Head Chris Perkins at Proof o…",
-   "body": "INSIGHT: “The world is facing the largest challenge to encryption since World War II,” says Franklin Crypto Head Chris Perkins at Proof of Talk.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/19975",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-04T14:18:44+00:00",
-   "url": "https://t.me/bricsnews/19975",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇷🇺🇸 Iran says it is ready for talks with the United States.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73732",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-04T13:32:41+00:00",
-   "url": "https://t.me/cointelegraph/73732",
-   "section": "crypto",
-   "title": "BIG: U.S. nonfarm payrolls decline by 6,000 in November versus 90,000 expected.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/19974",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-04T13:28:30+00:00",
-   "url": "https://t.me/bricsnews/19974",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇮🇱🇮🇷 President Trump says new Israeli strikes on Iran would \"make sense\" after a new government is formed.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73730",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-04T13:15:18+00:00",
-   "url": "https://t.me/cointelegraph/73730",
-   "section": "crypto",
-   "title": "UPDATE: US authorities arrest and indict Christian Nieves, who allegedly stole over $4M from 30+ victims, per ZachXBT.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/19973",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-04T12:42:52+00:00",
-   "url": "https://t.me/bricsnews/19973",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇷🇺🇸 Iranian hackers claim to have breached US systems as peace talks falter.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/19971",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-04T11:37:26+00:00",
-   "url": "https://t.me/bricsnews/19971",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇨🇳 China grants Tesla $TSLA partial approval for its advanced driver assistance technology.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73728",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-04T10:36:31+00:00",
-   "url": "https://t.me/cointelegraph/73728",
-   "section": "crypto",
-   "title": "UPDATE: “There is no immediate risk to your bank account or cryptocurrency,” Elon Musk says amid AI security concerns.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "ninjanewstr/12380",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-04T10:34:46+00:00",
-   "url": "https://t.me/ninjanewstr/12380",
-   "section": "fundamental",
-   "title": "Elon Musk, Google’ın P-256 eliptik eğrisiyle ilgili son çalışmasının kripto paralar açısından acil bir risk oluşturmadığını açıkladı.",
-   "body": ""
-  },
-  {
-   "id": "bricsnews/19969",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-04T09:00:45+00:00",
-   "url": "https://t.me/bricsnews/19969",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇺 Major emergency declared at nuclear facility in Russia with at least 5 people dead.",
    "body": "@BRICSNews"
   }
  ]
