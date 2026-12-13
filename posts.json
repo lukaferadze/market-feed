@@ -1,6 +1,136 @@
 {
  "posts": [
   {
+   "id": "cointelegraph/73903",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-13T22:02:01+00:00",
+   "url": "https://t.me/cointelegraph/73903",
+   "section": "crypto",
+   "title": "TODAY: CZ says BNB Chain's post-quantum migration is moving along, with a demo prototype ready and testnet coming soon.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/73902",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-13T20:01:01+00:00",
+   "url": "https://t.me/cointelegraph/73902",
+   "section": "crypto",
+   "title": "JUST IN: Vitalik says his net worth drops about 90% if Ethereum breaks in an \"AI cybersecurity apocalypse,\" and he's still not selling.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20129",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-13T19:14:07+00:00",
+   "url": "https://t.me/bricsnews/20129",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱🇺🇸 Israel says new Prime Minister Gadi Eisenkot to visit US and meet President Trump next week.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73901",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-13T18:04:25+00:00",
+   "url": "https://t.me/cointelegraph/73901",
+   "section": "crypto",
+   "title": "MARKET: Circle just minted a net $1.2B $USDC this week, the first real sign of life after the stablecoin bled $8.7B in redemptions over t…",
+   "body": "MARKET: Circle just minted a net $1.2B $USDC this week, the first real sign of life after the stablecoin bled $8.7B in redemptions over the past year.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20127",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-13T17:24:44+00:00",
+   "url": "https://t.me/bricsnews/20127",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸 New \"highly contagious\" COVID variant spreads across the United States, causing cases to surge.",
+   "body": "Experts say the variant is \"very, very contagious\" with symptoms like fatigue, fever, headache, and severe sore throat.\n@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20126",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-13T17:16:33+00:00",
+   "url": "https://t.me/bricsnews/20126",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇳 China executes former government official for accepting $325,000,000 in bribes.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20125",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-13T16:41:59+00:00",
+   "url": "https://t.me/bricsnews/20125",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇳🇺🇸 Chinese President Xi Jinping lands in Miami, USA for the G20 Summit.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73900",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-13T16:27:51+00:00",
+   "url": "https://t.me/cointelegraph/73900",
+   "section": "crypto",
+   "title": "BIG: Strive CEO Matt Cole just dropped a Sunday Bitcoin tracker chart of his 44,210 $BTC stack, teasing another buy.",
+   "body": "Is he coming for Saylor's playbook?\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20124",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-13T16:08:31+00:00",
+   "url": "https://t.me/bricsnews/20124",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇸🇦🇺🇸 Saudi Defense Minister to urge President Trump to ease tensions with Iran.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20123",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-13T15:24:14+00:00",
+   "url": "https://t.me/bricsnews/20123",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱 Israel's new Prime Minister Gadi Eisenkot rejects US-backed plan to strike Iran.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20122",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-13T13:08:54+00:00",
+   "url": "https://t.me/bricsnews/20122",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱 Israel says it plans to pursue peace with the Palestinians, Lebanon and Syria.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20121",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-13T11:55:46+00:00",
+   "url": "https://t.me/bricsnews/20121",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱🇵🇸 Israel's new Foreign Minsiter Yair Lapid promises to crack down on \"terrorist\" settler violence against Palestinians in the…",
+   "body": "JUST IN: 🇮🇱🇵🇸 Israel's new Foreign Minsiter Yair Lapid promises to crack down on \"terrorist\" settler violence against Palestinians in the West Bank.\n\"Anyone who attacks Palestinians in Judea and Samaria, burns homes, and desecrates mosques and churches is a criminal and a terrorist.\"\n@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73899",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-13T10:32:29+00:00",
+   "url": "https://t.me/cointelegraph/73899",
+   "section": "crypto",
+   "title": "PAIN: Bitcoin has fallen below Fire Sale.",
+   "body": "This has happened before, but Bitcoin has never fallen this deep before.\nNews | Markets | YouTube"
+  },
+  {
    "id": "cointelegraph/73898",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -2149,156 +2279,6 @@
    "section": "crypto",
    "title": "WILD: Peter Schiff says Bitcoin isn't even in a crisis yet.",
    "body": "In his view it only counts once $BTC trades below $10,000. Bitcoin pumped 11% today anyway.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20014",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-06T21:13:53+00:00",
-   "url": "https://t.me/bricsnews/20014",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸 US military says American F-16 fighter jet shot down near Iran was mistakenly targeted by another US aircraft.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20013",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-06T21:01:48+00:00",
-   "url": "https://t.me/bricsnews/20013",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇦🇺 Australia isolates man suspected of having the country's first Ebola case.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73764",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-06T20:31:08+00:00",
-   "url": "https://t.me/cointelegraph/73764",
-   "section": "crypto",
-   "title": "WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-q…",
-   "body": "WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-quantum attackers.\nTornado Cash users are told to calmly withdraw in the coming weeks, but who's waiting?\nNews | Markets | YouTube"
-  },
-  {
-   "id": "ninjanewstr/12397",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-06T19:52:53+00:00",
-   "url": "https://t.me/ninjanewstr/12397",
-   "section": "fundamental",
-   "title": "NSA baskısıyla Anthropic, OpenAI ve Google, hassas kriptografi çalışmalarını zaten durdurdu. $GOOGL",
-   "body": ""
-  },
-  {
-   "id": "bricsnews/20011",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-06T19:14:07+00:00",
-   "url": "https://t.me/bricsnews/20011",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇱 Gadi Eisenkot successfully forms new Israeli government, paving the way to replace Benjamin Netanyahu as Prime Minister.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20009",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-06T18:36:06+00:00",
-   "url": "https://t.me/bricsnews/20009",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇾🇪🇸🇦 Yemeni Houthi drone strikes Saudi Arabia's Faisaliah Tower in Riyadh.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73762",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-06T18:34:08+00:00",
-   "url": "https://t.me/cointelegraph/73762",
-   "section": "crypto",
-   "title": "NEW: Nasdaq and NYSE Arca go 23/5 tonight, with overnight trading kicking off at 9pm ET.",
-   "body": "Crypto's been doing 24/7 for 17 years, but sure, welcome.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20008",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-06T17:45:34+00:00",
-   "url": "https://t.me/bricsnews/20008",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇷🇺 US-registered government plane lands in Moscow with no official visit announced.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20007",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-06T16:27:30+00:00",
-   "url": "https://t.me/bricsnews/20007",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇨🇳 SpaceX launches US spy satellites into orbit amid growing space threats from China.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73757",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-06T16:04:47+00:00",
-   "url": "https://t.me/cointelegraph/73757",
-   "section": "crypto",
-   "title": "JUST IN: Donald Trump says US rates are \"far too high\" and calls for a \"giant\" Fed rate cut, days before the Fed's Dec 8-9 meeting.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20006",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-06T15:25:09+00:00",
-   "url": "https://t.me/bricsnews/20006",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇷🇺 CIA Director says Russian President Putin was misled about conditions on the battlefield.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73756",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-06T12:53:27+00:00",
-   "url": "https://t.me/cointelegraph/73756",
-   "section": "crypto",
-   "title": "MARKET: Bitcoin hit a 67.2% drawdown from its all-time high, per Darkfost.",
-   "body": "Brutal, but every bear market since 2011 bottomed deeper, from 92.3% down to 75.3%.\nSo where do we go from here?\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20005",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-06T12:02:32+00:00",
-   "url": "https://t.me/bricsnews/20005",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇦🇷🇺 Ukrainian President Zelensky warns Russia is preparing attacks on Ukraine's energy and logistics infrastructure to cause a…",
-   "body": "JUST IN: 🇺🇦🇷🇺 Ukrainian President Zelensky warns Russia is preparing attacks on Ukraine's energy and logistics infrastructure to cause a blackout.\n@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20004",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-06T10:00:10+00:00",
-   "url": "https://t.me/bricsnews/20004",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇷 Iranian Navy says oil tanker catches fire after hitting a mine near the Strait of Hormuz.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73755",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-06T08:57:49+00:00",
-   "url": "https://t.me/cointelegraph/73755",
-   "section": "crypto",
-   "title": "HUGE: Yale and NYU researchers just made a quantum-resistant $BTC transaction, signed in 20 seconds on a normal laptop, with no changes t…",
-   "body": "HUGE: Yale and NYU researchers just made a quantum-resistant $BTC transaction, signed in 20 seconds on a normal laptop, with no changes to Bitcoin needed.\nNews | Markets | YouTube"
   }
  ]
 }
