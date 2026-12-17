@@ -1,6 +1,96 @@
 {
  "posts": [
   {
+   "id": "ninjanewstr/12484",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-17T22:41:05+00:00",
+   "url": "https://t.me/ninjanewstr/12484",
+   "section": "crypto",
+   "title": "Bitcoin geliştiricileri, ağın kuantum ve yapay zekâ kaynaklı kriptografik tehditlere karşı güvenliğini artırmayı amaçlayan Waystone adlı…",
+   "body": "Bitcoin geliştiricileri, ağın kuantum ve yapay zekâ kaynaklı kriptografik tehditlere karşı güvenliğini artırmayı amaçlayan Waystone adlı yeni ortak güncelleme önerisini yayımladı.\nGeliştiriciler, önceki öneriyi gelen geri bildirimler doğrultusunda revize ederek tartışmalı Tripwire mekanizmasını tasarımdan çıkardı."
+  },
+  {
+   "id": "bricsnews/20216",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-17T22:39:07+00:00",
+   "url": "https://t.me/bricsnews/20216",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇨🇺 US is conducting high-level military planning for potential operation in Cuba, CNN reports.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12483",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-17T21:10:51+00:00",
+   "url": "https://t.me/ninjanewstr/12483",
+   "section": "fundamental",
+   "title": "Micron Technology, ilk yarı sermaye harcamasının yaklaşık 24 milyar dolar olmasını beklediğini açıkladı.",
+   "body": "Şirket, mali 2027 yılının ikinci yarısındaki sermaye harcamasının ilk yarıdan daha yüksek olacağını belirtti. $MU"
+  },
+  {
+   "id": "ninjanewstr/12482",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-17T21:01:54+00:00",
+   "url": "https://t.me/ninjanewstr/12482",
+   "section": "fundamental",
+   "title": "Micron, hisse geri alım programında izin verilen tutarı 36 milyar dolar artırdı. $MU",
+   "body": ""
+  },
+  {
+   "id": "ninjanewstr/12481",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-17T21:01:33+00:00",
+   "url": "https://t.me/ninjanewstr/12481",
+   "section": "fundamental",
+   "title": "Micron 1. çeyrek düzeltilmiş hisse başına kazanç 39,93 dolar (Beklenti: 38,38 dolar).",
+   "body": "Düzeltilmiş faaliyet geliri 53,18 milyar dolar (Beklenti: 51,61 milyar dolar).\nBrüt marj %87 (Beklenti: %86,4).\nBulut bellek geliri 20,91 milyar dolar (Beklenti: 17,52 milyar dolar).\nÇekirdek veri merkezi geliri 20,89 milyar dolar (Beklenti: 16,96 milyar dolar). $MU"
+  },
+  {
+   "id": "bricsnews/20214",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-17T21:00:53+00:00",
+   "url": "https://t.me/bricsnews/20214",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺 Russia loads nuclear-capable intercontinental ballistic missile into launch silo outside of Moscow.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73992",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-17T20:10:01+00:00",
+   "url": "https://t.me/cointelegraph/73992",
+   "section": "crypto",
+   "title": "LATEST: President Trump says he is disappointed so far with Kevin Warsh’s performance as Fed chair.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "ninjanewstr/12480",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-17T20:06:48+00:00",
+   "url": "https://t.me/ninjanewstr/12480",
+   "section": "fundamental",
+   "title": "Trump, Demokratların daha yüksek vergi teklifini veto edeceğini söyledi.",
+   "body": ""
+  },
+  {
+   "id": "ninjanewstr/12479",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-17T20:05:42+00:00",
+   "url": "https://t.me/ninjanewstr/12479",
+   "section": "economic",
+   "title": "Trump: Fed Başkanı Warsh'tan şu ana kadar hayal kırıklığına uğradım.",
+   "body": ""
+  },
+  {
    "id": "bricsnews/20213",
    "channel": "bricsnews",
    "source": "BRICS News",
@@ -2298,86 +2388,6 @@
    "url": "https://t.me/bricsnews/20090",
    "section": "geopolitical",
    "title": "JUST IN: 🇦🇷 Argentina President Javier Milei signs law banning the central bank from printing money to fund government spending.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20088",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-10T22:22:39+00:00",
-   "url": "https://t.me/bricsnews/20088",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇮🇱 President Trump calls Israel's new Prime Minister Gadi Eisenkot to congratulate him.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20087",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-10T22:13:31+00:00",
-   "url": "https://t.me/bricsnews/20087",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇱 Israeli Arab party says \"we have fulfilled our promise to work towards toppling Netanyahu's government.\"",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20085",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-10T21:56:20+00:00",
-   "url": "https://t.me/bricsnews/20085",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇱 Israel's new Prime Minister Gadi Eisenkot pledges to prevent Iran from acquiring a nuclear weapon.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20084",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-10T21:49:15+00:00",
-   "url": "https://t.me/bricsnews/20084",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇨🇳 American influencer IShowSpeed amazed by a Chinese humanoid robot capable of replicating his exact movements.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20083",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-10T21:34:47+00:00",
-   "url": "https://t.me/bricsnews/20083",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇦 Ukrainian President Zelensky lights Hanukkah candles alongside rabbis.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20082",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-10T20:58:40+00:00",
-   "url": "https://t.me/bricsnews/20082",
-   "section": "geopolitical",
-   "title": "BREAKING: 🇮🇱 Benjamin Netanyahu officially removed as Prime Minister of Israel.",
-   "body": "🔴Details\n@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12435",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-10T20:28:25+00:00",
-   "url": "https://t.me/ninjanewstr/12435",
-   "section": "fundamental",
-   "title": "Microsoft, kritik IIS sıfır gün açığı nedeniyle Windows ve sunucu yamalarının acil uygulanmasını tavsiye ediyor.",
-   "body": "Uzak kod çalıştırma riskini engellemek için acil yama gerekiyor. $MSFT"
-  },
-  {
-   "id": "bricsnews/20080",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-10T20:20:04+00:00",
-   "url": "https://t.me/bricsnews/20080",
-   "section": "geopolitical",
-   "title": "BREAKING: 🇮🇱 Gadi Eisenkot officially takes power as Prime Minister of Israel, replacing Benjamin Netanyahu.",
    "body": "@BRICSNews"
   }
  ]
