@@ -1,6 +1,156 @@
 {
  "posts": [
   {
+   "id": "cointelegraph/73986",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-17T15:32:01+00:00",
+   "url": "https://t.me/cointelegraph/73986",
+   "section": "crypto",
+   "title": "NEW: MoneyGram and Crossmint successfully completed post-quantum signing capabilities on Stellar, making MoneyGram one of the first to te…",
+   "body": "NEW: MoneyGram and Crossmint successfully completed post-quantum signing capabilities on Stellar, making MoneyGram one of the first to test post-quantum-ready technology.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/73985",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-17T15:15:41+00:00",
+   "url": "https://t.me/cointelegraph/73985",
+   "section": "crypto",
+   "title": "LATEST: A year of swaps, support and partnerships.",
+   "body": "Changelly's 2026 recap: 6,200 partners, 1,300 coins for swaps, and over 30,000 five-star reviews.\nPlus a $5,000 end-of-year giveaway runs Dec 16 to Jan 17. Terms apply.\nhttps://changelly.com/blog/thank-you-2026/?utm_campaign=ty2026&utm_source=cointelegraph&utm_medium=pr&utm_content=sm1\n[Brought to you by Changelly]\nNews | Markets | YouTube"
+  },
+  {
+   "id": "ninjanewstr/12475",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-17T15:12:27+00:00",
+   "url": "https://t.me/ninjanewstr/12475",
+   "section": "fundamental",
+   "title": "Charles Schwab, Thinkorswim masaüstü uygulamasındaki erişimi bugün itibarıyla yeniden sağlamaya başlayacağını duyurdu. $SCHW",
+   "body": ""
+  },
+  {
+   "id": "ninjanewstr/12474",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-17T15:10:08+00:00",
+   "url": "https://t.me/ninjanewstr/12474",
+   "section": "fundamental",
+   "title": "ABD'nin net uluslararası göçü negatif çıktı. Bu, 72 yıl sonra ilk kez gerçekleşti.",
+   "body": ""
+  },
+  {
+   "id": "cointelegraph/73984",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-17T14:59:27+00:00",
+   "url": "https://t.me/cointelegraph/73984",
+   "section": "crypto",
+   "title": "JUST IN: SEC invites public feedback on proposed US GAAP taxonomy changes covering digital asset transfers and lending.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20207",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-17T14:05:36+00:00",
+   "url": "https://t.me/bricsnews/20207",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇦🇷🇺 Ukraine says it struck two of Russia's largest oil refineries this week.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73982",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-17T13:44:18+00:00",
+   "url": "https://t.me/cointelegraph/73982",
+   "section": "crypto",
+   "title": "JUST IN: The European Central Bank raises interest rates by 25 basis points, lifting its benchmark deposit rate to 2.75%.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20206",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-17T13:32:56+00:00",
+   "url": "https://t.me/bricsnews/20206",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇳🇾🇪 China supplied Houthis with weapons parts in exchange for safe passage through the Red Sea.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12473",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-17T13:30:08+00:00",
+   "url": "https://t.me/ninjanewstr/12473",
+   "section": "fundamental",
+   "title": "ABD haftalık işsizlik başvuruları 181 bin oldu (Beklenti: 195 bin).",
+   "body": ""
+  },
+  {
+   "id": "ninjanewstr/12472",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-17T13:15:20+00:00",
+   "url": "https://t.me/ninjanewstr/12472",
+   "section": "economic",
+   "title": "ECB, mevduat tesis faizi %2,50'den %2,75'e yükseltti. (Beklenti: %2,75)",
+   "body": ""
+  },
+  {
+   "id": "cointelegraph/73980",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-17T12:14:27+00:00",
+   "url": "https://t.me/cointelegraph/73980",
+   "section": "crypto",
+   "title": "NEW: Vitalik Buterin eyes quantum and AI-safe “Ethereum 3.0,” with privacy improvements within six months.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20205",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-17T11:59:05+00:00",
+   "url": "https://t.me/bricsnews/20205",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇪🇬🇵🇸 President Trump's Board of Peace signs deal with Egypt to train new police force for Gaza.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20204",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-17T11:26:35+00:00",
+   "url": "https://t.me/bricsnews/20204",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷🇺🇸 Iranian military says it shot down a US MQM-170 drone south of Qeshm Island.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73978",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-17T10:18:01+00:00",
+   "url": "https://t.me/cointelegraph/73978",
+   "section": "crypto",
+   "title": "JUST IN: China and the US move to extend their trade truce again, seeking stable business conditions, Beijing says.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20203",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-17T10:02:11+00:00",
+   "url": "https://t.me/bricsnews/20203",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇮🇷 US and Iran resume talks in Baghdad, Iraq.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "ninjanewstr/12471",
    "channel": "ninjanewstr",
    "source": "Ninja News",
@@ -2208,136 +2358,6 @@
    "url": "https://t.me/bricsnews/20074",
    "section": "geopolitical",
    "title": "JUST IN: 🇮🇱 Israeli Prime Minister Netanyahu officially vacates the Prime Minister's Office in Jerusalem.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73862",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-10T15:25:01+00:00",
-   "url": "https://t.me/cointelegraph/73862",
-   "section": "crypto",
-   "title": "JUST IN: Clear Street, a US clearing firm processing approximately $10 trillion annually, will use Avalanche to instantly settle trades o…",
-   "body": "JUST IN: Clear Street, a US clearing firm processing approximately $10 trillion annually, will use Avalanche to instantly settle trades on an upcoming NYSE-affiliated tokenized securities platform.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73860",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-10T14:37:48+00:00",
-   "url": "https://t.me/cointelegraph/73860",
-   "section": "crypto",
-   "title": "JUST IN: President Trump says the US will extend its trade truce with China.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20073",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-10T14:27:54+00:00",
-   "url": "https://t.me/bricsnews/20073",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸 President Trump says reducing US military presence overseas would make America safer.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12434",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-10T13:33:18+00:00",
-   "url": "https://t.me/ninjanewstr/12434",
-   "section": "fundamental",
-   "title": "Nasdaq, Canton Network üzerinden tokenized hisse senetleri için ihraççı odaklı yeni bir venue başlatacak, hedef Q2 2027.",
-   "body": ""
-  },
-  {
-   "id": "cointelegraph/73859",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-10T13:31:59+00:00",
-   "url": "https://t.me/cointelegraph/73859",
-   "section": "crypto",
-   "title": "BREAKING: US inflation comes in at 3.7%, in line with expectations.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "ninjanewstr/12433",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-10T13:30:06+00:00",
-   "url": "https://t.me/ninjanewstr/12433",
-   "section": "economic",
-   "title": "ABD Ekim CPI yıllık %3,7 (Beklenti: %3,9)",
-   "body": "Çekirdek yıllık %2,9 (Beklenti: %2,8)"
-  },
-  {
-   "id": "cointelegraph/73857",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-10T13:16:03+00:00",
-   "url": "https://t.me/cointelegraph/73857",
-   "section": "crypto",
-   "title": "JUST IN: Coinbase expects 100% of Bitcoin stored on its platform to be quantum-resistant by Jan. 19, 2027.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73855",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-10T11:54:03+00:00",
-   "url": "https://t.me/cointelegraph/73855",
-   "section": "crypto",
-   "title": "ETF FLOWS: BTC and ETH spot ETFs saw net inflows on Dec. 8, while SOL spot ETFs recorded net outflows.",
-   "body": "BTC: $177.11M\nETH: $6.14M\nSOL: -$9.39M\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20072",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-10T11:20:31+00:00",
-   "url": "https://t.me/bricsnews/20072",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇺🇺🇸 President Putin says the US wants to improve relations with Russia.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12432",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-10T11:00:16+00:00",
-   "url": "https://t.me/ninjanewstr/12432",
-   "section": "fundamental",
-   "title": "Türkiye Bir Hafta Vadeli Repo Faiz Oranı (Aralık) %36 olarak açıklandı.",
-   "body": "TCMB politika faizini %36 seviyesinde sabit tuttu.\nÖnceki: %36"
-  },
-  {
-   "id": "bricsnews/20071",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-10T10:42:31+00:00",
-   "url": "https://t.me/bricsnews/20071",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇱🇮🇷 Israel's Mossad reportedly planned to involve Iranian Kurds in an operation against Tehran.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20070",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-10T10:16:28+00:00",
-   "url": "https://t.me/bricsnews/20070",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇺🇬🇧 Russian President Putin says former UK Prime Minister Boris Johnson blocked a peace deal with Ukraine in 2022.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20068",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-10T09:40:22+00:00",
-   "url": "https://t.me/bricsnews/20068",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇺 President Putin says Russia's nuclear arsenal is several times larger than NATO's combined arsenal.",
    "body": "@BRICSNews"
   }
  ]
