@@ -1,6 +1,46 @@
 {
  "posts": [
   {
+   "id": "ninjanewstr/12469",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-17T02:33:34+00:00",
+   "url": "https://t.me/ninjanewstr/12469",
+   "section": "fundamental",
+   "title": "Musk, SpaceX'in Broadcom ile yapay zeka çipi geliştirdiğine ilişkin haberin 'gerçek dışı' olduğunu söyledi.",
+   "body": ""
+  },
+  {
+   "id": "bricsnews/20199",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-17T00:01:11+00:00",
+   "url": "https://t.me/bricsnews/20199",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇬🇧🇷🇺 UK carried out secret operations to cause \"as much disruption as possible inside Russia,\" The Telegraph reports.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73971",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-16T23:18:24+00:00",
+   "url": "https://t.me/cointelegraph/73971",
+   "section": "crypto",
+   "title": "JUST IN: The SEC's Division of Corporation Finance says certain DeFi lending pools don't involve securities and need no registration.",
+   "body": "The view covers permissionless pools for non-security crypto assets where no person or entity can materially affect lenders' returns.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20198",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-16T22:43:14+00:00",
+   "url": "https://t.me/bricsnews/20198",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇨🇳 President Trump says Chinese President Xi Jinping does not want Iran to have a nuclear weapon.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "bricsnews/20197",
    "channel": "bricsnews",
    "source": "BRICS News",
@@ -2279,36 +2319,6 @@
    "section": "crypto",
    "title": "NOW: Vitalik Buterin says Ethereum should push beyond 128-bit security to harden its hardest-to-change parts, like the block structure an…",
    "body": "NOW: Vitalik Buterin says Ethereum should push beyond 128-bit security to harden its hardest-to-change parts, like the block structure and state tree.\nHe's proposing the execution and consensus layers upgrade to SHA3-384, part of a big round of changes he wants finalized in 2027-2028.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73848",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-10T01:11:51+00:00",
-   "url": "https://t.me/cointelegraph/73848",
-   "section": "crypto",
-   "title": "NOW: President Trump says the Fed is \"doing everything possible to kill\" the US economy and calls for lower interest rates.",
-   "body": "“We should pay the lowest interest rate in the world.”\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73847",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-10T00:18:53+00:00",
-   "url": "https://t.me/cointelegraph/73847",
-   "section": "crypto",
-   "title": "JUST IN: The US House passes a bill, 296-126, that bars the president, members of Congress and Supreme Court justices from new stock purc…",
-   "body": "JUST IN: The US House passes a bill, 296-126, that bars the president, members of Congress and Supreme Court justices from new stock purchases.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20066",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-09T23:40:15+00:00",
-   "url": "https://t.me/bricsnews/20066",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇨🇳 China says the world must act quickly to keep AI under control.",
-   "body": "@BRICSNews"
   }
  ]
 }
