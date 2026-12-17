@@ -1,6 +1,76 @@
 {
  "posts": [
   {
+   "id": "ninjanewstr/12471",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-17T07:30:05+00:00",
+   "url": "https://t.me/ninjanewstr/12471",
+   "section": "crypto",
+   "title": "Günlük Haber Bülteni: Günaydınlar!",
+   "body": "Bitcoin, dün 43 bin doların altına inmesinin ardından 45 bin dolar civarına toparlandı. Piyasaların gündeminde bugün açıklanacak BoE ve ECB faiz kararları ile cuma sabahı gelecek BoJ kararı var.\n💰 Kripto Paralar\nCryptoQuant verilerine göre açık anahtarları görünen, yani kuantum riskine maruz adreslerdeki Bitcoin miktarı 3-13 Aralık arasında 919 bin BTC azaldı. Bu arz 7,27 milyon BTC'den 6,35 milyon BTC'ye, toplam arzdaki payı ise %36,1'den %31,6'ya geriledi. Düşüşün büyük kısmı, 700 bin BTC'yi önlem amacıyla yeni adreslere taşıyan Binance ve Upbit'ten geldi.\nRobinhood, kripto saklama hizmeti için ABD Para Denetim Ofisi'ne (OCC) Robinhood National Trust Bank kurma başvurusu yaptı. Onay çıkarsa banka, müşteri talimatıyla yapılacak işlemler dahil emanet esaslı kripto saklama hizmeti verecek.\nCoinbase, BlackRock'ın spot Bitcoin ETF'si IBIT dahil 11 iShares ETF'sine endeksli tokenleri Base ağında listeledi. Her token, düzenlenmiş saklamada tutulan bir ETF payıyla destekleniyor ancak ETF payı değil, Coinbase'in ihraç ettiği ayrı bir ürün. ABD'li yatırımcılar bu ürünün dışında tutuldu.\nABD spot Bitcoin ETF'lerinden 10-15 Aralık arasında yaklaşık 778 milyon dolar net çıkış oldu. Bu çıkış, önceki üç işlem günündeki 809,3 milyon dolarlık girişi neredeyse tamamen sildi.\n🏦 Fed & Makro Gündem\nReuters'ın derlediği beklentilere göre İngiltere Merkez Bankası ve Avrupa Merkez Bankası'nın bugün faizleri 25'er baz puan artırması bekleniyor. Japonya Merkez Bankası'nın cuma günkü artışla politika faizini 31 yılın en yüksek seviyesine taşıması öngörülüyor.\n🌍 Jeopolitik / Siyasi Başlıklar\nTrump, Adalet Bakanlığı'nı Jeffrey Epstein'a ait daha fazla kaydı yayımlamaya zorlayan yasa tasarısını veto etti. Temsilciler Meclisi'nin vetoyu aşmak için bugün oylama yapması, Senato'nun da ardından harekete geçmesi bekleniyor. Veto aşılırsa bu, Trump'ın ikinci döneminde aşılan ilk veto olacak.\n📅 Bugün:\n15:00 İngiltere Merkez Bankası (BoE) faiz kararı\n16:15 Avrupa Merkez Bankası (ECB) faiz kararı\nMicron bilançosu (ABD borsalarının kapanışının ardından)\n📅 Yarın:\nJaponya kasım ayı TÜFE verisi\nJaponya Merkez Bankası (BoJ) faiz kararı"
+  },
+  {
+   "id": "bricsnews/20201",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-17T07:23:56+00:00",
+   "url": "https://t.me/bricsnews/20201",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇬🇧 Man sentenced to 20 years for planning to assassinate and behead UK's King Charles.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73977",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-17T05:28:42+00:00",
+   "url": "https://t.me/cointelegraph/73977",
+   "section": "crypto",
+   "title": "NOW: Zcash activates Network Upgrade 8 on mainnet, which adds quantum-resistant transparent addresses as a first step toward a fully post…",
+   "body": "NOW: Zcash activates Network Upgrade 8 on mainnet, which adds quantum-resistant transparent addresses as a first step toward a fully post-quantum network.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20200",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-17T05:19:39+00:00",
+   "url": "https://t.me/bricsnews/20200",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸 President Trump blocks release of additional Jeffrey Epstein files.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73975",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-17T03:11:04+00:00",
+   "url": "https://t.me/cointelegraph/73975",
+   "section": "crypto",
+   "title": "TODAY: Solana co-founder Anatoly Yakovenko says Solana should have post-quantum finality and safety by Q1.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "ninjanewstr/12470",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-17T02:56:02+00:00",
+   "url": "https://t.me/ninjanewstr/12470",
+   "section": "fundamental",
+   "title": "Trump Epstein tasarısını veto etmeyi güçlü şekilde değerlendiriyor.",
+   "body": ""
+  },
+  {
+   "id": "cointelegraph/73972",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-17T02:41:26+00:00",
+   "url": "https://t.me/cointelegraph/73972",
+   "section": "crypto",
+   "title": "JUST IN: President Trump says he has approved Amazon and Microsoft as new signatories of the White House Accord on Super Intelligence.",
+   "body": "News | Markets | YouTube"
+  },
+  {
    "id": "ninjanewstr/12469",
    "channel": "ninjanewstr",
    "source": "Ninja News",
@@ -2269,56 +2339,6 @@
    "section": "geopolitical",
    "title": "JUST IN: 🇷🇺 President Putin says Russia's nuclear arsenal is several times larger than NATO's combined arsenal.",
    "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12431",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-10T07:30:03+00:00",
-   "url": "https://t.me/ninjanewstr/12431",
-   "section": "crypto",
-   "title": "Günlük Haber Bülteni: Günaydınlar!",
-   "body": "Piyasalar yeni güne Fed'in faiz artırımı ve sert mesajlarının ardından temkinli giriyor. Gözler bugün açıklanacak ABD enflasyon verisinde.\n💰 Kripto Paralar\nCoin365 verilerine göre ABD spot Bitcoin ETF'lerine çarşamba günü net 177,1 milyon dolarlık giriş oldu. Fidelity'nin FBTC fonu 130,1 milyon dolarla girişlere öncülük etti. Spot Ethereum ETF'lerine ise 6,1 milyon dolar girdi.\nGoogle Quantum AI ve İsveç'teki KTH araştırmacıları, gelecekteki kuantum bilgisayar ağlarının bir Bitcoin özel anahtarını 21 saniyede çözebileceğini hesapladı. CoinDesk'e göre bu saldırı için gereken donanım bugün mevcut değil. Saldırı gerçek bir Bitcoin anahtarı üzerinde de gösterilmedi.\nBitcoin, rapor sonrası çarşamba günü 51 bin dolara yaklaştı, ancak Fed kararının ardından bir saat içinde %3 düşüşle 49.400 dolara geriledi. The Block'a göre Ether de %3 kayıpla 1.470 dolara indi. Bitcoin perşembe sabahı Asya seansında 49 bin doların hemen altında işlem gördü.\n🏦 Fed & Makro Gündem\nFed, politika faizini oybirliğiyle 25 baz puan artırarak %4,00-4,25 aralığına çıkardı. Medyan projeksiyon, politika faizinin 2027 sonunda %4,6'ya yükselmesini öngörüyor. The Block'a göre bir katılımcı dışında tüm üyeler 2027'de iki ila üç artırım daha bekliyor.\nFed Başkanı Warsh, projeksiyonlarda PCE enflasyonunun bu yıl %3,7, gelecek yıl %2,4 olarak öngörüldüğünü söyledi. ABD Hazinesi verilerine göre 10 yıllık tahvil faizi çarşamba günü %4,92'ye, 2 yıllık faiz %4,78'e geriledi.\n📈 ABD Borsaları / Şirket & AI Haberleri\nWall Street, Fed kararı sonrası dalgalı seyrin ardından yatay kapandı. S&P 500 %0,01 artışla 7.258,07 puandan, Nasdaq %0,16 yükselişle 24.063,38 puandan kapattı. Dow Jones %0,01 düşüşle 50.735,17 puana indi. Micron %11 yükselirken Microsoft yaklaşık %4 geriledi.\nBroadcom, dördüncü çeyrekte gelirini yıllık %97 artırarak 35,4 milyar dolara çıkardı. Şirket ilk çeyrek için 38,7 milyar dolar gelir öngördü, hisse kapanış sonrası %2,85 yükseldi. Adobe ise beklentileri aşmasına rağmen zayıf 2027 öngörüsüyle kapanış sonrası %6,5'ten fazla düştü.\nNvidia destekli Nscale, finansman gecikmeleri nedeniyle Batı Virginia'daki Monarch Compute veri merkezi inşaatını geçici olarak durduruyor. Reuters'a göre şirket, finansmanın 2027'nin ilk çeyreğinde tamamlanmasını bekliyor. Nasdaq vadelileri haberin ardından perşembe sabahı %1 geriledi.\n🥇 Altın & Gümüş\nOns altın çarşamba günü %1,97 yükselişle 3.833 dolardan kapattı. Gümüş %4,24 artışla 47 dolara çıktı.\n🌍 Jeopolitik / Siyasi Başlıklar\nABD, Ukrayna, Avrupa ülkeleri, NATO ve AB temsilcileri savaşın sona erdirilmesi ve savaş sonrası güvenlik sistemi için yeni bir görüşme turu yaptı. ABD özel temsilcisi Witkoff, Ukrayna'nın güvenlik garantilerinde Avrupa'nın öncü rol üstlenmesi gerektiğini söyledi. Görüşmeler Brüksel'de askerî düzeyde sürecek.\n📅 Bugün Takvimde Öne Çıkanlar (Perşembe, 10 Aralık)\n🇹🇷 14:00 — TCMB faiz kararı\n🇺🇸 16:30 — ABD TÜFE (kasım), beklenti yıllık %3,7, çekirdek %2,9\n🇺🇸 16:30 — ABD haftalık işsizlik maaşı başvuruları\n⏭️ Yarın Takvimde Öne Çıkanlar (Cuma, 11 Aralık)\nÖnemli bir ABD verisi bulunmuyor."
-  },
-  {
-   "id": "bricsnews/20067",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-10T07:18:25+00:00",
-   "url": "https://t.me/bricsnews/20067",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇳🇪🇺🇨🇦 Indian Prime Minister Modi travels to Europe and Canada to secure major trade deals.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73853",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-10T05:10:54+00:00",
-   "url": "https://t.me/cointelegraph/73853",
-   "section": "crypto",
-   "title": "NEW: Digital euro accounts will be capped at around €3,000 per person, ECB President Christine Lagarde says, aiming to ease banks' fears…",
-   "body": "NEW: Digital euro accounts will be capped at around €3,000 per person, ECB President Christine Lagarde says, aiming to ease banks' fears that the currency could drain their deposits.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73852",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-10T04:24:57+00:00",
-   "url": "https://t.me/cointelegraph/73852",
-   "section": "crypto",
-   "title": "TODAY: OpenAI says a typical ChatGPT query uses about 0.002 mL of water on-site, meaning one bottle of water covers roughly 250,000 queri…",
-   "body": "TODAY: OpenAI says a typical ChatGPT query uses about 0.002 mL of water on-site, meaning one bottle of water covers roughly 250,000 queries and a single shower about 30 million.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73850",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-10T03:01:24+00:00",
-   "url": "https://t.me/cointelegraph/73850",
-   "section": "crypto",
-   "title": "NOW: Vitalik Buterin says Ethereum should push beyond 128-bit security to harden its hardest-to-change parts, like the block structure an…",
-   "body": "NOW: Vitalik Buterin says Ethereum should push beyond 128-bit security to harden its hardest-to-change parts, like the block structure and state tree.\nHe's proposing the execution and consensus layers upgrade to SHA3-384, part of a big round of changes he wants finalized in 2027-2028.\nNews | Markets | YouTube"
   }
  ]
 }
