@@ -1,6 +1,116 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20213",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-17T19:45:48+00:00",
+   "url": "https://t.me/bricsnews/20213",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷 Iranian Foreign Minister Araghchi says the more sanctions Iran faces, the more it will demand before agreeing to talks.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73991",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-17T17:34:07+00:00",
+   "url": "https://t.me/cointelegraph/73991",
+   "section": "crypto",
+   "title": "LATEST: XDC Network is advancing its post-quantum security research, exploring seven cryptographic signature approaches across eight dedi…",
+   "body": "LATEST: XDC Network is advancing its post-quantum security research, exploring seven cryptographic signature approaches across eight dedicated devnets for wallet security and validator consensus.\nXDC Network’s Rust-based execution client, xOne, recorded 1,100 out of 1,102 blocks finalized on Ethereum’s post-quantum devnet.\nXDC has also developed a Falcon signature prototype at the consensus layer, recognized by CertiK’s Post-Quantum Tracker.\nExplore the live devnets: https://skynet.xdc.network/\n[Brough to you by XDC]\nNews | Markets | YouTube"
+  },
+  {
+   "id": "ninjanewstr/12478",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-17T17:15:45+00:00",
+   "url": "https://t.me/ninjanewstr/12478",
+   "section": "fundamental",
+   "title": "Blanche, Alice Huang’a karşı bir dava oluşması halinde suçlama getireceklerini belirtti.",
+   "body": "Blanche, Lutnick’in Senato’ya Alice Huang’ın muhtemel suçlanacağı yönündeki açıklamasını kendisinin yetkilendirmediğini söyledi. $NVDA"
+  },
+  {
+   "id": "cointelegraph/73990",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-17T17:09:08+00:00",
+   "url": "https://t.me/cointelegraph/73990",
+   "section": "crypto",
+   "title": "UPDATE: Solana is set to go post-quantum in February 2027, one month ahead of schedule, with post-quantum consensus safety arriving nine…",
+   "body": "UPDATE: Solana is set to go post-quantum in February 2027, one month ahead of schedule, with post-quantum consensus safety arriving nine months earlier than planned.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20212",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-17T17:02:21+00:00",
+   "url": "https://t.me/bricsnews/20212",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺 President Putin warns NATO is expanding its military infrastructure near Russia's borders.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12477",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-17T16:52:40+00:00",
+   "url": "https://t.me/ninjanewstr/12477",
+   "section": "crypto",
+   "title": "Eigen Labs, 1 Şubat itibarıyla $EIGEN token enflasyonunu sona erdirmeyi, yaklaşık 60 milyon token yakmayı ve EigenDA’yı kapatarak AI’ya o…",
+   "body": "Eigen Labs, 1 Şubat itibarıyla $EIGEN token enflasyonunu sona erdirmeyi, yaklaşık 60 milyon token yakmayı ve EigenDA’yı kapatarak AI’ya odaklanmayı önerdi. (The Block)"
+  },
+  {
+   "id": "bricsnews/20211",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-17T16:46:18+00:00",
+   "url": "https://t.me/bricsnews/20211",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇩🇪 Germany could face electricity shortages by 2035 despite adding the equivalent of 50 large power plants, energy regulator warns.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20210",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-17T16:07:25+00:00",
+   "url": "https://t.me/bricsnews/20210",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇬🇧 UK Prime Minister Andy Burnham plans to abolish the House of Lords and replace it with an elected Senate.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73988",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-17T16:02:51+00:00",
+   "url": "https://t.me/cointelegraph/73988",
+   "section": "crypto",
+   "title": "BIG: The US allows Nvidia to sell 127,000 of its chips to China.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20208",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-17T16:00:05+00:00",
+   "url": "https://t.me/bricsnews/20208",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸 US House overrides President Donald Trump's veto of the Epstein Files Transparency Act II.",
+   "body": "The bill now heads to the Senate for a vote.\n@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12476",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-17T15:50:16+00:00",
+   "url": "https://t.me/ninjanewstr/12476",
+   "section": "fundamental",
+   "title": "Lutnick, Çin'in kendisine tuğla olarak kullanılacak çipler aradığını belirtti.",
+   "body": ""
+  },
+  {
    "id": "cointelegraph/73986",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -2268,96 +2378,6 @@
    "url": "https://t.me/bricsnews/20080",
    "section": "geopolitical",
    "title": "BREAKING: 🇮🇱 Gadi Eisenkot officially takes power as Prime Minister of Israel, replacing Benjamin Netanyahu.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73867",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-10T19:41:01+00:00",
-   "url": "https://t.me/cointelegraph/73867",
-   "section": "crypto",
-   "title": "LATEST: President Trump calls the Fed’s interest rate policy “INSANE,” blaming it for a $2.3 trillion stock market loss.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20079",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-10T18:50:42+00:00",
-   "url": "https://t.me/bricsnews/20079",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇺🇬🇧 President Putin says Russia does not pose a threat to the British people, warns preparing for war against Russia could lead…",
-   "body": "JUST IN: 🇷🇺🇬🇧 President Putin says Russia does not pose a threat to the British people, warns preparing for war against Russia could lead to a \"major tragedy.\"\n@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73866",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-10T18:07:43+00:00",
-   "url": "https://t.me/cointelegraph/73866",
-   "section": "crypto",
-   "title": "JUST IN: The FDIC board has approved a final rule implementing the GENIUS Act for the stablecoin issuers it oversees.",
-   "body": ""
-  },
-  {
-   "id": "bricsnews/20078",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-10T17:52:08+00:00",
-   "url": "https://t.me/bricsnews/20078",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇨🇳 US Air Force locks down major software platform after Chinese-made code was discovered inside its programs.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20077",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-10T17:33:51+00:00",
-   "url": "https://t.me/bricsnews/20077",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇱 Benjamin Netanyahu says Israel's new government will be controlled by terrorist supporters.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20076",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-10T17:27:24+00:00",
-   "url": "https://t.me/bricsnews/20076",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇨🇳 American influencer IShowSpeed shocked after a robot in China repeatedly gets back up despite being kicked to the ground.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73865",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-10T16:54:44+00:00",
-   "url": "https://t.me/cointelegraph/73865",
-   "section": "crypto",
-   "title": "BIG: A foreign adversary has breached two US Cyber Command networks, according to NBC News.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20075",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-10T16:42:57+00:00",
-   "url": "https://t.me/bricsnews/20075",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇱 Israeli Prime Minister Netanyahu accuses Gadi Eisenkot of hiding agreements with Arab political parties.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20074",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-10T15:52:53+00:00",
-   "url": "https://t.me/bricsnews/20074",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇱 Israeli Prime Minister Netanyahu officially vacates the Prime Minister's Office in Jerusalem.",
    "body": "@BRICSNews"
   }
  ]
