@@ -1,6 +1,136 @@
 {
  "posts": [
   {
+   "id": "cointelegraph/74013",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-18T19:46:00+00:00",
+   "url": "https://t.me/cointelegraph/74013",
+   "section": "crypto",
+   "title": "NEW: The IRS and U.S.",
+   "body": "Treasury issued temporary relief allowing foreign investors to receive qualifying crypto staking rewards without the 30% U.S. withholding tax.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "ninjanewstr/12487",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-18T19:02:11+00:00",
+   "url": "https://t.me/ninjanewstr/12487",
+   "section": "fundamental",
+   "title": "Gala'da şüpheli mint exploit'i tespit edildi: Saldırgan tek işlemde 1,4 milyar GALA (arzın %7,53'ü) bastı ve bunu bir kontrat üzerinden 0…",
+   "body": "Gala'da şüpheli mint exploit'i tespit edildi: Saldırgan tek işlemde 1,4 milyar GALA (arzın %7,53'ü) bastı ve bunu bir kontrat üzerinden 0xe212cd524926aac6686aedbbb790b49e5c4bedc7 cüzdanına aktardı. $GALA"
+  },
+  {
+   "id": "bricsnews/20229",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-18T18:46:44+00:00",
+   "url": "https://t.me/bricsnews/20229",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺 Russian President Putin pledges to strengthen border with NATO.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20227",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-18T18:36:58+00:00",
+   "url": "https://t.me/bricsnews/20227",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇳 China confirms first MERS cases since 2015, with 3 infections and one death.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74011",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-18T18:25:01+00:00",
+   "url": "https://t.me/cointelegraph/74011",
+   "section": "crypto",
+   "title": "NEW: Anchorage Digital has locked and spent Bitcoin on mainnet using a post-quantum vault that keeps secrets in a hardware security module.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74009",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-18T18:20:25+00:00",
+   "url": "https://t.me/cointelegraph/74009",
+   "section": "crypto",
+   "title": "JUST IN: Nvidia’s board told Congress it had to bring Jensen Huang back, detailing its interactions with Trump administration officials,…",
+   "body": "JUST IN: Nvidia’s board told Congress it had to bring Jensen Huang back, detailing its interactions with Trump administration officials, per The New York Times.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20226",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-18T18:06:21+00:00",
+   "url": "https://t.me/bricsnews/20226",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇮🇷 US imposes new sanctions on Iran's oil and petrochemical trade.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20224",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-18T17:59:45+00:00",
+   "url": "https://t.me/bricsnews/20224",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇨🇳 Elon Musk says \"China is the biggest and toughest market in the world.\"",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20223",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-18T17:19:34+00:00",
+   "url": "https://t.me/bricsnews/20223",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇩🇪 12 German states back proposal to explore banning Germany's right-wing AfD party.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74008",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-18T17:10:01+00:00",
+   "url": "https://t.me/cointelegraph/74008",
+   "section": "crypto",
+   "title": "NEW: Microsoft has moved up its deadline to adopt quantum-resistant encryption across critical products and services from 2029 to the end…",
+   "body": "NEW: Microsoft has moved up its deadline to adopt quantum-resistant encryption across critical products and services from 2029 to the end of 2027 following an NSA warning about AI threats to cryptography, per Reuters.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74006",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-18T16:50:01+00:00",
+   "url": "https://t.me/cointelegraph/74006",
+   "section": "crypto",
+   "title": "BIG: The U.S. stock market has added $1.2 trillion in market capitalization since the opening bell.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20222",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-18T16:46:12+00:00",
+   "url": "https://t.me/bricsnews/20222",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺🇫🇷 Russia says France is preparing for a direct military clash with Moscow, warns of \"catastrophic consequences\" for France an…",
+   "body": "JUST IN: 🇷🇺🇫🇷 Russia says France is preparing for a direct military clash with Moscow, warns of \"catastrophic consequences\" for France and Europe.\n@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74005",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-18T15:56:01+00:00",
+   "url": "https://t.me/cointelegraph/74005",
+   "section": "crypto",
+   "title": "INSIGHT: Grant Cardone predicts U.S.",
+   "body": "housing prices will surge once interest rates fall, citing declining construction and limited housing supply.\nNews | Markets | YouTube"
+  },
+  {
    "id": "cointelegraph/74003",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -2278,106 +2408,6 @@
    "url": "https://t.me/bricsnews/20097",
    "section": "geopolitical",
    "title": "JUST IN: 🇮🇱 Benjamin Netanyahu changes his X bio to \"the next Prime Minister of Israel.\"",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12441",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-11T19:26:16+00:00",
-   "url": "https://t.me/ninjanewstr/12441",
-   "section": "economic",
-   "title": "Fed Guvernörü Waller, kripto camiasının merkez kurumların dışında “güvensiz” bir sistem kurma hedefinin çoktan geride kaldığını belirtti.",
-   "body": ""
-  },
-  {
-   "id": "cointelegraph/73888",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-11T19:10:01+00:00",
-   "url": "https://t.me/cointelegraph/73888",
-   "section": "crypto",
-   "title": "JUST IN: OpenAI rolls out GPT-6.3 Astra with triple the usage limits for Plus, Pro and Business users, while keeping API pricing unchanged.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "ninjanewstr/12440",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-11T19:00:26+00:00",
-   "url": "https://t.me/ninjanewstr/12440",
-   "section": "fundamental",
-   "title": "OpenAI, GPT-6.3 Astra modelini duyurdu.",
-   "body": ""
-  },
-  {
-   "id": "cointelegraph/73886",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-11T17:55:01+00:00",
-   "url": "https://t.me/cointelegraph/73886",
-   "section": "crypto",
-   "title": "INSIGHT: Ki Young Ju says quantum-resistant Bitcoin could become the strongest bullish narrative of the next cycle, with tangible progres…",
-   "body": "INSIGHT: Ki Young Ju says quantum-resistant Bitcoin could become the strongest bullish narrative of the next cycle, with tangible progress expected in 2027.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20096",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-11T17:51:30+00:00",
-   "url": "https://t.me/bricsnews/20096",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇻🇪🇺🇸 Venezuela receives US Treasury assistance to repay nearly $3,000,000,000 in debt.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12439",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-11T17:31:14+00:00",
-   "url": "https://t.me/ninjanewstr/12439",
-   "section": "fundamental",
-   "title": "ABD Senatosu, hükümet kapanmasını önlemek için fonlama tasarısını ilerletti; tasarının Cuma günü geçmesi bekleniyor.",
-   "body": ""
-  },
-  {
-   "id": "cointelegraph/73885",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-11T17:15:01+00:00",
-   "url": "https://t.me/cointelegraph/73885",
-   "section": "crypto",
-   "title": "ALERT: Bill Gates predicts a sharp rise in cyberattacks in 2027, warning that AI-powered threats could become a weekly occurrence.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73883",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-11T17:10:01+00:00",
-   "url": "https://t.me/cointelegraph/73883",
-   "section": "crypto",
-   "title": "NEW: Goldman Sachs is asking the SEC to withdraw registration for its proposed Bitcoin Premium Income ETF.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73882",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-11T16:35:01+00:00",
-   "url": "https://t.me/cointelegraph/73882",
-   "section": "crypto",
-   "title": "JUST IN: Coinbase CEO Brian Armstrong says countries can grow their GDP by privatizing education and teaching young people how to build p…",
-   "body": "JUST IN: Coinbase CEO Brian Armstrong says countries can grow their GDP by privatizing education and teaching young people how to build products and start companies.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20094",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-11T16:20:10+00:00",
-   "url": "https://t.me/bricsnews/20094",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇨🇳🇺🇸 Chinese President Xi accepts President Trump's invitation to attend the G20 Summit in Miami.",
    "body": "@BRICSNews"
   }
  ]
