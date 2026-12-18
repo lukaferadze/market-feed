@@ -1,6 +1,56 @@
 {
  "posts": [
   {
+   "id": "ninjanewstr/12490",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-18T23:06:39+00:00",
+   "url": "https://t.me/ninjanewstr/12490",
+   "section": "fundamental",
+   "title": "SEC, 2005 tarihli Trade-Through kuralını hisse senetleri için iptal etti.",
+   "body": "Aracılar artık en iyi alış-satış fiyatını eşleştirmek zorunda değil. Bu değişiklik, tokenized hisse senedi platformlarının innovation exemption dışında yolunu açıyor."
+  },
+  {
+   "id": "bricsnews/20231",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-18T22:29:51+00:00",
+   "url": "https://t.me/bricsnews/20231",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇰🇷 President Trump and South Korean President Lee Jae Myung seen at Mar-a-Lago.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20230",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-18T22:29:05+00:00",
+   "url": "https://t.me/bricsnews/20230",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇰🇷 President Trump and South Korean President Lee Jae Myung seen at Mar-a-Lago.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12489",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-18T21:24:55+00:00",
+   "url": "https://t.me/ninjanewstr/12489",
+   "section": "fundamental",
+   "title": "Luigi Mangione, sağlık sigortası CEO’su Brian Thompson’u öldürdüğü için 35 yıldan fazla federal hapis cezasına çarptırıldı.",
+   "body": ""
+  },
+  {
+   "id": "ninjanewstr/12488",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-18T21:02:08+00:00",
+   "url": "https://t.me/ninjanewstr/12488",
+   "section": "fundamental",
+   "title": "Quest Diagnostics, Ekim ayındaki siber saldırıda 2,45 milyon hastaya ait kayıtların ele geçirildiğini doğruladı.",
+   "body": "Saldırıda demografik bilgiler, sosyal güvenlik numaraları, test sonuçları ve sigorta kimlikleri açığa çıktı. ($DGX)"
+  },
+  {
    "id": "cointelegraph/74013",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -2339,76 +2389,6 @@
    "section": "fundamental",
    "title": "Anthropic, Nasdaq-100 endeksine dahil edildi. CoreWeave ise endeksten çıkarıldı. $ANT $CRWV",
    "body": ""
-  },
-  {
-   "id": "bricsnews/20100",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-11T23:44:39+00:00",
-   "url": "https://t.me/bricsnews/20100",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇨🇺 US prepares plans for military action to replace Cuba's leadership.",
-   "body": "The plans are currently pending approval from President Trump.\n@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12444",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-11T23:31:40+00:00",
-   "url": "https://t.me/ninjanewstr/12444",
-   "section": "fundamental",
-   "title": "OpenAI dördüncü çeyrek iş geliri hedefinin yüzde 42 gerisinde kaldı. (WSJ)",
-   "body": ""
-  },
-  {
-   "id": "ninjanewstr/12443",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-11T23:31:00+00:00",
-   "url": "https://t.me/ninjanewstr/12443",
-   "section": "fundamental",
-   "title": "OpenAI'nin kilit müşterilerine yaptığı satışlar kasımda sert düştü. (WSJ)",
-   "body": ""
-  },
-  {
-   "id": "bricsnews/20099",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-11T23:23:11+00:00",
-   "url": "https://t.me/bricsnews/20099",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇸🇦 President Trump will reportedly block a multibillion-dollar nuclear energy deal with Saudi Arabia unless the kingdom normal…",
-   "body": "JUST IN: 🇺🇸🇸🇦 President Trump will reportedly block a multibillion-dollar nuclear energy deal with Saudi Arabia unless the kingdom normalizes relations with Israel.\n@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12442",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-11T22:02:37+00:00",
-   "url": "https://t.me/ninjanewstr/12442",
-   "section": "fundamental",
-   "title": "OpenAI, Anthropic'in başarılı halka arzının ardından 2027 başı için IPO planlıyor.",
-   "body": ""
-  },
-  {
-   "id": "bricsnews/20098",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-11T21:13:05+00:00",
-   "url": "https://t.me/bricsnews/20098",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸 Multiple casualties confirmed following shooting at Islamic Center in Milwaukee, Wisconsin during Friday prayer.",
-   "body": "The shooter had an AR and was wearing a bullet-proof vest & helmet.\nAn armed bystander returned fire, incapacitating the attacker.\n@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20097",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-11T20:59:31+00:00",
-   "url": "https://t.me/bricsnews/20097",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇱 Benjamin Netanyahu changes his X bio to \"the next Prime Minister of Israel.\"",
-   "body": "@BRICSNews"
   }
  ]
 }
