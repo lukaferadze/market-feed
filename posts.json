@@ -1,6 +1,36 @@
 {
  "posts": [
   {
+   "id": "cointelegraph/73996",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-18T01:46:48+00:00",
+   "url": "https://t.me/cointelegraph/73996",
+   "section": "crypto",
+   "title": "LATEST: Bitcoin developers unveil \"Waystone,\" a new proposal to upgrade Bitcoin's cryptography that drops the Tripwire plan after communi…",
+   "body": "LATEST: Bitcoin developers unveil \"Waystone,\" a new proposal to upgrade Bitcoin's cryptography that drops the Tripwire plan after community pushback.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20217",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-18T00:52:53+00:00",
+   "url": "https://t.me/bricsnews/20217",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺 President Putin says Russia will expand use of AI on the battlefield.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/73994",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-18T00:10:01+00:00",
+   "url": "https://t.me/cointelegraph/73994",
+   "section": "crypto",
+   "title": "JUST IN: Jack Dorsey's Block Inc. agrees to pay $964M to settle DOJ charges over Cash App's anti-money laundering failures.",
+   "body": "News | Markets | YouTube"
+  },
+  {
    "id": "ninjanewstr/12484",
    "channel": "ninjanewstr",
    "source": "Ninja News",
@@ -2339,56 +2369,6 @@
    "section": "crypto",
    "title": "BIG: Coinbase wins its 3.5-year staking fight in Washington state after a judge rules its staking service is not a security.",
    "body": "The state can still appeal the initial ruling within 20 days.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73872",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-11T02:29:21+00:00",
-   "url": "https://t.me/cointelegraph/73872",
-   "section": "crypto",
-   "title": "JUST IN: Tron founder Justin Sun says a California federal court ordered WLFI and its lawyers to pay some of his legal costs for failing…",
-   "body": "JUST IN: Tron founder Justin Sun says a California federal court ordered WLFI and its lawyers to pay some of his legal costs for failing to disclose the firm's foreign ownership.\nSun says he has refiled his claims in state court.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73870",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-11T01:04:57+00:00",
-   "url": "https://t.me/cointelegraph/73870",
-   "section": "crypto",
-   "title": "TRUMP: “THE FED IS KILLING THE MARKET!!!”",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73868",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-11T00:59:07+00:00",
-   "url": "https://t.me/cointelegraph/73868",
-   "section": "crypto",
-   "title": "JUST IN: Nvidia CEO Jensen Huang plans to end direct chip sales to overseas middlemen and lease out the supercomputers they build instead…",
-   "body": "JUST IN: Nvidia CEO Jensen Huang plans to end direct chip sales to overseas middlemen and lease out the supercomputers they build instead, in a bid to curb smuggling to China, per NYT.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "ninjanewstr/12436",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-11T00:30:36+00:00",
-   "url": "https://t.me/ninjanewstr/12436",
-   "section": "economic",
-   "title": "Trump: Fed piyasayı öldürüyor.",
-   "body": ""
-  },
-  {
-   "id": "bricsnews/20090",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-10T23:36:35+00:00",
-   "url": "https://t.me/bricsnews/20090",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇦🇷 Argentina President Javier Milei signs law banning the central bank from printing money to fund government spending.",
-   "body": "@BRICSNews"
   }
  ]
 }
