@@ -1,6 +1,56 @@
 {
  "posts": [
   {
+   "id": "cointelegraph/74003",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-18T15:10:01+00:00",
+   "url": "https://t.me/cointelegraph/74003",
+   "section": "crypto",
+   "title": "INSIGHT: Peter Schiff says a drop in Bitcoin to $16,500 would represent a 63% decline from current levels and an 87% crash from its 2025…",
+   "body": "INSIGHT: Peter Schiff says a drop in Bitcoin to $16,500 would represent a 63% decline from current levels and an 87% crash from its 2025 all-time high.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74002",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-18T12:37:59+00:00",
+   "url": "https://t.me/cointelegraph/74002",
+   "section": "crypto",
+   "title": "HISTORY: 13 years ago today, a Bitcoin crash, some whiskey and a typo gave birth to “HODL.”",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20220",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-18T12:21:58+00:00",
+   "url": "https://t.me/bricsnews/20220",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷🇺🇸 Iran says it has begun breaking through the US naval blockade.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20219",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-18T11:00:27+00:00",
+   "url": "https://t.me/bricsnews/20219",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱🇦🇪 Israel approves work on a UAE-funded zone for displaced Gazans.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74001",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-18T10:18:12+00:00",
+   "url": "https://t.me/cointelegraph/74001",
+   "section": "crypto",
+   "title": "ETF FLOWS: Bitcoin spot ETFs saw net outflows on Dec. 17, while Ether spot ETFs recorded net inflows.",
+   "body": "BTC: -$89.35M\nETH: +$49.29M\nNews | Markets | YouTube"
+  },
+  {
    "id": "cointelegraph/73999",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -2328,66 +2378,6 @@
    "url": "https://t.me/bricsnews/20094",
    "section": "geopolitical",
    "title": "JUST IN: 🇨🇳🇺🇸 Chinese President Xi accepts President Trump's invitation to attend the G20 Summit in Miami.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73880",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-11T15:20:01+00:00",
-   "url": "https://t.me/cointelegraph/73880",
-   "section": "crypto",
-   "title": "UPDATE: US lawmakers from both parties are seeking to question Trump administration officials over Nvidia chip export policies and the ha…",
-   "body": "UPDATE: US lawmakers from both parties are seeking to question Trump administration officials over Nvidia chip export policies and the handling of sensitive intelligence.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20093",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-11T13:31:53+00:00",
-   "url": "https://t.me/bricsnews/20093",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇺🇦 US closes its embassy in Kyiv, Ukraine over fears of a Russian airstrike.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12438",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-11T13:00:47+00:00",
-   "url": "https://t.me/ninjanewstr/12438",
-   "section": "crypto",
-   "title": "SEC, ABD’deki aracı kurumlarda tutulan Bitcoin’lerin iflas durumunda daha güçlü şekilde korunmasını sağlayacak yeni bir düzenleme önerdi.",
-   "body": ""
-  },
-  {
-   "id": "bricsnews/20092",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-11T11:12:19+00:00",
-   "url": "https://t.me/bricsnews/20092",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇮🇷 President Trump says he has no plans to make any major decisions on Iran before January.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73878",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-11T10:29:44+00:00",
-   "url": "https://t.me/cointelegraph/73878",
-   "section": "crypto",
-   "title": "ALERT: Ledger urges Bitcoin Taproot users who have sent BTC using Bitcoin app versions older than 2.6.0 to move their funds immediately d…",
-   "body": "ALERT: Ledger urges Bitcoin Taproot users who have sent BTC using Bitcoin app versions older than 2.6.0 to move their funds immediately due to potential security risks.\nRecovery phrases and other Bitcoin address types remain unaffected.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20091",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-11T09:44:39+00:00",
-   "url": "https://t.me/bricsnews/20091",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇳🇬 Nigeria confirms it has been hacked in major cybersecurity breach, leaking top world leaders' travel documents and passports.",
    "body": "@BRICSNews"
   }
  ]
