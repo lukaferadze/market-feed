@@ -1,6 +1,56 @@
 {
  "posts": [
   {
+   "id": "cointelegraph/74018",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-19T19:01:43+00:00",
+   "url": "https://t.me/cointelegraph/74018",
+   "section": "crypto",
+   "title": "UPDATE: USDC added $1.1B over the past 30 days, per Token Terminal.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20241",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-19T18:34:53+00:00",
+   "url": "https://t.me/bricsnews/20241",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇷🇺 US believes Russia's military intelligence GRU was behind the massive explosion at Serbian factory, NYT reports.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74017",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-19T17:05:11+00:00",
+   "url": "https://t.me/cointelegraph/74017",
+   "section": "crypto",
+   "title": "BIG: The crypto market added $120B since Thursday.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20240",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-19T15:44:57+00:00",
+   "url": "https://t.me/bricsnews/20240",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇮🇱 US says $7,000,000,000 arms deal is necessary to replenish Israel's weapons stockpiles after years of war.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20239",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-19T15:31:29+00:00",
+   "url": "https://t.me/bricsnews/20239",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇮🇱 US State Department says its commitment to Israel's security is \"ironclad and unwavering.\"",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "cointelegraph/74016",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -2329,76 +2379,6 @@
    "section": "crypto",
    "title": "BIG: There's 3.4x more $ETH waiting to leave staking than to get in right now.",
    "body": "About 1.5M ETH, roughly $2.2B, is stuck in the exit queue facing a 27-day wait, against just 444K ETH trying to enter.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20113",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-12T18:01:27+00:00",
-   "url": "https://t.me/bricsnews/20113",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇺🇦 President Trump gets into heated call with Ukrainian President Zelensky to end the war with Russia and tells him to \"go to…",
-   "body": "JUST IN: 🇺🇸🇺🇦 President Trump gets into heated call with Ukrainian President Zelensky to end the war with Russia and tells him to \"go to Moscow\" for direct negotiations.\n@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20112",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-12T17:35:04+00:00",
-   "url": "https://t.me/bricsnews/20112",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇨🇳 American influencer IShowSpeed shares POV footage of himself bungee jumping off the world’s highest bridge in Guizhou, China.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73893",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-12T17:33:39+00:00",
-   "url": "https://t.me/cointelegraph/73893",
-   "section": "crypto",
-   "title": "SAYLOR: \"Bitcoin’s elliptic curve cryptography is secure.\"",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20111",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-12T16:37:30+00:00",
-   "url": "https://t.me/bricsnews/20111",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇱🇵🇸 Israeli military says it eliminated 8 Hamas operatives across Gaza in just 24 hours, including sniper cell leaders and nava…",
-   "body": "JUST IN: 🇮🇱🇵🇸 Israeli military says it eliminated 8 Hamas operatives across Gaza in just 24 hours, including sniper cell leaders and naval operatives.\n@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73892",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-12T16:28:56+00:00",
-   "url": "https://t.me/cointelegraph/73892",
-   "section": "crypto",
-   "title": "JUST IN: Elon Musk puts the probability of AI superintelligence arriving by 2028 at \"~100%.\"",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20110",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-12T16:18:16+00:00",
-   "url": "https://t.me/bricsnews/20110",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇬🇧 UK defense technology chief warns of a potential \"seven-minute war\" driven by AI cyberattacks.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20109",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-12T15:32:16+00:00",
-   "url": "https://t.me/bricsnews/20109",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇸 Drone footage reveals widespread destruction following explosions at a Serbian explosives factory.",
-   "body": "@BRICSNews"
   }
  ]
 }
