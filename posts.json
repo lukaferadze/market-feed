@@ -1,6 +1,66 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20235",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-19T04:01:21+00:00",
+   "url": "https://t.me/bricsnews/20235",
+   "section": "geopolitical",
+   "title": "JUST IN: NATO calls on industries to prepare for the possibility of war.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20234",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-19T02:56:38+00:00",
+   "url": "https://t.me/bricsnews/20234",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇮🇱 US State Department notifies Congress of proposed transfer of tens of thousands of heavy bombs to Israel.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12492",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-19T01:53:31+00:00",
+   "url": "https://t.me/ninjanewstr/12492",
+   "section": "fundamental",
+   "title": "Anthropic, Claude'da yapay zeka Ar-Ge ilerlemesini bilinçli olarak yavaşlatmak için koruma önlemlerini genişletiyor.",
+   "body": "Yeni Opus modeli, büyük dil modeli ön eğitim araştırmalarını ve mimari çalışmalarını aktif olarak engelleyecek. Opus 5.5 ötesindeki ilerlemeleri sınırlamak için açık model eğitimini değiştirdi; iç araştırma modelleri bu sınırlamalardan muaf tutulacak. $ANT"
+  },
+  {
+   "id": "bricsnews/20233",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-19T01:08:25+00:00",
+   "url": "https://t.me/bricsnews/20233",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇮🇱 Trump administration bypasses Congress to advance nearly $7,000,000,000 in weapons to Israel.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20232",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-19T00:52:36+00:00",
+   "url": "https://t.me/bricsnews/20232",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇯🇵 Japan plans largest military expansion since World War II.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12491",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-19T00:36:18+00:00",
+   "url": "https://t.me/ninjanewstr/12491",
+   "section": "fundamental",
+   "title": "Amazon, Vistra'nın Beaver Valley nükleer tesisinde 10 reaktörlü SMR projesine yatırım planlıyor ve tesisten 1,8 GW kapasite için 20 yıllı…",
+   "body": "Amazon, Vistra'nın Beaver Valley nükleer tesisinde 10 reaktörlü SMR projesine yatırım planlıyor ve tesisten 1,8 GW kapasite için 20 yıllık elektrik alım anlaşması arıyor. $VST $VST"
+  },
+  {
    "id": "ninjanewstr/12490",
    "channel": "ninjanewstr",
    "source": "Ninja News",
@@ -2369,26 +2429,6 @@
    "section": "geopolitical",
    "title": "JUST IN: 🇷🇸 Massive explosion at explosives factory near Belgrade, Serbia.",
    "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20101",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-12T01:43:49+00:00",
-   "url": "https://t.me/bricsnews/20101",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇮🇱 President Trump says \"it was time\" for Netanyahu to be replaced as Israel's Prime Minister.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12445",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-12T01:00:53+00:00",
-   "url": "https://t.me/ninjanewstr/12445",
-   "section": "fundamental",
-   "title": "Anthropic, Nasdaq-100 endeksine dahil edildi. CoreWeave ise endeksten çıkarıldı. $ANT $CRWV",
-   "body": ""
   }
  ]
 }
