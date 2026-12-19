@@ -1,6 +1,26 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20236",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-19T08:43:23+00:00",
+   "url": "https://t.me/bricsnews/20236",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱🇵🇸 Israel begins large-scale military operation in the West Bank, Palestine.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74014",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-19T06:54:34+00:00",
+   "url": "https://t.me/cointelegraph/74014",
+   "section": "crypto",
+   "title": "ETF FLOWS: Bitcoin spot ETFs just broke out of a six-day outflow streak, while Ether spot ETFs saw a second consecutive day of inflows.",
+   "body": "Daily net flows for December 18th:\nBTC: +$12.55M\nETH: +$43.00M\nNews | Markets | YouTube"
+  },
+  {
    "id": "bricsnews/20235",
    "channel": "bricsnews",
    "source": "BRICS News",
@@ -2379,56 +2399,6 @@
    "section": "crypto",
    "title": "LATEST: 16 years ago today, Satoshi shipped Bitcoin v0.3.19, logged off, and ghosted the internet forever.",
    "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20106",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-12T08:45:11+00:00",
-   "url": "https://t.me/bricsnews/20106",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇸 700 people injured in Serbia following major explosion at military munitions factory near Belgrade.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73889",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-12T07:54:06+00:00",
-   "url": "https://t.me/cointelegraph/73889",
-   "section": "crypto",
-   "title": "JUST IN: MetaMask is shutting down Validator and Pooled Staking on January 31, 2027, so if your $ETH is staked there, unstake and claim b…",
-   "body": "JUST IN: MetaMask is shutting down Validator and Pooled Staking on January 31, 2027, so if your $ETH is staked there, unstake and claim before the deadline.\nLiquid staking through Lido and Rocket Pool stays untouched.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20105",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-12T05:13:11+00:00",
-   "url": "https://t.me/bricsnews/20105",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇳🇨🇦 India and Canada finalize new trade agreement.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20104",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-12T05:01:11+00:00",
-   "url": "https://t.me/bricsnews/20104",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇨🇳 US warns China's growing weapons arsenal poses an increasing threat to stability.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20103",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-12T04:26:08+00:00",
-   "url": "https://t.me/bricsnews/20103",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇸 Massive explosion at explosives factory near Belgrade, Serbia.",
-   "body": "@BRICSNews"
   }
  ]
 }
