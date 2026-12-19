@@ -1,6 +1,46 @@
 {
  "posts": [
   {
+   "id": "cointelegraph/74016",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-19T15:17:16+00:00",
+   "url": "https://t.me/cointelegraph/74016",
+   "section": "crypto",
+   "title": "BIG: Every year $BTC has closed with 3 or more red quarters, the bear market bottom printed within weeks of year end.",
+   "body": "It happened in 2014, 2018 and 2022, and 2026 is on track to be the 4th.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20238",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-19T14:25:07+00:00",
+   "url": "https://t.me/bricsnews/20238",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇪🇪🇷🇺 Estonia says Russia is preparing for war with NATO.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20237",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-19T12:11:20+00:00",
+   "url": "https://t.me/bricsnews/20237",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷 Iranian President says the enemy is using economic pressure to force Iran to surrender after military efforts failed.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74015",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-19T11:38:07+00:00",
+   "url": "https://t.me/cointelegraph/74015",
+   "section": "crypto",
+   "title": "THROWBACK: In August of 2018, Elon Musk said, \"At this point, I want ETH even if it is a scam\"",
+   "body": "Do you think he still wants $ETH?\nNews | Markets | YouTube"
+  },
+  {
    "id": "bricsnews/20236",
    "channel": "bricsnews",
    "source": "BRICS News",
@@ -2359,46 +2399,6 @@
    "section": "geopolitical",
    "title": "JUST IN: 🇷🇸 Drone footage reveals widespread destruction following explosions at a Serbian explosives factory.",
    "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20108",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-12T13:40:51+00:00",
-   "url": "https://t.me/bricsnews/20108",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇦🇺🇸 Ukrainian President Zelensky urges President Trump to pressure Putin to end the war.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73891",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-12T12:31:36+00:00",
-   "url": "https://t.me/cointelegraph/73891",
-   "section": "crypto",
-   "title": "HUGE: Vitalik says we're in a \"cybersecurity apocalypse,\" which makes mandatory backdoors an even worse idea.",
-   "body": "His fix is to aggressively minimize all data collection, period.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20107",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-12T11:28:47+00:00",
-   "url": "https://t.me/bricsnews/20107",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇨🇺 US reportedly tells Cuban leaders to step down or face a military invasion.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73890",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-12T11:06:53+00:00",
-   "url": "https://t.me/cointelegraph/73890",
-   "section": "crypto",
-   "title": "LATEST: 16 years ago today, Satoshi shipped Bitcoin v0.3.19, logged off, and ghosted the internet forever.",
-   "body": "News | Markets | YouTube"
   }
  ]
 }
