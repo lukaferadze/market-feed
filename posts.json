@@ -1,6 +1,36 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20243",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-19T21:35:45+00:00",
+   "url": "https://t.me/bricsnews/20243",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱 Fires erupt on Tel Aviv highways as masked Netanyahu supporters escalate protests in Israel.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74019",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-19T21:00:50+00:00",
+   "url": "https://t.me/cointelegraph/74019",
+   "section": "crypto",
+   "title": "MARKETS: Wall Street can't find a single bear for 2027, per Rand Group.",
+   "body": "Every major S&P 500 target lands above Friday's 7,301 close, and even Bank of America, one of the most cautious, sees 7,800.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20242",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-19T19:42:21+00:00",
+   "url": "https://t.me/bricsnews/20242",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇺🇺🇸 Cuba promises \"hell on Earth\" if US attacks.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "cointelegraph/74018",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -2349,36 +2379,6 @@
    "section": "geopolitical",
    "title": "JUST IN: 🇨🇦🇮🇳 Canada and India officially sign trade and defense deals to strengthen relations.",
    "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73895",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-12T21:33:30+00:00",
-   "url": "https://t.me/cointelegraph/73895",
-   "section": "crypto",
-   "title": "MARKET: This week only added $18.72B to the Total Crypto Market.",
-   "body": "There are just over 2 weeks left of 2026.\nWhere will we end?\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20115",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-12T20:14:57+00:00",
-   "url": "https://t.me/bricsnews/20115",
-   "section": "geopolitical",
-   "title": "JUST IN: Indian politician calls for advancing trade corridor connecting India, Iran, Russia and Europe.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73894",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-12T19:32:36+00:00",
-   "url": "https://t.me/cointelegraph/73894",
-   "section": "crypto",
-   "title": "BIG: There's 3.4x more $ETH waiting to leave staking than to get in right now.",
-   "body": "About 1.5M ETH, roughly $2.2B, is stuck in the exit queue facing a 27-day wait, against just 444K ETH trying to enter.\nNews | Markets | YouTube"
   }
  ]
 }
