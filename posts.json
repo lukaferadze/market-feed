@@ -1,6 +1,36 @@
 {
  "posts": [
   {
+   "id": "cointelegraph/74022",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-20T06:36:21+00:00",
+   "url": "https://t.me/cointelegraph/74022",
+   "section": "crypto",
+   "title": "MARKETS: CryptoQuant CEO Ki Young Ju says Bitcoin may have to wait for stocks to bottom first.",
+   "body": "He suggests building long-term positions slowly before February.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20245",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-20T06:00:24+00:00",
+   "url": "https://t.me/bricsnews/20245",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷🇺🇸 Iran says it continues to refine its oil and develop alternative export routes despite sanctions and US blockade.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20244",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-20T05:02:35+00:00",
+   "url": "https://t.me/bricsnews/20244",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸 Western intelligence agencies are becoming more hesitant to share intelligence with US.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "cointelegraph/74021",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -2319,36 +2349,6 @@
    "section": "crypto",
    "title": "PAIN: Bitcoin has fallen below Fire Sale.",
    "body": "This has happened before, but Bitcoin has never fallen this deep before.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73898",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-13T03:30:38+00:00",
-   "url": "https://t.me/cointelegraph/73898",
-   "section": "crypto",
-   "title": "JUST IN: One of Kaspa's biggest wallets just got emptied, and the on-chain message left behind blames a Ledger signing bug.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20120",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-13T02:23:39+00:00",
-   "url": "https://t.me/bricsnews/20120",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇷🇺🇺🇦 President Trump says Russian President Putin wants a peace deal more than Ukrainian President Zelensky.",
-   "body": "\"Russia is a big country. Ukraine is not.\"\n@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73897",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-13T01:33:57+00:00",
-   "url": "https://t.me/cointelegraph/73897",
-   "section": "crypto",
-   "title": "UPDATE: Just 21% of months for spot $XRP ETFs have closed in net outflows, but November and December are both red so far.",
-   "body": "News | Markets | YouTube"
   }
  ]
 }
