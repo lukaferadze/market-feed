@@ -1,6 +1,26 @@
 {
  "posts": [
   {
+   "id": "cointelegraph/74021",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-20T01:03:52+00:00",
+   "url": "https://t.me/cointelegraph/74021",
+   "section": "crypto",
+   "title": "NEW: Nickolas Moran wants to mine Bitcoin from solar-powered satellites in orbit, per his US patent application filed in May 2025.",
+   "body": "His own filing estimates one block every 2 to 3 years.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74020",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-19T23:01:35+00:00",
+   "url": "https://t.me/cointelegraph/74020",
+   "section": "crypto",
+   "title": "REKT: Zero memecoins launched in 2026 have hit a $1B market cap, per DWF Labs.",
+   "body": "2024 had ten.\nNews | Markets | YouTube"
+  },
+  {
    "id": "bricsnews/20243",
    "channel": "bricsnews",
    "source": "BRICS News",
@@ -2329,56 +2349,6 @@
    "section": "crypto",
    "title": "UPDATE: Just 21% of months for spot $XRP ETFs have closed in net outflows, but November and December are both red so far.",
    "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20119",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-13T01:03:25+00:00",
-   "url": "https://t.me/bricsnews/20119",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇱 Benjamin Netanyahu vows to return Israel to \"the Jewish people and their loyal partners\" as protests erupt.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73896",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-13T00:34:12+00:00",
-   "url": "https://t.me/cointelegraph/73896",
-   "section": "crypto",
-   "title": "HUGE: Over $30B in $BTC left quantum-exposed addresses in about a week after the NSA warning, per Chainalysis.",
-   "body": "That took 610,000+ transactions, and only 3% of the tracked dormant coins went straight to exchanges.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20118",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-13T00:31:37+00:00",
-   "url": "https://t.me/bricsnews/20118",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇳🇬 Nigerian presidential candidate Atiku Abubakar survives assassination attempt after gunmen open fire on his convoy.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20117",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-12T22:53:41+00:00",
-   "url": "https://t.me/bricsnews/20117",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇱 Israel's former National Security Minister Itamar Ben-Gvir hit by water cannons as police attempt to disperse protesters and…",
-   "body": "JUST IN: 🇮🇱 Israel's former National Security Minister Itamar Ben-Gvir hit by water cannons as police attempt to disperse protesters and rioters.\n@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20116",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-12T22:39:11+00:00",
-   "url": "https://t.me/bricsnews/20116",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇨🇦🇮🇳 Canada and India officially sign trade and defense deals to strengthen relations.",
-   "body": "@BRICSNews"
   }
  ]
 }
