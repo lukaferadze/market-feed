@@ -1,6 +1,46 @@
 {
  "posts": [
   {
+   "id": "cointelegraph/74024",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-20T17:04:02+00:00",
+   "url": "https://t.me/cointelegraph/74024",
+   "section": "crypto",
+   "title": "HACKED: Up to 350,000 Albertans may have had their SINs, health care numbers and addresses leaked in a cyberattack on the provincial gove…",
+   "body": "HACKED: Up to 350,000 Albertans may have had their SINs, health care numbers and addresses leaked in a cyberattack on the provincial government.\nThe hackers got in through a testing system that had real data in it, and Premier Danielle Smith defended using it: \"You have to use real-world data.\"\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74023",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-20T15:34:59+00:00",
+   "url": "https://t.me/cointelegraph/74023",
+   "section": "crypto",
+   "title": "AI: 6.1% of US households now pay for AI, double the start of the year, per a16z.",
+   "body": "Over two-thirds of them choose ChatGPT.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "ninjanewstr/12493",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-20T14:18:44+00:00",
+   "url": "https://t.me/ninjanewstr/12493",
+   "section": "fundamental",
+   "title": "Mahkeme, Kathleen'in kendisini Ondo CEO'su olarak atamasının usulüne uygun olduğuna, De Bode'un tüm pozisyonlardan uzaklaştırılmasına ve…",
+   "body": "Mahkeme, Kathleen'in kendisini Ondo CEO'su olarak atamasının usulüne uygun olduğuna, De Bode'un tüm pozisyonlardan uzaklaştırılmasına ve Chen'in yönetici olmadığına hükmetti. (WSJ)"
+  },
+  {
+   "id": "bricsnews/20247",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-20T14:03:34+00:00",
+   "url": "https://t.me/bricsnews/20247",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇶 Tanker reports damage after being struck by a projectile south of Al Faw, Iraq.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "bricsnews/20246",
    "channel": "bricsnews",
    "source": "BRICS News",
@@ -2269,76 +2309,6 @@
    "section": "crypto",
    "title": "MARKET: Circle just minted a net $1.2B $USDC this week, the first real sign of life after the stablecoin bled $8.7B in redemptions over t…",
    "body": "MARKET: Circle just minted a net $1.2B $USDC this week, the first real sign of life after the stablecoin bled $8.7B in redemptions over the past year.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20127",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-13T17:24:44+00:00",
-   "url": "https://t.me/bricsnews/20127",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸 New \"highly contagious\" COVID variant spreads across the United States, causing cases to surge.",
-   "body": "Experts say the variant is \"very, very contagious\" with symptoms like fatigue, fever, headache, and severe sore throat.\n@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20126",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-13T17:16:33+00:00",
-   "url": "https://t.me/bricsnews/20126",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇨🇳 China executes former government official for accepting $325,000,000 in bribes.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20125",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-13T16:41:59+00:00",
-   "url": "https://t.me/bricsnews/20125",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇨🇳🇺🇸 Chinese President Xi Jinping lands in Miami, USA for the G20 Summit.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73900",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-13T16:27:51+00:00",
-   "url": "https://t.me/cointelegraph/73900",
-   "section": "crypto",
-   "title": "BIG: Strive CEO Matt Cole just dropped a Sunday Bitcoin tracker chart of his 44,210 $BTC stack, teasing another buy.",
-   "body": "Is he coming for Saylor's playbook?\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20124",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-13T16:08:31+00:00",
-   "url": "https://t.me/bricsnews/20124",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇸🇦🇺🇸 Saudi Defense Minister to urge President Trump to ease tensions with Iran.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20123",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-13T15:24:14+00:00",
-   "url": "https://t.me/bricsnews/20123",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇱 Israel's new Prime Minister Gadi Eisenkot rejects US-backed plan to strike Iran.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20122",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-13T13:08:54+00:00",
-   "url": "https://t.me/bricsnews/20122",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇱 Israel says it plans to pursue peace with the Palestinians, Lebanon and Syria.",
-   "body": "@BRICSNews"
   }
  ]
 }
