@@ -1,6 +1,26 @@
 {
  "posts": [
   {
+   "id": "cointelegraph/74030",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-21T00:21:04+00:00",
+   "url": "https://t.me/cointelegraph/74030",
+   "section": "crypto",
+   "title": "NOW: Coinbase CEO Brian Armstrong says what works in crypto now is Bitcoin, stablecoins, 24/7 tokenized stocks, instant DeFi lending and…",
+   "body": "NOW: Coinbase CEO Brian Armstrong says what works in crypto now is Bitcoin, stablecoins, 24/7 tokenized stocks, instant DeFi lending and AI that manages money.\n“Most crypto tokens were noise and speculation.”\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74029",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-20T22:03:22+00:00",
+   "url": "https://t.me/cointelegraph/74029",
+   "section": "crypto",
+   "title": "CHALLENGER: Matt Cole says they're stacking more.",
+   "body": "News | Markets | YouTube"
+  },
+  {
    "id": "cointelegraph/74028",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -2309,26 +2329,6 @@
    "section": "geopolitical",
    "title": "JUST IN: 🇺🇸🇮🇷 President Trump says US may attack Iran soon \"to finish it all up.\"",
    "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20133",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-13T23:37:40+00:00",
-   "url": "https://t.me/bricsnews/20133",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇺🇺🇸 Russia proposes partnering with the US to fund Ukraine's reconstruction once the war ends.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73903",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-13T22:02:01+00:00",
-   "url": "https://t.me/cointelegraph/73903",
-   "section": "crypto",
-   "title": "TODAY: CZ says BNB Chain's post-quantum migration is moving along, with a demo prototype ready and testnet coming soon.",
-   "body": "News | Markets | YouTube"
   }
  ]
 }
