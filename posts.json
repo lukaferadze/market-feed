@@ -1,6 +1,146 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20267",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-21T22:08:17+00:00",
+   "url": "https://t.me/bricsnews/20267",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺 President Putin visits Russia's top nuclear research institute in Gatchina.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20266",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-21T21:51:55+00:00",
+   "url": "https://t.me/bricsnews/20266",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇰🇼 Kuwait says it is intercepting missile and drone attack.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74053",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-21T19:45:01+00:00",
+   "url": "https://t.me/cointelegraph/74053",
+   "section": "crypto",
+   "title": "JUST IN: U.S.",
+   "body": "Congress passes bipartisan legislation banning prediction market bets on deaths, assassinations and wars, sending the bill to President Trump for approval.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "ninjanewstr/12498",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-21T19:30:10+00:00",
+   "url": "https://t.me/ninjanewstr/12498",
+   "section": "fundamental",
+   "title": "Anthropic, Claude Opus 5.6 ve Claude Sonnet 5.6 modellerini tanıttı. (RTRS)",
+   "body": ""
+  },
+  {
+   "id": "bricsnews/20265",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-21T19:02:09+00:00",
+   "url": "https://t.me/bricsnews/20265",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇵🇹 Portugal's largest bank hit by AI cyberattack, temporarily suspends access to its website and mobile app.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20264",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-21T18:42:06+00:00",
+   "url": "https://t.me/bricsnews/20264",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷🇺🇸 Iran says it destroyed a second US drone today near the Strait of Hormuz.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74052",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-21T18:04:20+00:00",
+   "url": "https://t.me/cointelegraph/74052",
+   "section": "crypto",
+   "title": "Where is finance heading next? We put the people building it on one stage.",
+   "body": "• Tony Ashraf, BlackRock\n• Matthew Roszak, Bloq\n• Krista Lynch, Grayscale\n• Jaya Bhatia, UBS\n• Peter Hughes, Apex Group\n• Sean Ballard, Bybit\n• Arnaud Simeray, Dune\n• Azeem Khan, Miden\n• Stephen Richardson, Fireblocks\n• Iskandar Vanblarcum, Cryptocom\n• Quynh Ho, GSR\n• Pierre-Luc Dallaire-Demers, Pauli Group\n• Paula Naoufal, CNN\n• John Lilic, Tria\nFrom a $1M Bitcoin call to the case for quantum money, here's what they told us at LONGITUDE Abu Dhabi 👇\nBig things are coming in 2027. Stay tuned.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "ninjanewstr/12497",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-21T17:46:50+00:00",
+   "url": "https://t.me/ninjanewstr/12497",
+   "section": "fundamental",
+   "title": "ABD, Irak'ta İranlı unsurları hedef alan bir saldırı düzenledi. (Axios/RTRS)",
+   "body": ""
+  },
+  {
+   "id": "bricsnews/20263",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-21T17:45:25+00:00",
+   "url": "https://t.me/bricsnews/20263",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇳🇺🇸 China tells the US it will take \"all necessary measures\" to protect Cuba.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74050",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-21T17:10:02+00:00",
+   "url": "https://t.me/cointelegraph/74050",
+   "section": "crypto",
+   "title": "NEW: Michael Burry says he is getting close to shorting Anthropic after its stock surged 27% last week.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20262",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-21T16:54:30+00:00",
+   "url": "https://t.me/bricsnews/20262",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇪🇸 Spain's traffic authority hit by AI cyberattack that could disrupt services for days.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20261",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-21T16:31:01+00:00",
+   "url": "https://t.me/bricsnews/20261",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇨🇳 Chinese-made software with a security flaw discovered deep in a US military branch’s IT supply chain.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74047",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-21T16:05:01+00:00",
+   "url": "https://t.me/cointelegraph/74047",
+   "section": "crypto",
+   "title": "NEW: Stripe’s Bridge receives final OCC approval to operate a national trust bank offering stablecoin issuance and custody services.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20260",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-21T15:37:06+00:00",
+   "url": "https://t.me/bricsnews/20260",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱🇮🇷 Former Israeli Prime Minister Netanyahu calls for another attack on Iran, says Eisenkot and Lieberman scrapped plans for a…",
+   "body": "JUST IN: 🇮🇱🇮🇷 Former Israeli Prime Minister Netanyahu calls for another attack on Iran, says Eisenkot and Lieberman scrapped plans for a major strike.\n@BRICSNews"
+  },
+  {
    "id": "cointelegraph/74046",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -2179,206 +2319,6 @@
    "section": "crypto",
    "title": "ALERT: Bitcoin falls below $46,000, down 5.21% in the past 24 hours.",
    "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73926",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-14T22:06:01+00:00",
-   "url": "https://t.me/cointelegraph/73926",
-   "section": "crypto",
-   "title": "NEW: Solana says it is on track to introduce post-quantum asset security on its mainnet by March 31, 2027.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "ninjanewstr/12452",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-14T21:58:48+00:00",
-   "url": "https://t.me/ninjanewstr/12452",
-   "section": "fundamental",
-   "title": "Nscale, Ionic Digital ile birleşme görüşmelerinin anlaşmasız sona erdiğini açıkladı. Google ve Broadcom geçen ay Nscale'e teklif sunmuştu.",
-   "body": ""
-  },
-  {
-   "id": "cointelegraph/73925",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-14T21:25:01+00:00",
-   "url": "https://t.me/cointelegraph/73925",
-   "section": "crypto",
-   "title": "BIG: Cloudflare announces a seven-year, $8.6 billion-plus deal with an undisclosed US AI company to provide CPU infrastructure and cloud…",
-   "body": "BIG: Cloudflare announces a seven-year, $8.6 billion-plus deal with an undisclosed US AI company to provide CPU infrastructure and cloud services.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "ninjanewstr/12451",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-14T21:15:09+00:00",
-   "url": "https://t.me/ninjanewstr/12451",
-   "section": "fundamental",
-   "title": "Cloudflare, büyük bir AI laboratuvarıyla 8,6 milyar dolar değerinde bilişim altyapısı anlaşması imzaladı. $NET",
-   "body": ""
-  },
-  {
-   "id": "ninjanewstr/12450",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-14T21:05:09+00:00",
-   "url": "https://t.me/ninjanewstr/12450",
-   "section": "fundamental",
-   "title": "Oracle 2. çeyrek düzeltilmiş hisse başına kazanç 2,04 dolar oldu, beklenti 1,89 dolardı.",
-   "body": "Bulut gelirleri (IaaS + SaaS) 14,33 milyar dolar, beklenti 13,39 milyar dolardı.\nMali yıl düzeltilmiş EPS öngörüsü 8,10 doların üzerinde, beklenti 8,16 dolardı. $ORCL"
-  },
-  {
-   "id": "cointelegraph/73924",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-14T20:56:01+00:00",
-   "url": "https://t.me/cointelegraph/73924",
-   "section": "crypto",
-   "title": "UPDATE: Bitcoin demand has turned positive for the first time since October, reaching 70,057 $BTC after hitting its lowest level since 20…",
-   "body": "UPDATE: Bitcoin demand has turned positive for the first time since October, reaching 70,057 $BTC after hitting its lowest level since 2016 in November, according to CryptoQuant.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20154",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-14T20:26:37+00:00",
-   "url": "https://t.me/bricsnews/20154",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇷 Iranian security chief Mohsen Rezaei says Iran no longer expects the war to end with the US and Israel.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20153",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-14T20:02:12+00:00",
-   "url": "https://t.me/bricsnews/20153",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇷🇺🇸 Iran begins efforts to break US naval blockade.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20152",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-14T19:48:23+00:00",
-   "url": "https://t.me/bricsnews/20152",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇮🇳 President Trump says he will sign a trade deal with India at G20 summit.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73923",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-14T19:30:07+00:00",
-   "url": "https://t.me/cointelegraph/73923",
-   "section": "crypto",
-   "title": "NEW: The CFTC will convene industry experts on Dec.",
-   "body": "15 to discuss moving derivatives markets to 24/7 trading, including tokenization, margin requirements and operational readiness.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20150",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-14T19:28:04+00:00",
-   "url": "https://t.me/bricsnews/20150",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇩🇪🇷🇺 Germany says it is wants to restore peace with Russia and is ready for negotiations.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12449",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-14T19:13:50+00:00",
-   "url": "https://t.me/ninjanewstr/12449",
-   "section": "fundamental",
-   "title": "Principal Financial, müşterilerin sisteme giriş yapabildiğini ve hesaplarını görebildiğini açıkladı. $PFG",
-   "body": ""
-  },
-  {
-   "id": "cointelegraph/73921",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-14T18:50:23+00:00",
-   "url": "https://t.me/cointelegraph/73921",
-   "section": "crypto",
-   "title": "BIG: Amazon is investing a further S$12B in Singapore cloud infrastructure from 2024 to 2028.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20149",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-14T18:33:27+00:00",
-   "url": "https://t.me/bricsnews/20149",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇳 Indian Prime Minister Modi says India is the fastest-growing major economy.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20148",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-14T18:15:27+00:00",
-   "url": "https://t.me/bricsnews/20148",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇺🇺🇦 Russian President Putin says Russia is ready to work with Ukraine, the US and Europe to end the war.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20147",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-14T17:02:29+00:00",
-   "url": "https://t.me/bricsnews/20147",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇨🇳 President Trump says he hopes to reach a deal with Chinese President Xi Jinping to send oil to China for refining.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20146",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-14T16:58:49+00:00",
-   "url": "https://t.me/bricsnews/20146",
-   "section": "geopolitical",
-   "title": "JUST IN: US President Donald Trump, Indian Prime Minister Modi and Chinese President Xi Jinping walk out together at the G20 Summit.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20145",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-14T16:47:44+00:00",
-   "url": "https://t.me/bricsnews/20145",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸 World leaders pose for a group photo at the G20 summit hosted by President Trump in the United States.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20144",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-14T16:24:53+00:00",
-   "url": "https://t.me/bricsnews/20144",
-   "section": "geopolitical",
-   "title": "JUST IN: Chinese President Xi Jinping, US President Donald Trump and Turkish President Erdoğan together at the G20 summit.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73920",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-14T15:47:01+00:00",
-   "url": "https://t.me/cointelegraph/73920",
-   "section": "crypto",
-   "title": "ALERT: Trezor confirms 114K customers were affected by a data breach at its logistics partner Skladon.",
-   "body": "The partner failed to anonymize customer data as required by Trezor’s data policy.\nNews | Markets | YouTube"
   }
  ]
 }
