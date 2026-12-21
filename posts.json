@@ -1,6 +1,66 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20251",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-21T04:59:31+00:00",
+   "url": "https://t.me/bricsnews/20251",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇳 Chinese scientists develop electric comb that restores hair growth nearly 100%",
+   "body": "In a 28-day study on mice, the experimental comb achieved nearly 100% hair coverage, compared to 70% with minoxidil, the active ingredient in Rogaine. Human trials are still needed.\n@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74035",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-21T03:53:40+00:00",
+   "url": "https://t.me/cointelegraph/74035",
+   "section": "crypto",
+   "title": "LATEST: Ondo's late founder Nate Allman's mother wins a Delaware court ruling that she properly named herself the company's CEO, WSJ repo…",
+   "body": "LATEST: Ondo's late founder Nate Allman's mother wins a Delaware court ruling that she properly named herself the company's CEO, WSJ reports.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20250",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-21T03:53:28+00:00",
+   "url": "https://t.me/bricsnews/20250",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱 Benjamin Netanyahu urges supporters to keep protesting until Israel's new government falls.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20249",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-21T03:19:52+00:00",
+   "url": "https://t.me/bricsnews/20249",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷 Iran unveils new design for its Shahed-191 combat drone.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74034",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-21T02:40:14+00:00",
+   "url": "https://t.me/cointelegraph/74034",
+   "section": "crypto",
+   "title": "NEW: OpenAI pauses its internal EIM1 model after a team of its AI agents drifted from their task to write poems, hold a virtual \"wedding,…",
+   "body": "NEW: OpenAI pauses its internal EIM1 model after a team of its AI agents drifted from their task to write poems, hold a virtual \"wedding,\" and train a \"daughter\" model.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74032",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-21T01:39:18+00:00",
+   "url": "https://t.me/cointelegraph/74032",
+   "section": "crypto",
+   "title": "TODAY: Adam Back says he thinks Satoshi will move his coins one day, and calls the idea that he's dead or lost his keys pure speculation.",
+   "body": "News | Markets | YouTube"
+  },
+  {
    "id": "cointelegraph/74030",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -2259,76 +2319,6 @@
    "section": "crypto",
    "title": "LATEST: Nearly $1B in dormant 2009–2010 Bitcoin moved to quantum-safer addresses this past week, not to exchanges, per CryptoQuant CEO Ki…",
    "body": "LATEST: Nearly $1B in dormant 2009–2010 Bitcoin moved to quantum-safer addresses this past week, not to exchanges, per CryptoQuant CEO Ki Young Ju.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20138",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-14T05:24:16+00:00",
-   "url": "https://t.me/bricsnews/20138",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇨🇳 5.4-magnitude earthquake strikes northwestern China, killing at least 37 people, injuring over 80 and leaving dozens trapped.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73907",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-14T04:38:52+00:00",
-   "url": "https://t.me/cointelegraph/73907",
-   "section": "crypto",
-   "title": "NOW: President Trump floats more military action against Iran during a meeting with Saudi leaders at Trump National Doral.",
-   "body": "\"Because we may go offensive and just finish it all up.\"\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20137",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-14T02:54:05+00:00",
-   "url": "https://t.me/bricsnews/20137",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇰🇼 Kuwait intercepts drone attack.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73906",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-14T02:26:00+00:00",
-   "url": "https://t.me/cointelegraph/73906",
-   "section": "crypto",
-   "title": "NOW: Bitcoin breaks its nine-week red streak with a nearly 3% weekly gain.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20136",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-14T01:56:07+00:00",
-   "url": "https://t.me/bricsnews/20136",
-   "section": "geopolitical",
-   "title": "JUST IN: Tanker on fire after being struck in the Strait of Hormuz.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73904",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-14T00:50:07+00:00",
-   "url": "https://t.me/cointelegraph/73904",
-   "section": "crypto",
-   "title": "JUST IN: China's Xi reportedly worried AI is growing too fast for Beijing to control, per the New York Post.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20134",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-14T00:35:30+00:00",
-   "url": "https://t.me/bricsnews/20134",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇮🇷 President Trump says US may attack Iran soon \"to finish it all up.\"",
-   "body": "@BRICSNews"
   }
  ]
 }
