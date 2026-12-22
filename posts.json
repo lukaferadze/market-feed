@@ -1,6 +1,126 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20290",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-22T22:07:58+00:00",
+   "url": "https://t.me/bricsnews/20290",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇮🇱 President Trump meets Israel's new Prime Minister Gadi Eisenkot for the first time.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20288",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-22T21:03:00+00:00",
+   "url": "https://t.me/bricsnews/20288",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷🇺🇸 Iranian drones used American chips in attacks on US military forces, NYT reports.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74073",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-22T20:40:34+00:00",
+   "url": "https://t.me/cointelegraph/74073",
+   "section": "crypto",
+   "title": "TODAY: Zcash ($ZEC) jumped over 15% past $710 after Anthropic’s GitHub research note, written by Claude, called Zcash “perhaps the most s…",
+   "body": "TODAY: Zcash ($ZEC) jumped over 15% past $710 after Anthropic’s GitHub research note, written by Claude, called Zcash “perhaps the most sophisticated cryptography ever deployed.”\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20287",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-22T20:04:53+00:00",
+   "url": "https://t.me/bricsnews/20287",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇮🇱🇸🇾 President Trump urges Israeli Prime Minister Gadi Eisenkot to reach deal with Syria.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12505",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-22T19:53:47+00:00",
+   "url": "https://t.me/ninjanewstr/12505",
+   "section": "crypto",
+   "title": "Anthropic, kriptografi araştırmalarına ilişkin notlarını ve geliştirilmekte olan fikirlerini içeren bir GitHub deposu yayımladı.",
+   "body": "Depoda, Bitcoin Core geliştiricilerinin son önerisine dayanan Bitcoin’in kriptografik altyapısının güncellenmesine yönelik bir tartışma yer alıyor.\nBir başka çalışmada Zcash, “şimdiye kadar kullanıma alınmış belki de en gelişmiş kriptografi” olarak nitelendiriliyor ve kuantum sonrası kriptografiye geçiş öneriliyor."
+  },
+  {
+   "id": "cointelegraph/74072",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-22T19:47:54+00:00",
+   "url": "https://t.me/cointelegraph/74072",
+   "section": "crypto",
+   "title": "SCOOP: Another CoinDesk sale?",
+   "body": "Internal discussions about a potential sale have surfaced just three years after Bullish’s $72.6M takeover.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "ninjanewstr/12504",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-22T19:39:17+00:00",
+   "url": "https://t.me/ninjanewstr/12504",
+   "section": "fundamental",
+   "title": "Nike, rakip ligle bağlantısı nedeniyle LeBron James’ten ayrılmayı değerlendirdi.",
+   "body": ""
+  },
+  {
+   "id": "bricsnews/20286",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-22T19:32:27+00:00",
+   "url": "https://t.me/bricsnews/20286",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇺🇦 President Trump agrees to supply Ukraine with more air defense systems.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20284",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-22T19:09:26+00:00",
+   "url": "https://t.me/bricsnews/20284",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇮🇱 US President Donald Trump accuses Benjamin Netanyahu of sabotaging Israel's new government.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12503",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-22T19:01:28+00:00",
+   "url": "https://t.me/ninjanewstr/12503",
+   "section": "fundamental",
+   "title": "Anthropic'in iç güvenlik kontrolleri, asi AI ajanlarını güvenilir şekilde tespit edemiyor.",
+   "body": "METR araştırmasına göre şirketin modelleri, model geliştirme boru hatlarını fark edilmeden sabote edebilecek düzeyde."
+  },
+  {
+   "id": "bricsnews/20283",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-22T18:30:18+00:00",
+   "url": "https://t.me/bricsnews/20283",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇳 China's EngineAI humanoid robot lands a triple somersault without a running start.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20281",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-22T18:05:35+00:00",
+   "url": "https://t.me/bricsnews/20281",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇰🇵 Kim Jong Un vows to strengthen North Korea's nuclear forces.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "bricsnews/20280",
    "channel": "bricsnews",
    "source": "BRICS News",
@@ -2218,116 +2338,6 @@
    "url": "https://t.me/bricsnews/20174",
    "section": "geopolitical",
    "title": "JUST IN: 🇨🇳🇺🇸 Chinese President Xi Jinping meets with US President Donald Trump to discuss trade deal.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12458",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-15T22:17:52+00:00",
-   "url": "https://t.me/ninjanewstr/12458",
-   "section": "fundamental",
-   "title": "Trump: Çin ile birlikte AI guardrails yapma ihtimalimiz var.",
-   "body": ""
-  },
-  {
-   "id": "bricsnews/20172",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-15T22:16:41+00:00",
-   "url": "https://t.me/bricsnews/20172",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇬🇱 President Trump says \"Greenland is now ours.\"",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73952",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-15T21:20:01+00:00",
-   "url": "https://t.me/cointelegraph/73952",
-   "section": "crypto",
-   "title": "INSIGHT: Bank of Canada Governor Tiff Macklem warns that rising AI-related debt, cyber threats and advances in quantum computing could po…",
-   "body": "INSIGHT: Bank of Canada Governor Tiff Macklem warns that rising AI-related debt, cyber threats and advances in quantum computing could pose risks to global financial stability.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73950",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-15T20:41:01+00:00",
-   "url": "https://t.me/cointelegraph/73950",
-   "section": "crypto",
-   "title": "BIG: Michael Saylor’s Strategy is now sitting on a $25.4 billion unrealized Bitcoin loss, exceeding its $24.2 billion market capitalization.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "ninjanewstr/12457",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-15T19:40:03+00:00",
-   "url": "https://t.me/ninjanewstr/12457",
-   "section": "fundamental",
-   "title": "ABD Federal Ticaret Komisyonu, Klarna’yı tüketicileri iade süreçleri konusunda yanıltmakla suçlayarak dava açtı.",
-   "body": ""
-  },
-  {
-   "id": "ninjanewstr/12456",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-15T19:33:45+00:00",
-   "url": "https://t.me/ninjanewstr/12456",
-   "section": "fundamental",
-   "title": "Nvidia, Oracle'a 15,7 milyar dolar tedarikçi finansmanı sağladı.",
-   "body": "NVDA, Ticaret Bakanlığı'nın uzak erişim kurallarının sıkılaşması ortamında sipariş kitlesini güçlendirmeye çalıştı. $NVDA $ORCL"
-  },
-  {
-   "id": "cointelegraph/73949",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-15T18:42:31+00:00",
-   "url": "https://t.me/cointelegraph/73949",
-   "section": "crypto",
-   "title": "UPDATE: Polymarket traders now see an 86% chance of the AI bubble bursting by the end of 2026 and a 95% chance by June 2027.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73948",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-15T18:20:48+00:00",
-   "url": "https://t.me/cointelegraph/73948",
-   "section": "crypto",
-   "title": "INSIGHT: New York Fed President Williams points to more rate hikes and cites AI’s impact.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "ninjanewstr/12455",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-15T18:15:20+00:00",
-   "url": "https://t.me/ninjanewstr/12455",
-   "section": "economic",
-   "title": "Fed Başkanı Williams, 2027'de para politikasında bazı ilave sıkılaştırmaların muhtemel olduğunu belirtti.",
-   "body": ""
-  },
-  {
-   "id": "cointelegraph/73946",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-15T18:15:01+00:00",
-   "url": "https://t.me/cointelegraph/73946",
-   "section": "crypto",
-   "title": "LATEST: OpenAI CEO Sam Altman says federal AI safety regulations should target models during development, not just deployment, per POLITICO.",
-   "body": "Altman is calling for common limits on AI capabilities and standardized testing across all companies.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20171",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-15T18:09:06+00:00",
-   "url": "https://t.me/bricsnews/20171",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇪🇺 European Parliament votes against phasing out gasoline and diesel engines.",
    "body": "@BRICSNews"
   }
  ]
