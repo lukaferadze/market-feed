@@ -1,6 +1,96 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20280",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-22T17:47:35+00:00",
+   "url": "https://t.me/bricsnews/20280",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇨🇺 US steps up preparations to potentially strike Cuba.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12502",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-22T17:42:55+00:00",
+   "url": "https://t.me/ninjanewstr/12502",
+   "section": "fundamental",
+   "title": "2027 yılı asgari ücreti: 36.521 TL oldu.",
+   "body": ""
+  },
+  {
+   "id": "cointelegraph/74069",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-22T17:20:01+00:00",
+   "url": "https://t.me/cointelegraph/74069",
+   "section": "crypto",
+   "title": "LATEST: S&P Global downgraded Nvidia’s credit rating from AA to AA- with a negative outlook, citing increased corporate governance risks.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74067",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-22T15:15:01+00:00",
+   "url": "https://t.me/cointelegraph/74067",
+   "section": "crypto",
+   "title": "NEW: Vitalik Buterin says EIP-8288 will enable private account abstraction on Ethereum, allowing users to manage multiple accounts and as…",
+   "body": "NEW: Vitalik Buterin says EIP-8288 will enable private account abstraction on Ethereum, allowing users to manage multiple accounts and assets without publicly linking them.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20279",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-22T14:44:23+00:00",
+   "url": "https://t.me/bricsnews/20279",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱🇮🇷 Netanyahu says Israel's new Prime Minister Eisenkot canceled planned strikes on Iran.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20278",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-22T14:18:14+00:00",
+   "url": "https://t.me/bricsnews/20278",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇦 President Zelensky says Ukraine has secured funding and weapons through the end of 2027.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12501",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-22T14:03:37+00:00",
+   "url": "https://t.me/ninjanewstr/12501",
+   "section": "crypto",
+   "title": "Bitmine, Coinbase, Kraken ve BNY, Ethereum'u kuantum saldırılarından korumak için ittifak kurdu.",
+   "body": ""
+  },
+  {
+   "id": "cointelegraph/74065",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-22T13:24:59+00:00",
+   "url": "https://t.me/cointelegraph/74065",
+   "section": "crypto",
+   "title": "JUST IN: Circle commits $300M to a partnership with Variational to bring derivatives trading to its Arc blockchain.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20277",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-22T12:35:35+00:00",
+   "url": "https://t.me/bricsnews/20277",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇦🇪 Another ship attacked off the UAE coast, all crew members safe.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "bricsnews/20276",
    "channel": "bricsnews",
    "source": "BRICS News",
@@ -2238,126 +2328,6 @@
    "url": "https://t.me/bricsnews/20171",
    "section": "geopolitical",
    "title": "JUST IN: 🇪🇺 European Parliament votes against phasing out gasoline and diesel engines.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20170",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-15T17:36:39+00:00",
-   "url": "https://t.me/bricsnews/20170",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇺 OpenAI, Anthropic and Meta jointly disrupt a scam aimed at recruiting soldiers for Russia's military.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20169",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-15T17:10:05+00:00",
-   "url": "https://t.me/bricsnews/20169",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇸🇾 Syria approves Elon Musk's Starlink satellite internet services.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73944",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-15T16:44:22+00:00",
-   "url": "https://t.me/cointelegraph/73944",
-   "section": "crypto",
-   "title": "TODAY: Trump says the US rejects global attempts to overregulate AI but remains open to establishing AI guardrails with China.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73942",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-15T16:26:01+00:00",
-   "url": "https://t.me/cointelegraph/73942",
-   "section": "crypto",
-   "title": "ALERT: Over 60% of Bitcoin’s supply is held at a loss despite ending a nine-week losing streak, according to K33 Research.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20168",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-15T16:19:36+00:00",
-   "url": "https://t.me/bricsnews/20168",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇳 India unveils armed humanoid robots.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20167",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-15T16:07:12+00:00",
-   "url": "https://t.me/bricsnews/20167",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇷🇺🇺🇦 President Trump urges Putin and Zelensky to negotiate, saying both sides need to make concessions to reach a deal.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20166",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-15T15:37:43+00:00",
-   "url": "https://t.me/bricsnews/20166",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇷 Iran vows to immediately strike any military base used by the US or Israel to attack it, regardless of location.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73940",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-15T15:30:01+00:00",
-   "url": "https://t.me/cointelegraph/73940",
-   "section": "crypto",
-   "title": "NEW: A Bitcoin whale moved 1,000 $BTC worth $46 million after 15.5 years of dormancy.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20165",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-15T14:32:28+00:00",
-   "url": "https://t.me/bricsnews/20165",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇺🇺🇦 Russia and Ukraine each release 500 prisoners of war.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12454",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-15T13:31:48+00:00",
-   "url": "https://t.me/ninjanewstr/12454",
-   "section": "fundamental",
-   "title": "ABD Kasım üretici fiyatları aylık %0,1 düştü (Beklenti: %0,1 ila %0,2 düşüş).",
-   "body": "Çekirdek PPI (gıda ve enerji hariç) aylık %0,4 yükseldi (Beklenti: %0,2).\nÇekirdek PPI yıllık %4,9 arttı (Beklenti: %5,1).\nDaha geniş temel gösterge de aylık %0,4 ve yıllık %4,9 yükseldi.\nEkim manşet PPI +%0,3'ten +%0,1'e revize edildi."
-  },
-  {
-   "id": "bricsnews/20164",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-15T12:01:40+00:00",
-   "url": "https://t.me/bricsnews/20164",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇺🇺🇸 Russia's Foreign Minister Lavrov seen chatting with Elon Musk, Marco Rubio and Steve Witkoff at Mar-a-Lago during G20 summit.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20163",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-15T11:47:55+00:00",
-   "url": "https://t.me/bricsnews/20163",
-   "section": "geopolitical",
-   "title": "JUST IN: LNG tanker catches fire after being struck by a projectile in the Strait of Hormuz.",
    "body": "@BRICSNews"
   }
  ]
