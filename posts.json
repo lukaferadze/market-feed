@@ -1,6 +1,76 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20271",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-22T02:18:38+00:00",
+   "url": "https://t.me/bricsnews/20271",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷 Iranian scientist who was assassinated yesterday was leading Iran's chemical weapons program, Axios reports.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20270",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-22T01:03:54+00:00",
+   "url": "https://t.me/bricsnews/20270",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷🇺🇸 Iran says it will soon end the US blockade in the Strait of Hormuz.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74058",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-22T01:02:52+00:00",
+   "url": "https://t.me/cointelegraph/74058",
+   "section": "crypto",
+   "title": "NOW: OpenAI introduces GPT-6.2 Cyber, its strongest model yet to spot exploits, patch them, and stress-test the fixes before launch.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "ninjanewstr/12499",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-22T00:27:04+00:00",
+   "url": "https://t.me/ninjanewstr/12499",
+   "section": "fundamental",
+   "title": "Kathleen Allman, Ondo'nun geçici başkanı olarak yeni CEO için yönetim kurulu arayışını başlattı.",
+   "body": ""
+  },
+  {
+   "id": "bricsnews/20269",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-22T00:21:27+00:00",
+   "url": "https://t.me/bricsnews/20269",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇨🇳 US moves to ban Chinese companies from accessing AI cloud services in American data centers.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74056",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-22T00:06:29+00:00",
+   "url": "https://t.me/cointelegraph/74056",
+   "section": "crypto",
+   "title": "JUST IN: Michael Novogratz's Galaxy Digital ordered to pay $100M over its scrapped $1.2B BitGo takeover, per Bloomberg.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20268",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-21T23:17:21+00:00",
+   "url": "https://t.me/bricsnews/20268",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷🇺🇸 Iran says it struck US Patriot air defense system in Kuwait.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "bricsnews/20267",
    "channel": "bricsnews",
    "source": "BRICS News",
@@ -2228,96 +2298,6 @@
    "url": "https://t.me/cointelegraph/73932",
    "section": "crypto",
    "title": "JUST IN: Over $86M liquidated in one hour, nearly all longs, as $BTC fell below $45K.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73931",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-15T03:23:12+00:00",
-   "url": "https://t.me/cointelegraph/73931",
-   "section": "crypto",
-   "title": "LATEST: Warren Buffett's will leaves $100M to his wife, $20M to each of his children, and at least $100K to each Berkshire HQ employee, p…",
-   "body": "LATEST: Warren Buffett's will leaves $100M to his wife, $20M to each of his children, and at least $100K to each Berkshire HQ employee, per AP.\nMost of his fortune is still set for charity under his 99% pledge.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20160",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-15T03:04:01+00:00",
-   "url": "https://t.me/bricsnews/20160",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇨🇳🇪🇺 Chinese President Xi Jinping pushes for closer ties with EU.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20159",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-15T02:01:54+00:00",
-   "url": "https://t.me/bricsnews/20159",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇨🇳🇺🇸 Chinese President Xi Jinping arrives at US President Donald Trump's Mar-a-Lago residence for G20 dinner.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20158",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-15T01:44:28+00:00",
-   "url": "https://t.me/bricsnews/20158",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇳🇺🇸 Indian Prime Minister Modi arrives at US President Donald Trump's Mar-a-Lago residence for G20 dinner.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73929",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-15T01:41:57+00:00",
-   "url": "https://t.me/cointelegraph/73929",
-   "section": "crypto",
-   "title": "NOW: Vitalik Buterin says Ethereum should move to 160-bit security long term, citing the risk of AI-driven cryptanalysis.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20157",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-15T01:19:34+00:00",
-   "url": "https://t.me/bricsnews/20157",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇹🇷🇺🇸 Turkish President Erdogan arrives at US President Donald Trump's Mar-a-Lago residence for G20 dinner.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20156",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-15T01:12:02+00:00",
-   "url": "https://t.me/bricsnews/20156",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇺🇺🇸 Russian Foreign Minister Lavrov arrives at US President Donald Trump's Mar-a-Lago residence for G20 dinner.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20155",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-14T23:38:43+00:00",
-   "url": "https://t.me/bricsnews/20155",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇻🇳 President Trump officially signs US trade deal with Vietnam at G20 summit.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73927",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-14T22:56:01+00:00",
-   "url": "https://t.me/cointelegraph/73927",
-   "section": "crypto",
-   "title": "ALERT: Bitcoin falls below $46,000, down 5.21% in the past 24 hours.",
    "body": "News | Markets | YouTube"
   }
  ]
