@@ -1,6 +1,46 @@
 {
  "posts": [
   {
+   "id": "ninjanewstr/12506",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-23T07:30:00+00:00",
+   "url": "https://t.me/ninjanewstr/12506",
+   "section": "crypto",
+   "title": "Günlük Haber Bülteni: Günaydınlar!",
+   "body": "Anthropic'in kriptografi notlarının ardından Bitcoin'de sert yükseliş yaşanırken Paribu'daki güvenlik olayı günün öne çıkan başlıklarından. Piyasaların gözü bugün açıklanacak ABD PCE enflasyonu ve büyüme verilerinde olacak.\n💰 Kripto Paralar\nAnthropic, yapay zeka modeli Claude imzalı kriptografi araştırma notlarını yayımladı. Notlarda Bitcoin için önerilen kuantum sonrası güvenlik adımları da ele alınıyor. CoinDesk'e göre Bitcoin yaklaşık iki saatte %5 yükselerek 48.000 dolara ulaştı, Zcash ise %20'den fazla değer kazandı.\nTürkiye'nin büyük kripto borsalarından Paribu, sıcak cüzdanlarından yetkisiz çekim yapıldığını doğruladı. Cointelegraph'a konuşan şirket, etkilenen tüm müşterilerin kayıplarını karşılayacağını bildirdi. TL ve kripto yatırma işlemleri yeniden açılırken çekimler henüz askıda.\nFarside verilerine göre ABD spot Bitcoin ETF'lerinden 22 Aralık'ta net 77,3 milyon dolar çıkış oldu. Ethereum ETF'lerinde ise net çıkış 32,5 milyon dolar olarak gerçekleşti.\nBitmine, Coinbase, BNY, Kraken ve BitGo'nun da aralarında bulunduğu kurumlar Ethereum için Kuantum Sonrası Kurumsal İttifak kurdu. Amaç, kurumsal saklama platformlarını kuantum saldırılarına dayanıklı doğrulayıcı anahtarlarına hazırlamak.\nCircle, türev işlem platformu Variational ile stratejik ortaklık için 300 milyon dolar taahhüt etti. Bunun 100 milyon doları yatırım turuna ayrılırken Variational'ın Omni platformu Circle'ın Arc ağına taşınacak.\nVanEck, Superstate desteğiyle Ethereum üzerinde tokenize para piyasası fonu VLTXX'i kullanıma sundu. Fon özellikle stablecoin ihraççıları ve finansal teknoloji şirketlerinin atıl nakdini hedefliyor.\nEthereum katman 2 ağı Eclipse kapanıyor. ETH köprü çekimleri için son tarih 15 Şubat 2027, ağın işlem kabul etmeyi bırakacağı tarih ise 31 Mart 2027.\n🏦 Fed & Makro Gündem\nConference Board tüketici güven endeksi aralıkta 102,4'ten 92,2'ye geriledi. Reuters anketinde beklenti 102,0 seviyesindeydi.\n📈 ABD Borsaları / Şirket & AI Haberleri\nS&P Global Ratings, Nvidia'nın kredi notunu \"AA-\" seviyesine indirdi. Çip ihracat kontrolü tasarısının da baskıladığı şirket hisseleri günü %4,6 düşüşle kapattı.\nReuters'ın kaynaklarına göre Intel, yeni yapay zeka çipleri için Çin'de büyük alım taahhütleri aldı. ByteDance, Alibaba ve Tencent'in de aralarında olduğu müşterilerden henüz kesin sipariş gelmedi.\n🌍 Jeopolitik / Siyasi Başlıklar\nKatarlı Nakilat, ortak sahibi olduğu Al Shamal LNG gemisine Körfez'de kimliği belirsiz bir cisim isabet ettiğini açıkladı. Mürettebatta yaralanan yok, ancak gemi hasar gördü.\n📅 Bugün:\n🇺🇸 16:30 — ABD PCE enflasyon verisi (kasım)\n🇺🇸 16:30 — ABD 3. çeyrek GSYH (nihai tahmin)"
+  },
+  {
+   "id": "cointelegraph/74078",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-23T05:33:14+00:00",
+   "url": "https://t.me/cointelegraph/74078",
+   "section": "crypto",
+   "title": "TODAY: Elon Musk says it \"doesn't sound like the humans are fully in control\" after METR evaluators couldn't confirm whether Anthropic's…",
+   "body": "TODAY: Elon Musk says it \"doesn't sound like the humans are fully in control\" after METR evaluators couldn't confirm whether Anthropic's AI agent teams are aligned.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20296",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-23T05:13:48+00:00",
+   "url": "https://t.me/bricsnews/20296",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱🇸🇾 Israeli Prime Minister Gadi Eisenkot says Israel is open to talks with Syria.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20294",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-23T03:15:00+00:00",
+   "url": "https://t.me/bricsnews/20294",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇵🇰🇦🇫 12 killed following Pakistani airstrike in Afghanistan.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "cointelegraph/74076",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -2258,76 +2298,6 @@
    "url": "https://t.me/bricsnews/20183",
    "section": "geopolitical",
    "title": "JUST IN: 🇮🇷🇺🇸 Iranian military official warns Iran may launch preemptive strikes on US ships if the blockade of its ports continues.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20182",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-16T08:18:26+00:00",
-   "url": "https://t.me/bricsnews/20182",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇦🇷🇺 Ukrainian President Zelensky says he would step down if it means ending the war with Russia.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20181",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-16T07:48:32+00:00",
-   "url": "https://t.me/bricsnews/20181",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇨🇳 China says President Trump and President Xi Jinping agreed to cooperate on semiconductor chips.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12461",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-16T07:30:01+00:00",
-   "url": "https://t.me/ninjanewstr/12461",
-   "section": "crypto",
-   "title": "Günlük Haber Bülteni: Günaydınlar!",
-   "body": "Bitcoin, hisse senedi piyasalarındaki satışlar ve yıl sonu vergi satışlarının etkisiyle 45 bin doların altında işlem görüyor. Piyasalar yarın açıklanacak ECB ve BoE kararlarına, perşembe günkü BoJ kararına odaklandı.\n💰 Kripto Paralar\nK33 verilerine göre Bitcoin arzının %60,7'si zararda ve oran 11 yılın en yüksek seviyesine çıktı. K33 Araştırma Başkanı Vetle Lunde, bu tablonun 2015'ten bu yana en kötü ayı piyasasına işaret ettiğini söyledi. Uzun vadeli yatırımcıların arzdaki payı 10 günde %78,5'ten %73,7'ye geriledi.\nABD Menkul Kıymetler ve Borsa Komisyonu (SEC), WisdomTree'ye aynı fon içinde hem geleneksel hem tokenleştirilmiş hisse ihraç edecek bir ETF için işlem yapmama mektubu verdi. Yatırımcılar iki format arasında bire bir dönüşüm yapabilecek. Yapı, 16 trilyon dolarlık ABD ETF sektöründe diğer fon yöneticileri için örnek olabilir.\nCoinbase, ABD'deki düzenlenmiş türev platformunda 55 hisse ve 2 ETF'ye bağlı sürekli vadeli sözleşmelerini başlattı. Listede JPMorgan, Visa, Tesla, Nvidia ve SpaceX bulunuyor. Şirket, BlackRock, Goldman Sachs ve Uber dahil 50 sözleşmeyi daha onaya sundu.\nDemokrat senatörler, Trump destekli World Liberty Financial'a ağustosta verilen ulusal güven bankası ön onayını OCC Başkanı Jonathan Gould'a sordu. Senatör Angela Alsobrooks, USD1'in sabitinden sapmasının onayın iptalini gerektirip gerektirmediğini sorguladı. Gould, USD1 ihraççısının banka başvurusu yapan şirket olmadığını ve rezervlerin yeterli kaldığını söyledi.\n🏦 Fed & Makro Gündem\nABD'de üretici fiyatları kasımda aylık %0,1 düştü ve yıllık artış %5,7 oldu. Düşüşte benzin fiyatlarındaki %15,6'lık gerileme belirleyici oldu. Gıda, enerji ve ticaret hizmetleri hariç endeks ise aylık %0,4, yıllık %4,9 arttı.\n📈 ABD Borsaları / Şirket & AI Haberleri\nReuters'ın iki kaynağa dayandırdığı habere göre Nvidia, ABD ihracat kurallarına uygun olarak Çin'e satabildiği L20, RTX Pro 5000 ve RTX Pro 6000D dahil dört yapay zekâ çipinin sevkiyatını durdurdu. Şirket, aralıkta planlanan RTX Pro 5500 sevkiyatlarını da iptal etti.\nOracle'ın 30 Kasım'da sona eren çeyrekte geliri %38 artışla 22,1 milyar dolara ulaştı. Şirket, üçüncü çeyrek için %36-40 gelir büyümesi öngördü ve iki rakam da beklentilerin üzerinde kaldı.\n🌍 Jeopolitik / Siyasi Başlıklar\nTrump ve Şi Cinping, G20 zirvesi kapsamında Doral'da 2 saat 36 dakika süren bir akşam yemeğinde bir araya geldi. Şinhua, iki liderin yarı iletken ihracatı konusunda iş birliğinde uzlaştığını ve Kore Yarımadası ile Tayvan'ı görüştüğünü aktardı. Çin'in açıklamasında ticaret ateşkesinin uzatılmasına ve nadir toprak elementlerine değinilmedi."
-  },
-  {
-   "id": "bricsnews/20180",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-16T06:22:11+00:00",
-   "url": "https://t.me/bricsnews/20180",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇳🇿 New Zealand is projected to be 33% Asian by 2048, with Auckland expected to be majority Asian and less than one-third Europea…",
-   "body": "JUST IN: 🇳🇿 New Zealand is projected to be 33% Asian by 2048, with Auckland expected to be majority Asian and less than one-third European, according to official projections.\n@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73960",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-16T06:14:40+00:00",
-   "url": "https://t.me/cointelegraph/73960",
-   "section": "crypto",
-   "title": "UPDATE: Post-quantum Bitcoin signature framework SHRINCS has officially been assigned BIP 363.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20179",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-16T04:52:15+00:00",
-   "url": "https://t.me/bricsnews/20179",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇷🇺🇸 Iran orders its military to terminate the US blockade on its ports.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20178",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-16T03:44:55+00:00",
-   "url": "https://t.me/bricsnews/20178",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇨🇳🇺🇸 China has been preparing for a full-blown trade war with the US, former Morgan Stanley economist Andy Xie says.",
    "body": "@BRICSNews"
   }
  ]
