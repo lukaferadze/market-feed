@@ -1,6 +1,46 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20312",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-24T08:12:54+00:00",
+   "url": "https://t.me/bricsnews/20312",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷🇺🇸 Iran says it shot down US military MQ-9 drone.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12510",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-24T07:30:01+00:00",
+   "url": "https://t.me/ninjanewstr/12510",
+   "section": "economic",
+   "title": "Günlük Haber Bülteni: Günaydınlar!",
+   "body": "ABD'de enflasyon ve büyüme verileri Fed'in şahin duruşuna ilişkin beklentileri güçlendirdi. ABD ile Çin ticaret ateşkesini uzatırken Paribu'da çekme işlemleri normale döndü.\n💰 Kripto Paralar\nParibu CEO'su Yasin Oral, saldırganların sıcak cüzdanlardan yaklaşık 13,6 milyon dolar çaldığını açıkladı. Oral'a göre bunun yaklaşık 9,9 milyon dolarlık kısmı henüz hareket ettirilmedi. Borsa, yatırma ve çekme işlemlerinin 23 Aralık akşamı olağan akışına döndüğünü duyurdu.\nBAE Ulusal Güvenlik Danışmanı Şeyh Tahnoon bin Zayed'in desteklediği kuruluş, World Liberty Financial'daki %49 hissesini bir hayır vakfına bağışladı. Trump ailesiyle bağlantılı kripto şirketindeki bu adım, Demokratların Kongre'de çoğunluğu devralmasından haftalar önce geldi.\nABD Para Birimi Denetleme Ofisi (OCC), stablecoin ihraççılarından istenen en az 12 aylık giderleri karşılayacak yedek şartını yeniden değerlendiriyor. Kurum, başvuru sahiplerinin bu şartta değişiklik taleplerini de inceleyecek.\nUkrayna Devlet Başkanı Zelenski, kripto piyasasını düzenleyen ve kazançları vergilendiren yasayı imzaladı. Ana hükümler 1 Temmuz 2027'de yürürlüğe girecek. Bireyler net kripto kazancı üzerinden %18 gelir vergisi ve %5 askeri vergi ödeyecek.\n🏦 Fed & Makro Gündem\nABD'de PCE fiyat endeksi kasımda aylık %0,1, yıllık %3,8 arttı. Çekirdek PCE ise aylık %0,2 artarken yıllık artış %3,4'e yükseldi.\nABD ekonomisinin üçüncü çeyrek büyümesi nihai tahminde yıllıklandırılmış %4,3 ile değişmedi.\n📈 ABD Borsaları / Şirket & AI Haberleri\nNew York Times'a göre SpaceX, gelecek yıl yaklaşık 250 milyar dolarlık Nvidia çipi almaya hazırlanıyor. Nvidia hisseleri çarşamba günü %4,4 yükseldi.\n🌍 Jeopolitik / Siyasi Başlıklar\nABD Hazine Bakanı Scott Bessent, Çin ile gümrük vergilerini sınırlayan ticaret anlaşmasının altı ay uzatılarak 10 Temmuz'a taşındığını açıkladı.\nReuters'ın kaynaklarına göre Çin, ABD'nin çip kısıtlamalarına karşılık nadir toprak elementlerinde ihracat yasağı dahil yeni önlemleri değerlendiriyor.\nRusya'nın Noel ateşkesi öncesinde Ukrayna'ya düzenlediği yoğun füze ve drone saldırılarında 17 kişi hayatını kaybetti.\n📅 Bugün:\nBugün kritik önemde bir veri akışı bulunmuyor.\n📅 Yarın:\n11:00 — Deribit'te yaklaşık 10,6 milyar dolarlık Bitcoin ve Ethereum opsiyon vadesi"
+  },
+  {
+   "id": "cointelegraph/74093",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-24T04:24:58+00:00",
+   "url": "https://t.me/cointelegraph/74093",
+   "section": "crypto",
+   "title": "NOW: Tether CEO Paolo Ardoino says, “I am confident we will have solid post quantum solutions early in the new year.”",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20311",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-24T03:28:18+00:00",
+   "url": "https://t.me/bricsnews/20311",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺 President Putin says Russia's economy is stable enough to inspire confidence for years to come.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "bricsnews/20310",
    "channel": "bricsnews",
    "source": "BRICS News",
@@ -2109,76 +2149,6 @@
    "section": "geopolitical",
    "title": "JUST IN: 🇺🇸🇮🇷 US and Iran resume talks in Baghdad, Iraq.",
    "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12471",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-17T07:30:05+00:00",
-   "url": "https://t.me/ninjanewstr/12471",
-   "section": "crypto",
-   "title": "Günlük Haber Bülteni: Günaydınlar!",
-   "body": "Bitcoin, dün 43 bin doların altına inmesinin ardından 45 bin dolar civarına toparlandı. Piyasaların gündeminde bugün açıklanacak BoE ve ECB faiz kararları ile cuma sabahı gelecek BoJ kararı var.\n💰 Kripto Paralar\nCryptoQuant verilerine göre açık anahtarları görünen, yani kuantum riskine maruz adreslerdeki Bitcoin miktarı 3-13 Aralık arasında 919 bin BTC azaldı. Bu arz 7,27 milyon BTC'den 6,35 milyon BTC'ye, toplam arzdaki payı ise %36,1'den %31,6'ya geriledi. Düşüşün büyük kısmı, 700 bin BTC'yi önlem amacıyla yeni adreslere taşıyan Binance ve Upbit'ten geldi.\nRobinhood, kripto saklama hizmeti için ABD Para Denetim Ofisi'ne (OCC) Robinhood National Trust Bank kurma başvurusu yaptı. Onay çıkarsa banka, müşteri talimatıyla yapılacak işlemler dahil emanet esaslı kripto saklama hizmeti verecek.\nCoinbase, BlackRock'ın spot Bitcoin ETF'si IBIT dahil 11 iShares ETF'sine endeksli tokenleri Base ağında listeledi. Her token, düzenlenmiş saklamada tutulan bir ETF payıyla destekleniyor ancak ETF payı değil, Coinbase'in ihraç ettiği ayrı bir ürün. ABD'li yatırımcılar bu ürünün dışında tutuldu.\nABD spot Bitcoin ETF'lerinden 10-15 Aralık arasında yaklaşık 778 milyon dolar net çıkış oldu. Bu çıkış, önceki üç işlem günündeki 809,3 milyon dolarlık girişi neredeyse tamamen sildi.\n🏦 Fed & Makro Gündem\nReuters'ın derlediği beklentilere göre İngiltere Merkez Bankası ve Avrupa Merkez Bankası'nın bugün faizleri 25'er baz puan artırması bekleniyor. Japonya Merkez Bankası'nın cuma günkü artışla politika faizini 31 yılın en yüksek seviyesine taşıması öngörülüyor.\n🌍 Jeopolitik / Siyasi Başlıklar\nTrump, Adalet Bakanlığı'nı Jeffrey Epstein'a ait daha fazla kaydı yayımlamaya zorlayan yasa tasarısını veto etti. Temsilciler Meclisi'nin vetoyu aşmak için bugün oylama yapması, Senato'nun da ardından harekete geçmesi bekleniyor. Veto aşılırsa bu, Trump'ın ikinci döneminde aşılan ilk veto olacak.\n📅 Bugün:\n15:00 İngiltere Merkez Bankası (BoE) faiz kararı\n16:15 Avrupa Merkez Bankası (ECB) faiz kararı\nMicron bilançosu (ABD borsalarının kapanışının ardından)\n📅 Yarın:\nJaponya kasım ayı TÜFE verisi\nJaponya Merkez Bankası (BoJ) faiz kararı"
-  },
-  {
-   "id": "bricsnews/20201",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-17T07:23:56+00:00",
-   "url": "https://t.me/bricsnews/20201",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇬🇧 Man sentenced to 20 years for planning to assassinate and behead UK's King Charles.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73977",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-17T05:28:42+00:00",
-   "url": "https://t.me/cointelegraph/73977",
-   "section": "crypto",
-   "title": "NOW: Zcash activates Network Upgrade 8 on mainnet, which adds quantum-resistant transparent addresses as a first step toward a fully post…",
-   "body": "NOW: Zcash activates Network Upgrade 8 on mainnet, which adds quantum-resistant transparent addresses as a first step toward a fully post-quantum network.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20200",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-17T05:19:39+00:00",
-   "url": "https://t.me/bricsnews/20200",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸 President Trump blocks release of additional Jeffrey Epstein files.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73975",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-17T03:11:04+00:00",
-   "url": "https://t.me/cointelegraph/73975",
-   "section": "crypto",
-   "title": "TODAY: Solana co-founder Anatoly Yakovenko says Solana should have post-quantum finality and safety by Q1.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "ninjanewstr/12470",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-17T02:56:02+00:00",
-   "url": "https://t.me/ninjanewstr/12470",
-   "section": "fundamental",
-   "title": "Trump Epstein tasarısını veto etmeyi güçlü şekilde değerlendiriyor.",
-   "body": ""
-  },
-  {
-   "id": "cointelegraph/73972",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-17T02:41:26+00:00",
-   "url": "https://t.me/cointelegraph/73972",
-   "section": "crypto",
-   "title": "JUST IN: President Trump says he has approved Amazon and Microsoft as new signatories of the White House Accord on Super Intelligence.",
-   "body": "News | Markets | YouTube"
   }
  ]
 }
