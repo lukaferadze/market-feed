@@ -1,6 +1,66 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20319",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-24T20:22:48+00:00",
+   "url": "https://t.me/bricsnews/20319",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇨🇺 President Trump reportedly considers killing or capturing Cuba's leaders.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74098",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-24T19:34:06+00:00",
+   "url": "https://t.me/cointelegraph/74098",
+   "section": "crypto",
+   "title": "INSIGHT: Nearly 80% of the global OTC derivatives market consists of interest-rate derivatives, with $669.5 trillion in outstanding notio…",
+   "body": "INSIGHT: Nearly 80% of the global OTC derivatives market consists of interest-rate derivatives, with $669.5 trillion in outstanding notional value.\nMeanwhile, crypto's derivatives markets remain heavily concentrated in perpetual futures.\nWhere is crypto's next major derivatives market likely to emerge?\nhttps://s3-images.ctmedia.io/media/documents/the-missing-risk-layer-cryptos-largest-unbuilt-market.pdf\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20318",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-24T18:40:49+00:00",
+   "url": "https://t.me/bricsnews/20318",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇨🇺 President Trump says decision on US military action against Cuba will come within the next few weeks.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20317",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-24T18:32:31+00:00",
+   "url": "https://t.me/bricsnews/20317",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺🇺🇦 President Putin says Russia wants \"lasting peace with Ukraine.\"",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20316",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-24T17:41:06+00:00",
+   "url": "https://t.me/bricsnews/20316",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺🇺🇸 Russian President Putin says Europe and Ukraine interfered in US elections and denies Russia's involvement.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12511",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-24T17:39:20+00:00",
+   "url": "https://t.me/ninjanewstr/12511",
+   "section": "fundamental",
+   "title": "Trump, çekincelerine rağmen kapsamlı ihracat kontrolleri yasasını imzalayacak.",
+   "body": "Çin, yeni ABD ihracat kısıtlamalarına karşı kararlı karşı tedbirler alacağını açıkladı."
+  },
+  {
    "id": "bricsnews/20315",
    "channel": "bricsnews",
    "source": "BRICS News",
@@ -1858,146 +1918,6 @@
    "url": "https://t.me/bricsnews/20216",
    "section": "geopolitical",
    "title": "JUST IN: 🇺🇸🇨🇺 US is conducting high-level military planning for potential operation in Cuba, CNN reports.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12483",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-17T21:10:51+00:00",
-   "url": "https://t.me/ninjanewstr/12483",
-   "section": "fundamental",
-   "title": "Micron Technology, ilk yarı sermaye harcamasının yaklaşık 24 milyar dolar olmasını beklediğini açıkladı.",
-   "body": "Şirket, mali 2027 yılının ikinci yarısındaki sermaye harcamasının ilk yarıdan daha yüksek olacağını belirtti. $MU"
-  },
-  {
-   "id": "ninjanewstr/12482",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-17T21:01:54+00:00",
-   "url": "https://t.me/ninjanewstr/12482",
-   "section": "fundamental",
-   "title": "Micron, hisse geri alım programında izin verilen tutarı 36 milyar dolar artırdı. $MU",
-   "body": ""
-  },
-  {
-   "id": "ninjanewstr/12481",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-17T21:01:33+00:00",
-   "url": "https://t.me/ninjanewstr/12481",
-   "section": "fundamental",
-   "title": "Micron 1. çeyrek düzeltilmiş hisse başına kazanç 39,93 dolar (Beklenti: 38,38 dolar).",
-   "body": "Düzeltilmiş faaliyet geliri 53,18 milyar dolar (Beklenti: 51,61 milyar dolar).\nBrüt marj %87 (Beklenti: %86,4).\nBulut bellek geliri 20,91 milyar dolar (Beklenti: 17,52 milyar dolar).\nÇekirdek veri merkezi geliri 20,89 milyar dolar (Beklenti: 16,96 milyar dolar). $MU"
-  },
-  {
-   "id": "bricsnews/20214",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-17T21:00:53+00:00",
-   "url": "https://t.me/bricsnews/20214",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇺 Russia loads nuclear-capable intercontinental ballistic missile into launch silo outside of Moscow.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73992",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-17T20:10:01+00:00",
-   "url": "https://t.me/cointelegraph/73992",
-   "section": "crypto",
-   "title": "LATEST: President Trump says he is disappointed so far with Kevin Warsh’s performance as Fed chair.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "ninjanewstr/12480",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-17T20:06:48+00:00",
-   "url": "https://t.me/ninjanewstr/12480",
-   "section": "fundamental",
-   "title": "Trump, Demokratların daha yüksek vergi teklifini veto edeceğini söyledi.",
-   "body": ""
-  },
-  {
-   "id": "ninjanewstr/12479",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-17T20:05:42+00:00",
-   "url": "https://t.me/ninjanewstr/12479",
-   "section": "economic",
-   "title": "Trump: Fed Başkanı Warsh'tan şu ana kadar hayal kırıklığına uğradım.",
-   "body": ""
-  },
-  {
-   "id": "bricsnews/20213",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-17T19:45:48+00:00",
-   "url": "https://t.me/bricsnews/20213",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇷 Iranian Foreign Minister Araghchi says the more sanctions Iran faces, the more it will demand before agreeing to talks.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73991",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-17T17:34:07+00:00",
-   "url": "https://t.me/cointelegraph/73991",
-   "section": "crypto",
-   "title": "LATEST: XDC Network is advancing its post-quantum security research, exploring seven cryptographic signature approaches across eight dedi…",
-   "body": "LATEST: XDC Network is advancing its post-quantum security research, exploring seven cryptographic signature approaches across eight dedicated devnets for wallet security and validator consensus.\nXDC Network’s Rust-based execution client, xOne, recorded 1,100 out of 1,102 blocks finalized on Ethereum’s post-quantum devnet.\nXDC has also developed a Falcon signature prototype at the consensus layer, recognized by CertiK’s Post-Quantum Tracker.\nExplore the live devnets: https://skynet.xdc.network/\n[Brough to you by XDC]\nNews | Markets | YouTube"
-  },
-  {
-   "id": "ninjanewstr/12478",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-17T17:15:45+00:00",
-   "url": "https://t.me/ninjanewstr/12478",
-   "section": "fundamental",
-   "title": "Blanche, Alice Huang’a karşı bir dava oluşması halinde suçlama getireceklerini belirtti.",
-   "body": "Blanche, Lutnick’in Senato’ya Alice Huang’ın muhtemel suçlanacağı yönündeki açıklamasını kendisinin yetkilendirmediğini söyledi. $NVDA"
-  },
-  {
-   "id": "cointelegraph/73990",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-17T17:09:08+00:00",
-   "url": "https://t.me/cointelegraph/73990",
-   "section": "crypto",
-   "title": "UPDATE: Solana is set to go post-quantum in February 2027, one month ahead of schedule, with post-quantum consensus safety arriving nine…",
-   "body": "UPDATE: Solana is set to go post-quantum in February 2027, one month ahead of schedule, with post-quantum consensus safety arriving nine months earlier than planned.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20212",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-17T17:02:21+00:00",
-   "url": "https://t.me/bricsnews/20212",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇺 President Putin warns NATO is expanding its military infrastructure near Russia's borders.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12477",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-17T16:52:40+00:00",
-   "url": "https://t.me/ninjanewstr/12477",
-   "section": "crypto",
-   "title": "Eigen Labs, 1 Şubat itibarıyla $EIGEN token enflasyonunu sona erdirmeyi, yaklaşık 60 milyon token yakmayı ve EigenDA’yı kapatarak AI’ya o…",
-   "body": "Eigen Labs, 1 Şubat itibarıyla $EIGEN token enflasyonunu sona erdirmeyi, yaklaşık 60 milyon token yakmayı ve EigenDA’yı kapatarak AI’ya odaklanmayı önerdi. (The Block)"
-  },
-  {
-   "id": "bricsnews/20211",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-17T16:46:18+00:00",
-   "url": "https://t.me/bricsnews/20211",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇩🇪 Germany could face electricity shortages by 2035 despite adding the equivalent of 50 large power plants, energy regulator warns.",
    "body": "@BRICSNews"
   }
  ]
