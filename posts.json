@@ -1,6 +1,36 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20310",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-24T02:24:26+00:00",
+   "url": "https://t.me/bricsnews/20310",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇳🇹🇼 China launches new maritime operation and rescue drills in waters east of Taiwan.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74091",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-24T02:17:41+00:00",
+   "url": "https://t.me/cointelegraph/74091",
+   "section": "crypto",
+   "title": "NOW: Coinbase CEO Brian Armstrong says decentralized tech, not a slowdown, is the answer to people's anxiety about their future.",
+   "body": "\"Crypto gives anyone money nobody can freeze. Decentralize to ensure freedom.\"\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74089",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-24T01:00:48+00:00",
+   "url": "https://t.me/cointelegraph/74089",
+   "section": "crypto",
+   "title": "JUST IN: President Trump says, “The biggest problem we have isn’t China, it’s the Fed, and their ridiculous interest rate hikes!”",
+   "body": "News | Markets | YouTube"
+  },
+  {
    "id": "bricsnews/20309",
    "channel": "bricsnews",
    "source": "BRICS News",
@@ -2149,46 +2179,6 @@
    "section": "crypto",
    "title": "JUST IN: President Trump says he has approved Amazon and Microsoft as new signatories of the White House Accord on Super Intelligence.",
    "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "ninjanewstr/12469",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-17T02:33:34+00:00",
-   "url": "https://t.me/ninjanewstr/12469",
-   "section": "fundamental",
-   "title": "Musk, SpaceX'in Broadcom ile yapay zeka çipi geliştirdiğine ilişkin haberin 'gerçek dışı' olduğunu söyledi.",
-   "body": ""
-  },
-  {
-   "id": "bricsnews/20199",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-17T00:01:11+00:00",
-   "url": "https://t.me/bricsnews/20199",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇬🇧🇷🇺 UK carried out secret operations to cause \"as much disruption as possible inside Russia,\" The Telegraph reports.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73971",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-16T23:18:24+00:00",
-   "url": "https://t.me/cointelegraph/73971",
-   "section": "crypto",
-   "title": "JUST IN: The SEC's Division of Corporation Finance says certain DeFi lending pools don't involve securities and need no registration.",
-   "body": "The view covers permissionless pools for non-security crypto assets where no person or entity can materially affect lenders' returns.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20198",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-16T22:43:14+00:00",
-   "url": "https://t.me/bricsnews/20198",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇨🇳 President Trump says Chinese President Xi Jinping does not want Iran to have a nuclear weapon.",
-   "body": "@BRICSNews"
   }
  ]
 }
