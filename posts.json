@@ -1,6 +1,46 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20315",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-24T16:40:42+00:00",
+   "url": "https://t.me/bricsnews/20315",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷 Iran releases first-ever footage inside its army's underground FPV drone factories.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20314",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-24T14:06:25+00:00",
+   "url": "https://t.me/bricsnews/20314",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇦🇺🇸 Ukrainian President Zelensky says Ukraine will ask the US to engage Russia to secure a full ceasefire.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74096",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-24T13:22:32+00:00",
+   "url": "https://t.me/cointelegraph/74096",
+   "section": "crypto",
+   "title": "ALERT: Blockaid detects ongoing Butter Network exploit, with losses reaching approximately $2.8 million from 179 wallets.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20313",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-24T10:54:47+00:00",
+   "url": "https://t.me/bricsnews/20313",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇦🇷🇺🇸 Argentinian President Javier Milei says President Trump will help Argentina take control of the Falkland Islands.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "bricsnews/20312",
    "channel": "bricsnews",
    "source": "BRICS News",
@@ -1958,196 +1998,6 @@
    "url": "https://t.me/bricsnews/20211",
    "section": "geopolitical",
    "title": "JUST IN: 🇩🇪 Germany could face electricity shortages by 2035 despite adding the equivalent of 50 large power plants, energy regulator warns.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20210",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-17T16:07:25+00:00",
-   "url": "https://t.me/bricsnews/20210",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇬🇧 UK Prime Minister Andy Burnham plans to abolish the House of Lords and replace it with an elected Senate.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73988",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-17T16:02:51+00:00",
-   "url": "https://t.me/cointelegraph/73988",
-   "section": "crypto",
-   "title": "BIG: The US allows Nvidia to sell 127,000 of its chips to China.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20208",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-17T16:00:05+00:00",
-   "url": "https://t.me/bricsnews/20208",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸 US House overrides President Donald Trump's veto of the Epstein Files Transparency Act II.",
-   "body": "The bill now heads to the Senate for a vote.\n@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12476",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-17T15:50:16+00:00",
-   "url": "https://t.me/ninjanewstr/12476",
-   "section": "fundamental",
-   "title": "Lutnick, Çin'in kendisine tuğla olarak kullanılacak çipler aradığını belirtti.",
-   "body": ""
-  },
-  {
-   "id": "cointelegraph/73986",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-17T15:32:01+00:00",
-   "url": "https://t.me/cointelegraph/73986",
-   "section": "crypto",
-   "title": "NEW: MoneyGram and Crossmint successfully completed post-quantum signing capabilities on Stellar, making MoneyGram one of the first to te…",
-   "body": "NEW: MoneyGram and Crossmint successfully completed post-quantum signing capabilities on Stellar, making MoneyGram one of the first to test post-quantum-ready technology.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73985",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-17T15:15:41+00:00",
-   "url": "https://t.me/cointelegraph/73985",
-   "section": "crypto",
-   "title": "LATEST: A year of swaps, support and partnerships.",
-   "body": "Changelly's 2026 recap: 6,200 partners, 1,300 coins for swaps, and over 30,000 five-star reviews.\nPlus a $5,000 end-of-year giveaway runs Dec 16 to Jan 17. Terms apply.\nhttps://changelly.com/blog/thank-you-2026/?utm_campaign=ty2026&utm_source=cointelegraph&utm_medium=pr&utm_content=sm1\n[Brought to you by Changelly]\nNews | Markets | YouTube"
-  },
-  {
-   "id": "ninjanewstr/12475",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-17T15:12:27+00:00",
-   "url": "https://t.me/ninjanewstr/12475",
-   "section": "fundamental",
-   "title": "Charles Schwab, Thinkorswim masaüstü uygulamasındaki erişimi bugün itibarıyla yeniden sağlamaya başlayacağını duyurdu. $SCHW",
-   "body": ""
-  },
-  {
-   "id": "ninjanewstr/12474",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-17T15:10:08+00:00",
-   "url": "https://t.me/ninjanewstr/12474",
-   "section": "fundamental",
-   "title": "ABD'nin net uluslararası göçü negatif çıktı. Bu, 72 yıl sonra ilk kez gerçekleşti.",
-   "body": ""
-  },
-  {
-   "id": "cointelegraph/73984",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-17T14:59:27+00:00",
-   "url": "https://t.me/cointelegraph/73984",
-   "section": "crypto",
-   "title": "JUST IN: SEC invites public feedback on proposed US GAAP taxonomy changes covering digital asset transfers and lending.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20207",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-17T14:05:36+00:00",
-   "url": "https://t.me/bricsnews/20207",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇦🇷🇺 Ukraine says it struck two of Russia's largest oil refineries this week.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73982",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-17T13:44:18+00:00",
-   "url": "https://t.me/cointelegraph/73982",
-   "section": "crypto",
-   "title": "JUST IN: The European Central Bank raises interest rates by 25 basis points, lifting its benchmark deposit rate to 2.75%.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20206",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-17T13:32:56+00:00",
-   "url": "https://t.me/bricsnews/20206",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇨🇳🇾🇪 China supplied Houthis with weapons parts in exchange for safe passage through the Red Sea.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12473",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-17T13:30:08+00:00",
-   "url": "https://t.me/ninjanewstr/12473",
-   "section": "fundamental",
-   "title": "ABD haftalık işsizlik başvuruları 181 bin oldu (Beklenti: 195 bin).",
-   "body": ""
-  },
-  {
-   "id": "ninjanewstr/12472",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-17T13:15:20+00:00",
-   "url": "https://t.me/ninjanewstr/12472",
-   "section": "economic",
-   "title": "ECB, mevduat tesis faizi %2,50'den %2,75'e yükseltti. (Beklenti: %2,75)",
-   "body": ""
-  },
-  {
-   "id": "cointelegraph/73980",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-17T12:14:27+00:00",
-   "url": "https://t.me/cointelegraph/73980",
-   "section": "crypto",
-   "title": "NEW: Vitalik Buterin eyes quantum and AI-safe “Ethereum 3.0,” with privacy improvements within six months.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20205",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-17T11:59:05+00:00",
-   "url": "https://t.me/bricsnews/20205",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇪🇬🇵🇸 President Trump's Board of Peace signs deal with Egypt to train new police force for Gaza.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20204",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-17T11:26:35+00:00",
-   "url": "https://t.me/bricsnews/20204",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇷🇺🇸 Iranian military says it shot down a US MQM-170 drone south of Qeshm Island.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/73978",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-17T10:18:01+00:00",
-   "url": "https://t.me/cointelegraph/73978",
-   "section": "crypto",
-   "title": "JUST IN: China and the US move to extend their trade truce again, seeking stable business conditions, Beijing says.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20203",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-17T10:02:11+00:00",
-   "url": "https://t.me/bricsnews/20203",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇮🇷 US and Iran resume talks in Baghdad, Iraq.",
    "body": "@BRICSNews"
   }
  ]
