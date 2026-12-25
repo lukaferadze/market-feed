@@ -1,6 +1,56 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20325",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-25T15:50:04+00:00",
+   "url": "https://t.me/bricsnews/20325",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇰🇷 South Korea hit by AI cyberattack exposing personal data of over 860,000 people.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20324",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-25T13:10:18+00:00",
+   "url": "https://t.me/bricsnews/20324",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇫🇮🇷🇺 Finland says it shot down a Russian cruise missile.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74107",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-25T12:53:37+00:00",
+   "url": "https://t.me/cointelegraph/74107",
+   "section": "crypto",
+   "title": "JUST IN: Coinbase confirms a platform exploit led to the theft of corporate funds on Christmas Day.",
+   "body": "The bug is patched, and customer funds are unaffected.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74106",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-25T11:36:05+00:00",
+   "url": "https://t.me/cointelegraph/74106",
+   "section": "crypto",
+   "title": "TODAY: $BTC surges past $50,000.",
+   "body": "Is the Santa Claus rally finally here?\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20323",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-25T08:53:34+00:00",
+   "url": "https://t.me/bricsnews/20323",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷🇺🇸 Iran says the war will end if US accepts its announced conditions.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "ninjanewstr/12513",
    "channel": "ninjanewstr",
    "source": "Ninja News",
@@ -1819,76 +1869,6 @@
    "section": "geopolitical",
    "title": "JUST IN: 🇷🇺🇫🇷 Russia says France is preparing for a direct military clash with Moscow, warns of \"catastrophic consequences\" for France an…",
    "body": "JUST IN: 🇷🇺🇫🇷 Russia says France is preparing for a direct military clash with Moscow, warns of \"catastrophic consequences\" for France and Europe.\n@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74005",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-18T15:56:01+00:00",
-   "url": "https://t.me/cointelegraph/74005",
-   "section": "crypto",
-   "title": "INSIGHT: Grant Cardone predicts U.S.",
-   "body": "housing prices will surge once interest rates fall, citing declining construction and limited housing supply.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/74003",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-18T15:10:01+00:00",
-   "url": "https://t.me/cointelegraph/74003",
-   "section": "crypto",
-   "title": "INSIGHT: Peter Schiff says a drop in Bitcoin to $16,500 would represent a 63% decline from current levels and an 87% crash from its 2025…",
-   "body": "INSIGHT: Peter Schiff says a drop in Bitcoin to $16,500 would represent a 63% decline from current levels and an 87% crash from its 2025 all-time high.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/74002",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-18T12:37:59+00:00",
-   "url": "https://t.me/cointelegraph/74002",
-   "section": "crypto",
-   "title": "HISTORY: 13 years ago today, a Bitcoin crash, some whiskey and a typo gave birth to “HODL.”",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20220",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-18T12:21:58+00:00",
-   "url": "https://t.me/bricsnews/20220",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇷🇺🇸 Iran says it has begun breaking through the US naval blockade.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20219",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-18T11:00:27+00:00",
-   "url": "https://t.me/bricsnews/20219",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇱🇦🇪 Israel approves work on a UAE-funded zone for displaced Gazans.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74001",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-18T10:18:12+00:00",
-   "url": "https://t.me/cointelegraph/74001",
-   "section": "crypto",
-   "title": "ETF FLOWS: Bitcoin spot ETFs saw net outflows on Dec. 17, while Ether spot ETFs recorded net inflows.",
-   "body": "BTC: -$89.35M\nETH: +$49.29M\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/73999",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-18T08:48:29+00:00",
-   "url": "https://t.me/cointelegraph/73999",
-   "section": "crypto",
-   "title": "JUST IN: Bitget secures a full VASP license from Dubai’s VARA.",
-   "body": "The exchange plans to offer spot and margin trading with up to 5x leverage to eligible UAE residents, subject to further approvals.\nNews | Markets | YouTube"
   }
  ]
 }
