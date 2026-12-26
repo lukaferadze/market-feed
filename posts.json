@@ -1,6 +1,56 @@
 {
  "posts": [
   {
+   "id": "cointelegraph/74115",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-26T14:03:39+00:00",
+   "url": "https://t.me/cointelegraph/74115",
+   "section": "crypto",
+   "title": "LATEST: Binance's Yi He is backing Coinbase after its Christmas exploit.",
+   "body": "She says it will fix its bugs and calls Brian Armstrong \"a powerful CEO.\"\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74114",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-26T13:04:33+00:00",
+   "url": "https://t.me/cointelegraph/74114",
+   "section": "crypto",
+   "title": "LATEST: El Salvador just bought another Bitcoin.",
+   "body": "That's 31 $BTC in 30 days and over 7,876 in total.\nOne a day, like vitamins.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74113",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-26T12:05:20+00:00",
+   "url": "https://t.me/cointelegraph/74113",
+   "section": "crypto",
+   "title": "REGULATION: Nearly 1 in 10 white paper entries in the EU's public crypto register had a broken link or pointed to the wrong document in N…",
+   "body": "REGULATION: Nearly 1 in 10 white paper entries in the EU's public crypto register had a broken link or pointed to the wrong document in November.\nThis is the same register ESMA urges investors to check.\nIt has also listed duplicate records and temporarily left out authorized crypto firms, two years after MiCA's rollout.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74112",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-26T11:00:00+00:00",
+   "url": "https://t.me/cointelegraph/74112",
+   "section": "crypto",
+   "title": "REGULATION: Tether and Circle just sat down with Thailand's central bank and SEC.",
+   "body": "A plan to block stablecoin transfers to other people's wallets may be softened.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74111",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-26T10:01:09+00:00",
+   "url": "https://t.me/cointelegraph/74111",
+   "section": "crypto",
+   "title": "BIG: $289M in staked $ETH reportedly went offline two days before Lido disclosed the breach.",
+   "body": "Lido hasn't confirmed the figure.\nNews | Markets | YouTube"
+  },
+  {
    "id": "cointelegraph/74109",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -1659,46 +1709,6 @@
    "section": "crypto",
    "title": "BIG: Every year $BTC has closed with 3 or more red quarters, the bear market bottom printed within weeks of year end.",
    "body": "It happened in 2014, 2018 and 2022, and 2026 is on track to be the 4th.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20238",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-19T14:25:07+00:00",
-   "url": "https://t.me/bricsnews/20238",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇪🇪🇷🇺 Estonia says Russia is preparing for war with NATO.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20237",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-19T12:11:20+00:00",
-   "url": "https://t.me/bricsnews/20237",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇷 Iranian President says the enemy is using economic pressure to force Iran to surrender after military efforts failed.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74015",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-19T11:38:07+00:00",
-   "url": "https://t.me/cointelegraph/74015",
-   "section": "crypto",
-   "title": "THROWBACK: In August of 2018, Elon Musk said, \"At this point, I want ETH even if it is a scam\"",
-   "body": "Do you think he still wants $ETH?\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20236",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-19T08:43:23+00:00",
-   "url": "https://t.me/bricsnews/20236",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇱🇵🇸 Israel begins large-scale military operation in the West Bank, Palestine.",
-   "body": "@BRICSNews"
   }
  ]
 }
