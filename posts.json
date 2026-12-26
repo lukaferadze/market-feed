@@ -1,6 +1,36 @@
 {
  "posts": [
   {
+   "id": "cointelegraph/74109",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-26T05:40:46+00:00",
+   "url": "https://t.me/cointelegraph/74109",
+   "section": "crypto",
+   "title": "BIG: North Korean hackers used Gemini, Claude, ChatGPT and Grok in a $400M+ crypto theft scheme, per the WSJ.",
+   "body": "Even the hackers have AI assistants now.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20330",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-26T05:14:01+00:00",
+   "url": "https://t.me/bricsnews/20330",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇺🇺🇸 Cuban military forces mobilize in Camaguey and camouflaged rocket launchers placed around Guantanamo amid US threats.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20329",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-26T01:55:48+00:00",
+   "url": "https://t.me/bricsnews/20329",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇨🇺 US Navy warship carrying military helicopters spotted 7 miles off Cuba's coast.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "bricsnews/20328",
    "channel": "bricsnews",
    "source": "BRICS News",
@@ -1669,46 +1699,6 @@
    "section": "geopolitical",
    "title": "JUST IN: 🇮🇱🇵🇸 Israel begins large-scale military operation in the West Bank, Palestine.",
    "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74014",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-19T06:54:34+00:00",
-   "url": "https://t.me/cointelegraph/74014",
-   "section": "crypto",
-   "title": "ETF FLOWS: Bitcoin spot ETFs just broke out of a six-day outflow streak, while Ether spot ETFs saw a second consecutive day of inflows.",
-   "body": "Daily net flows for December 18th:\nBTC: +$12.55M\nETH: +$43.00M\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20235",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-19T04:01:21+00:00",
-   "url": "https://t.me/bricsnews/20235",
-   "section": "geopolitical",
-   "title": "JUST IN: NATO calls on industries to prepare for the possibility of war.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20234",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-19T02:56:38+00:00",
-   "url": "https://t.me/bricsnews/20234",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇮🇱 US State Department notifies Congress of proposed transfer of tens of thousands of heavy bombs to Israel.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12492",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-19T01:53:31+00:00",
-   "url": "https://t.me/ninjanewstr/12492",
-   "section": "fundamental",
-   "title": "Anthropic, Claude'da yapay zeka Ar-Ge ilerlemesini bilinçli olarak yavaşlatmak için koruma önlemlerini genişletiyor.",
-   "body": "Yeni Opus modeli, büyük dil modeli ön eğitim araştırmalarını ve mimari çalışmalarını aktif olarak engelleyecek. Opus 5.5 ötesindeki ilerlemeleri sınırlamak için açık model eğitimini değiştirdi; iç araştırma modelleri bu sınırlamalardan muaf tutulacak. $ANT"
   }
  ]
 }
