@@ -1,6 +1,86 @@
 {
  "posts": [
   {
+   "id": "cointelegraph/74120",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-26T19:00:47+00:00",
+   "url": "https://t.me/cointelegraph/74120",
+   "section": "crypto",
+   "title": "JUST IN: Someone just moved 1,199 $BTC to Binance.",
+   "body": "That's $58.7M from an unknown wallet. Probably nothing.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20334",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-26T18:47:59+00:00",
+   "url": "https://t.me/bricsnews/20334",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺🇫🇮 Russian missile was targeting NATO member Finland's weapons depot before being shot down, Finnish military says.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74119",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-26T18:04:47+00:00",
+   "url": "https://t.me/cointelegraph/74119",
+   "section": "crypto",
+   "title": "JUST IN: Circle just minted 250M $USDC on Solana.",
+   "body": "Is someone getting a late Christmas present?\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74118",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-26T17:03:11+00:00",
+   "url": "https://t.me/cointelegraph/74118",
+   "section": "crypto",
+   "title": "BIG: Wall Street sees gold at $4,500 by the end of 2027.",
+   "body": "It's at $3,630 now, after its worst year since 2013.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20332",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-26T16:05:17+00:00",
+   "url": "https://t.me/bricsnews/20332",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇺🇺🇸 Cuba mobilizes military forces across the country in preparation for a possible US strike.",
+   "body": "Cuba is deploying snipers and other military specialists across the country, positioning camouflaged rocket launchers around Guantánamo and mobilizing troops in Camagüey.\nA US Navy warship carrying multiple Army and Marine Corps helicopters was also spotted just 7 miles off Cuba's coast.\n@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74117",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-26T16:00:00+00:00",
+   "url": "https://t.me/cointelegraph/74117",
+   "section": "crypto",
+   "title": "REGULATION: South Korea plans to write cross-border stablecoin payments into its FX law in late 2027.",
+   "body": "Stablecoin issuers get their own AML rules too.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74116",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-26T15:00:00+00:00",
+   "url": "https://t.me/cointelegraph/74116",
+   "section": "crypto",
+   "title": "BIG: Amazon is in talks to let OpenAI and Meta's AI agents shop on its site, per the FT.",
+   "body": "It has spent more than a year keeping outside bots out.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20331",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-26T14:59:17+00:00",
+   "url": "https://t.me/bricsnews/20331",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇳🇺🇸 China warns the US it could face unpredictable consequences if it uses force against Cuba.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "cointelegraph/74115",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -1649,66 +1729,6 @@
    "section": "geopolitical",
    "title": "JUST IN: 🇨🇺🇺🇸 Cuba promises \"hell on Earth\" if US attacks.",
    "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74018",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-19T19:01:43+00:00",
-   "url": "https://t.me/cointelegraph/74018",
-   "section": "crypto",
-   "title": "UPDATE: USDC added $1.1B over the past 30 days, per Token Terminal.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20241",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-19T18:34:53+00:00",
-   "url": "https://t.me/bricsnews/20241",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇷🇺 US believes Russia's military intelligence GRU was behind the massive explosion at Serbian factory, NYT reports.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74017",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-19T17:05:11+00:00",
-   "url": "https://t.me/cointelegraph/74017",
-   "section": "crypto",
-   "title": "BIG: The crypto market added $120B since Thursday.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20240",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-19T15:44:57+00:00",
-   "url": "https://t.me/bricsnews/20240",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇮🇱 US says $7,000,000,000 arms deal is necessary to replenish Israel's weapons stockpiles after years of war.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20239",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-19T15:31:29+00:00",
-   "url": "https://t.me/bricsnews/20239",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇮🇱 US State Department says its commitment to Israel's security is \"ironclad and unwavering.\"",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74016",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-19T15:17:16+00:00",
-   "url": "https://t.me/cointelegraph/74016",
-   "section": "crypto",
-   "title": "BIG: Every year $BTC has closed with 3 or more red quarters, the bear market bottom printed within weeks of year end.",
-   "body": "It happened in 2014, 2018 and 2022, and 2026 is on track to be the 4th.\nNews | Markets | YouTube"
   }
  ]
 }
