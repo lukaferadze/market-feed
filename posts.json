@@ -1,6 +1,26 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20328",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-26T00:04:59+00:00",
+   "url": "https://t.me/bricsnews/20328",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺🇺🇦 Russian missiles strike Kyiv, Ukraine right after Christmas ceasefire ends.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20327",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-25T23:42:16+00:00",
+   "url": "https://t.me/bricsnews/20327",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇲🇻🇮🇱 Maldives permanently bans Israelis from entering the country under new immigration law.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "bricsnews/20326",
    "channel": "bricsnews",
    "source": "BRICS News",
@@ -1689,76 +1709,6 @@
    "section": "fundamental",
    "title": "Anthropic, Claude'da yapay zeka Ar-Ge ilerlemesini bilinçli olarak yavaşlatmak için koruma önlemlerini genişletiyor.",
    "body": "Yeni Opus modeli, büyük dil modeli ön eğitim araştırmalarını ve mimari çalışmalarını aktif olarak engelleyecek. Opus 5.5 ötesindeki ilerlemeleri sınırlamak için açık model eğitimini değiştirdi; iç araştırma modelleri bu sınırlamalardan muaf tutulacak. $ANT"
-  },
-  {
-   "id": "bricsnews/20233",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-19T01:08:25+00:00",
-   "url": "https://t.me/bricsnews/20233",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇮🇱 Trump administration bypasses Congress to advance nearly $7,000,000,000 in weapons to Israel.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20232",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-19T00:52:36+00:00",
-   "url": "https://t.me/bricsnews/20232",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇯🇵 Japan plans largest military expansion since World War II.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12491",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-19T00:36:18+00:00",
-   "url": "https://t.me/ninjanewstr/12491",
-   "section": "fundamental",
-   "title": "Amazon, Vistra'nın Beaver Valley nükleer tesisinde 10 reaktörlü SMR projesine yatırım planlıyor ve tesisten 1,8 GW kapasite için 20 yıllı…",
-   "body": "Amazon, Vistra'nın Beaver Valley nükleer tesisinde 10 reaktörlü SMR projesine yatırım planlıyor ve tesisten 1,8 GW kapasite için 20 yıllık elektrik alım anlaşması arıyor. $VST $VST"
-  },
-  {
-   "id": "ninjanewstr/12490",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-18T23:06:39+00:00",
-   "url": "https://t.me/ninjanewstr/12490",
-   "section": "fundamental",
-   "title": "SEC, 2005 tarihli Trade-Through kuralını hisse senetleri için iptal etti.",
-   "body": "Aracılar artık en iyi alış-satış fiyatını eşleştirmek zorunda değil. Bu değişiklik, tokenized hisse senedi platformlarının innovation exemption dışında yolunu açıyor."
-  },
-  {
-   "id": "bricsnews/20231",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-18T22:29:51+00:00",
-   "url": "https://t.me/bricsnews/20231",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇰🇷 President Trump and South Korean President Lee Jae Myung seen at Mar-a-Lago.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20230",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-18T22:29:05+00:00",
-   "url": "https://t.me/bricsnews/20230",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇰🇷 President Trump and South Korean President Lee Jae Myung seen at Mar-a-Lago.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12489",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-18T21:24:55+00:00",
-   "url": "https://t.me/ninjanewstr/12489",
-   "section": "fundamental",
-   "title": "Luigi Mangione, sağlık sigortası CEO’su Brian Thompson’u öldürdüğü için 35 yıldan fazla federal hapis cezasına çarptırıldı.",
-   "body": ""
   }
  ]
 }
