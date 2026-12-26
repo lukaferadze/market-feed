@@ -1,6 +1,76 @@
 {
  "posts": [
   {
+   "id": "cointelegraph/74123",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-26T22:01:00+00:00",
+   "url": "https://t.me/cointelegraph/74123",
+   "section": "crypto",
+   "title": "BIG: Japan's yen stablecoin JPYC just pushed its Series B to about $41M.",
+   "body": "It's already issued over $80M in about a year. The digital yen crowd is getting serious money.\nPegasus Tech Ventures is the new name on the cap table.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20338",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-26T21:50:24+00:00",
+   "url": "https://t.me/bricsnews/20338",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺 Russia halts all flights in and out of Moscow.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20337",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-26T21:05:40+00:00",
+   "url": "https://t.me/bricsnews/20337",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺🇵🇱 Russian drone crashes in NATO member Poland.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74122",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-26T21:01:40+00:00",
+   "url": "https://t.me/cointelegraph/74122",
+   "section": "crypto",
+   "title": "UPDATE: There's now almost 8x more $ETH trying to leave staking than get in.",
+   "body": "Leaving takes over 22 days while getting in takes less than 3.\nEasier to check in than check out.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20336",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-26T20:28:30+00:00",
+   "url": "https://t.me/bricsnews/20336",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺🇬🇧 Russia hacks thousands of British commercial flight GPS systems, The Telegraph reports.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74121",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-26T20:02:52+00:00",
+   "url": "https://t.me/cointelegraph/74121",
+   "section": "crypto",
+   "title": "UPDATE: 2026 has wiped out $1.2 trillion from the crypto market.",
+   "body": "With only 5 days left in the year, can we pull off a miracle?\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20335",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-26T19:45:25+00:00",
+   "url": "https://t.me/bricsnews/20335",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱🇱🇧 Israel kills Hezbollah's military chief of staff in airstrike on Lebanon.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "cointelegraph/74120",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -1699,36 +1769,6 @@
    "section": "crypto",
    "title": "REKT: Zero memecoins launched in 2026 have hit a $1B market cap, per DWF Labs.",
    "body": "2024 had ten.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20243",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-19T21:35:45+00:00",
-   "url": "https://t.me/bricsnews/20243",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇱 Fires erupt on Tel Aviv highways as masked Netanyahu supporters escalate protests in Israel.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74019",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-19T21:00:50+00:00",
-   "url": "https://t.me/cointelegraph/74019",
-   "section": "crypto",
-   "title": "MARKETS: Wall Street can't find a single bear for 2027, per Rand Group.",
-   "body": "Every major S&P 500 target lands above Friday's 7,301 close, and even Bank of America, one of the most cautious, sees 7,800.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20242",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-19T19:42:21+00:00",
-   "url": "https://t.me/bricsnews/20242",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇨🇺🇺🇸 Cuba promises \"hell on Earth\" if US attacks.",
-   "body": "@BRICSNews"
   }
  ]
 }
