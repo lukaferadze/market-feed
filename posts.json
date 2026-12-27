@@ -1,6 +1,66 @@
 {
  "posts": [
   {
+   "id": "cointelegraph/74152",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-27T20:03:07+00:00",
+   "url": "https://t.me/cointelegraph/74152",
+   "section": "crypto",
+   "title": "LATEST: We already know that $BTC is well below the \"Fire Sale\" band.",
+   "body": "What's weird is that this cycle did not break above \"Maximum Bubble Territory\"... nor did it even get close.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74151",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-27T19:04:31+00:00",
+   "url": "https://t.me/cointelegraph/74151",
+   "section": "crypto",
+   "title": "HUGE: Micron made $47.2B in profit last quarter. A year ago it was $5.2B.",
+   "body": "Revenue went from $13.6B to $63.6B in the same time.\nTurns out AI has a terrible memory and pays a lot to fix it.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20350",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-27T18:26:42+00:00",
+   "url": "https://t.me/bricsnews/20350",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱 Former Prime Minister Netanyahu says protests in Israel will continue until the new government led by Gadi Eisenkot falls.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74150",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-27T18:04:50+00:00",
+   "url": "https://t.me/cointelegraph/74150",
+   "section": "crypto",
+   "title": "LATEST: Vitalik Buterin says the real problem with running AI at home is hardware that mostly sits idle.",
+   "body": "He thinks that matters far more than the efficiency gained by processing requests in batches.\nGym memberships have the same issue.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20349",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-27T17:50:41+00:00",
+   "url": "https://t.me/bricsnews/20349",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇮🇷 US says Iran will not be able to pay its soldiers and fund terror proxies in 2027.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74149",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-27T17:04:26+00:00",
+   "url": "https://t.me/cointelegraph/74149",
+   "section": "crypto",
+   "title": "BIG: There have never been more US dollars. M2 money supply just hit a record $23.62T.",
+   "body": "It's up 6.2% in a year, the fastest growth since April 2022.\nRemember when Bitcoin followed the M2?\nNews | Markets | YouTube"
+  },
+  {
    "id": "cointelegraph/74148",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -1889,56 +1949,6 @@
    "section": "crypto",
    "title": "REGULATION: The Senate blocked the defense bill that would extend the US CBDC ban to 2031.",
    "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/74027",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-20T20:03:18+00:00",
-   "url": "https://t.me/cointelegraph/74027",
-   "section": "crypto",
-   "title": "BIG: Grayscale Research expects regulated US institutions to start trading Hyperliquid perps and tokenized stocks as early as 2027.",
-   "body": "Wall Street is warming up to the onchain perp exchange US users still can't touch.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20248",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-20T19:28:21+00:00",
-   "url": "https://t.me/bricsnews/20248",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇱 Israeli Prime Minister Gadi Eisenkot's team found wiped computers and no records or security briefings when they took over Ne…",
-   "body": "JUST IN: 🇮🇱 Israeli Prime Minister Gadi Eisenkot's team found wiped computers and no records or security briefings when they took over Netanyahu's office, Channel 12 reports.\n\"It was as if we had arrived at a place belonging to a criminal organization.\"\n@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74026",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-20T19:04:33+00:00",
-   "url": "https://t.me/cointelegraph/74026",
-   "section": "crypto",
-   "title": "JUST IN: Microsoft has pulled its quantum-safe deadline forward two years, to the end of 2027.",
-   "body": "Azure CTO Mark Russinovich says AI can now find new attacks on the math behind today's encryption.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/74025",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-20T18:01:35+00:00",
-   "url": "https://t.me/cointelegraph/74025",
-   "section": "crypto",
-   "title": "REGULATION: The Senate confirmed two new SEC and two new CFTC commissioners in a 103-nominee package.",
-   "body": "Both regulators get a Democrat back, and the CFTC goes from one commissioner to three as prediction market and crypto rules take shape.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/74024",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-20T17:04:02+00:00",
-   "url": "https://t.me/cointelegraph/74024",
-   "section": "crypto",
-   "title": "HACKED: Up to 350,000 Albertans may have had their SINs, health care numbers and addresses leaked in a cyberattack on the provincial gove…",
-   "body": "HACKED: Up to 350,000 Albertans may have had their SINs, health care numbers and addresses leaked in a cyberattack on the provincial government.\nThe hackers got in through a testing system that had real data in it, and Premier Danielle Smith defended using it: \"You have to use real-world data.\"\nNews | Markets | YouTube"
   }
  ]
 }
