@@ -1,6 +1,116 @@
 {
  "posts": [
   {
+   "id": "cointelegraph/74141",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-27T09:03:30+00:00",
+   "url": "https://t.me/cointelegraph/74141",
+   "section": "crypto",
+   "title": "NEW: Tezos wants quantum protection live by late February.",
+   "body": "Two upgrade proposals are already up for a vote. Users could swap the cryptography securing their account and keep the same account.\nThis voting round closes Dec 31.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20344",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-27T08:26:24+00:00",
+   "url": "https://t.me/bricsnews/20344",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱🇵🇸🇱🇧 Israeli Prime Minister Eisenkot says Israel carried out major assassinations in Gaza and Lebanon over the weekend and wil…",
+   "body": "JUST IN: 🇮🇱🇵🇸🇱🇧 Israeli Prime Minister Eisenkot says Israel carried out major assassinations in Gaza and Lebanon over the weekend and will continue operations.\n@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74140",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-27T08:01:34+00:00",
+   "url": "https://t.me/cointelegraph/74140",
+   "section": "crypto",
+   "title": "REKT: Bitcoin is about to do something it has never done. Lose two years in a row.",
+   "body": "$BTC slipped about 6% in 2025 and is down about 44% this year.\nEvery losing year before this was followed by a green one.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20343",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-27T07:37:39+00:00",
+   "url": "https://t.me/bricsnews/20343",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇸🇦 Tanker on fire after being struck near Saudi Arabia.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74137",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-27T07:01:19+00:00",
+   "url": "https://t.me/cointelegraph/74137",
+   "section": "crypto",
+   "title": "BIG: Nvidia pulled in $107.6B from data centers in a single quarter.",
+   "body": "That's up 110% since last year's Q3.\nFour years ago the same quarter brought in $3.83B. That's 28x.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20342",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-27T06:27:32+00:00",
+   "url": "https://t.me/bricsnews/20342",
+   "section": "geopolitical",
+   "title": "JUST IN: Attacks in the Strait of Hormuz lead to 'catastrophic' oil spills, FT reports.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74135",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-27T06:02:34+00:00",
+   "url": "https://t.me/cointelegraph/74135",
+   "section": "crypto",
+   "title": "REGULATION: Ghana's central bank is making crypto licensing a major priority for 2027.",
+   "body": "Crypto firms will be licensed and supervised under a law passed in 2025.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74134",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-27T05:04:23+00:00",
+   "url": "https://t.me/cointelegraph/74134",
+   "section": "crypto",
+   "title": "BIG: Hackers stole over $10B in crypto this year, the most ever.",
+   "body": "That's more than double 2025's $4.34B.\nSuspected North Korean hackers took nearly $8B of it in just 41 attacks.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20341",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-27T04:29:22+00:00",
+   "url": "https://t.me/bricsnews/20341",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱 Dozens of Israeli Border Police officers deployed in Tel Aviv as police clash with pro-Netanyahu protesters.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74133",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-27T04:03:46+00:00",
+   "url": "https://t.me/cointelegraph/74133",
+   "section": "crypto",
+   "title": "LATEST: The Fed's favorite inflation gauge just hit its highest level since 2023.",
+   "body": "Core PCE has climbed every month since August, from 3.1% to 3.4%.\nThe target is 2%. Close enough, right?\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74131",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-27T03:04:03+00:00",
+   "url": "https://t.me/cointelegraph/74131",
+   "section": "crypto",
+   "title": "NEW: Adam Back wants to let Bitcoiners choose when to ditch today's signatures.",
+   "body": "His compromise adds an optional switch to opt out of the current ones as quantum-safe signatures come in.\nWould you flip it?\nNews | Markets | YouTube"
+  },
+  {
    "id": "cointelegraph/74127",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -1778,36 +1888,6 @@
    "url": "https://t.me/bricsnews/20246",
    "section": "geopolitical",
    "title": "JUST IN: 🇷🇴🇷🇺 Romania shoots down drone and accuses Russia of of attacking its ships.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74022",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-20T06:36:21+00:00",
-   "url": "https://t.me/cointelegraph/74022",
-   "section": "crypto",
-   "title": "MARKETS: CryptoQuant CEO Ki Young Ju says Bitcoin may have to wait for stocks to bottom first.",
-   "body": "He suggests building long-term positions slowly before February.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20245",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-20T06:00:24+00:00",
-   "url": "https://t.me/bricsnews/20245",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇷🇺🇸 Iran says it continues to refine its oil and develop alternative export routes despite sanctions and US blockade.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20244",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-20T05:02:35+00:00",
-   "url": "https://t.me/bricsnews/20244",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸 Western intelligence agencies are becoming more hesitant to share intelligence with US.",
    "body": "@BRICSNews"
   }
  ]
