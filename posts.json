@@ -1,6 +1,76 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20420",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-29T08:28:14+00:00",
+   "url": "https://t.me/bricsnews/20420",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇻🇪🇺🇸🇨🇺 Intelligence from Venezuela was used to help US attack on Cuba.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12517",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-29T07:30:09+00:00",
+   "url": "https://t.me/ninjanewstr/12517",
+   "section": "crypto",
+   "title": "Günlük Haber Bülteni: Günaydınlar!",
+   "body": "ABD'nin Küba'ya düzenlediği hava saldırısı ve Çin'e yönelik yeni çip kısıtlamaları, yıl sonu öncesinde risk iştahını baskıladı. Kripto tarafında Mt. Gox cüzdanlarındaki büyük transfer ve Strategy'nin alıma ara vermesi öne çıktı.\n💰 Kripto Paralar\nArkham verilerine göre Mt. Gox'a ait cüzdanlar pazar gecesi yaklaşık 34.358 BTC'yi (1,66 milyar dolar) yeni adreslere taşıdı. Haziran'dan bu yana ilk hareket olan transfer harici bir adrese yapıldıysa borsanın elinde yalnızca 28,8 BTC kalıyor.\nStrategy geçen hafta Bitcoin almadı ve 300 milyon dolarlık hisse satışının 242,6 milyon dolarını STRC imtiyazlı hisse geri alımına ayırdı. Şirketin varlığı 855.000 BTC'de sabit kalırken Strive 94 BTC ekleyerek toplamını 44.444 BTC'ye çıkardı.\nRusya Devlet Başkanı Putin, yasadışı kripto madenciliğine ve kayıtsız madencilik altyapısına cezai yaptırım getiren yasayı imzaladı. Ağır durumlarda beş yıla kadar hapis öngören yasa, resmî yayımından 10 gün sonra yürürlüğe girecek.\nFarside verilerine göre ABD spot Bitcoin ETF'leri pazartesi 147,8 milyon dolar net giriş kaydetti. Buna rağmen fonlar, The Block'un SoSoValue analizine göre 2026'yı yaklaşık 7,54 milyar dolar çıkışla kapatarak ilk yıllık net çıkışlarını kaydetmeye hazırlanıyor.\n🏦 Fed & Makro Gündem\nABD 10 yıllık tahvil faizi salı sabahı Asya seansında %5'in hemen üzerine çıktı. Piyasalar, 2027'deki faiz artırımlarına dair ipuçları için yarın yayımlanacak Fed tutanaklarına odaklanıyor.\n📈 ABD Borsaları / Şirket & AI Haberleri\nTrump, Çin'in gelişmiş yapay zekâ çiplerine erişimini kısıtlayan yasayı imzalamadan yasalaşmasına izin vereceğini açıkladı. Reuters'a göre çiplerin konum takibini zorunlu kılan düzenleme Nvidia, AMD, Broadcom ve ASML satışlarını etkileyebilir; Pekin karşı önlem tehdidinde bulundu.\n🌍 Jeopolitik / Siyasi Başlıklar\nABD güçleri pazartesi sabaha karşı Havana Limanı'ndaki bir askeri tesisi ve deniz tersanesini vurdu. Trump, Küba'nın insansız hava aracı ve füze programını hedef aldıklarını söyledi. Küba ise ABD ile diplomatik ilişkilerini kestiğini açıklayarak BM Güvenlik Konseyi'ni acil toplantıya çağırdı.\n📅 Bugün:\nBugün kritik önemde bir veri akışı bulunmuyor.\n📅 Yarın:\n🇺🇸 22:00 — Fed'in 8-9 Aralık toplantı tutanakları (FOMC)"
+  },
+  {
+   "id": "cointelegraph/74172",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-29T06:37:22+00:00",
+   "url": "https://t.me/cointelegraph/74172",
+   "section": "crypto",
+   "title": "TODAY: Russia's President Putin signs a law that makes illegal crypto mining punishable by up to 5 years in prison.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20418",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-29T06:09:17+00:00",
+   "url": "https://t.me/bricsnews/20418",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇺🇺🇸 Former Cuban President Raul Castro instructs his family to kill him if US invades Cuba so that he is not taken alive.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20417",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-29T04:15:58+00:00",
+   "url": "https://t.me/bricsnews/20417",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇺🇺🇸 Cuban journalist shows daily life in Havana following the US strike, with markets still open and people walking the streets.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74170",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-29T03:20:38+00:00",
+   "url": "https://t.me/cointelegraph/74170",
+   "section": "crypto",
+   "title": "NOW: Robinhood CEO Vlad Tenev says, “The tokenization supercycle is picking up speed.”",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20416",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-29T02:32:05+00:00",
+   "url": "https://t.me/bricsnews/20416",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇨🇺 US diplomats may have 72-96 hours to close the embassy in Havana and leave Cuba, officials warn.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "cointelegraph/74168",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -1809,106 +1879,6 @@
    "section": "geopolitical",
    "title": "JUST IN: 🇮🇱🇮🇷 New Israeli Prime Minister Gadi Eisenkot says \"the Iranians are now highly motivated to achieve nuclear capability.\"",
    "body": "\"Together with the US, we will not allow them to do so.\"\n@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74063",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-22T09:03:37+00:00",
-   "url": "https://t.me/cointelegraph/74063",
-   "section": "crypto",
-   "title": "JUST IN: Vietnam’s $9.1B Sovico Group partners with the Solana Foundation to explore real-world asset tokenization.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20275",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-22T08:17:21+00:00",
-   "url": "https://t.me/bricsnews/20275",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇷 Iran pledges retaliation after drone strike kills 3 Iranians in Iraq.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12500",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-22T07:30:01+00:00",
-   "url": "https://t.me/ninjanewstr/12500",
-   "section": "crypto",
-   "title": "Günlük Haber Bülteni: Günaydınlar!",
-   "body": "ABD Temsilciler Meclisi'nin Çin'e yönelik çip ihracat kontrolü tasarısını oybirliğiyle kabul etmesi ve Fed'deki iletişim ile banka likidite kuralları gündemi piyasaların odağında yer alıyor. Kripto tarafında Strategy'nin yeni Bitcoin alımı, SEC'in hisse işlem kuralı değişikliği ve Ethereum'un kuantum güvenliği adımı öne çıkıyor.\n💰 Kripto Paralar\nStrategy, geçen hafta ortalama 45.551 dolar maliyetle 68,3 milyon dolara 1.500 BTC satın alarak toplam varlığını 855.000 BTC'ye çıkardı. The Block'a göre şirket ayrıca 10,93 milyon MSTR hissesi satışından 629,5 milyon dolar net gelir elde etti ve bunun 328,3 milyon dolarıyla STRC imtiyazlı hissesini geri aldı. Halka açık en büyük ikinci Bitcoin hazinesi Strive da 1,82 milyon dolara 40 BTC ekleyerek toplamını 44.350 BTC'ye yükseltti.\nABD Menkul Kıymetler ve Borsa Komisyonu (SEC), ABD hisse senedi işlemlerini 2005'ten bu yana düzenleyen Regulation NMS kapsamındaki Rule 611 ve Rule 610(e) kurallarını yürürlükten kaldırdı. CoinDesk'in aktardığına göre Federal Register'da yayımlanmasından 180 gün sonra yürürlüğe girecek değişiklik, blokzincir tabanlı hisse piyasalarının geleneksel borsalarla rekabet etmesinin önündeki önemli bir engeli azaltıyor.\nEthereum geliştiricileri, kuantum bilgisayar kaynaklı saldırı riskine karşı doğrulayıcıların çelişkili oy kullanmasına yönelik ceza mekanizmasını geçici olarak askıya almayı planlıyor. CoinDesk'e göre 26 Ocak'taki Glamsterdam güncellemesiyle devreye alınması öngörülen teklif, tek bir toplu imza üzerinden 131 bini aşkın doğrulayıcının haksız yere cezalandırılmasını engellemeyi amaçlıyor.\n🏦 Fed & Makro Gündem\nReuters'ın haberine göre Fed Başkanı Kevin Warsh merkez bankasının kamuoyu iletişimini yeniden şekillendirmeye hazırlanırken faiz projeksiyonlarını gösteren \"nokta grafiği\"nin (dot plot) geleceği belirsizliğini koruyor. Dışarıdan oluşturulan çalışma grubunun kısa süre içinde Ekonomik Projeksiyonlar Özeti, basın toplantıları ve sözlü yönlendirme politikasına dair önerilerini sunması bekleniyor.\nReuters'a konuşan kaynaklara göre ABD bankacılık düzenleyicileri, 2023'teki Silicon Valley Bank çöküşünün ardından hazırlanan kapsamlı banka likidite kuralları revizyonunu rafa kaldırdı. Kararda projenin karmaşıklığı, üst düzey Fed yetkilileri arasındaki görüş ayrılıkları ve diğer düzenleyici öncelikler etkili oldu.\n📈 ABD Borsaları / Şirket & AI Haberleri\nABD Temsilciler Meclisi, Çin'in ileri düzey Amerikan yapay zeka çiplerine erişimini kısıtlayan kapsamlı ihracat kontrolü tasarısını 331'e karşı 0 oyla kabul ederek Başkan Donald Trump'ın onayına gönderdi. Reuters'a göre pazar günü Senato'dan da oybirliğiyle geçen tasarı, şirketlere çip takibi zorunluluğu getirirken Hollanda ve Japonya gibi müttefiklerden Çin'e çip üretim ekipmanı satışlarını daha fazla kısıtlamasını istiyor.\n🌍 Jeopolitik / Siyasi Başlıklar\nABD Başkanı Donald Trump, ulusal güvenlik gerekçesiyle ABD'ye antrasit kömür ithalatına %100 gümrük vergisi getirdiğini açıkladı. Reuters'ın aktardığı Beyaz Saray kararnamesine göre 1962 Ticareti Genişletme Yasası'nın 232. maddesi kapsamında alınan ve 11 Ocak 2027'de yürürlüğe girecek karar, yerli çelik üretiminde kullanılan kömürde artan ithalatı sınırlamayı hedefliyor.\n📅 Bugün:\nBugün kritik önemde bir veri akışı bulunmuyor.\n📅 Yarın:\n🇺🇸 16:30 — ABD PCE enflasyon verisi (kasım)\n🇺🇸 16:30 — ABD 3. çeyrek GSYH (nihai tahmin)"
-  },
-  {
-   "id": "bricsnews/20274",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-22T07:08:04+00:00",
-   "url": "https://t.me/bricsnews/20274",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇸🇦 US approves $12,000,000,000 sale of missile warning systems to Saudi Arabia.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74062",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-22T07:00:21+00:00",
-   "url": "https://t.me/cointelegraph/74062",
-   "section": "crypto",
-   "title": "LATEST: Binance made $3B in pre-tax profit through its Irish companies in 2025, double Coinbase's total, Reuters reports.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20273",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-22T06:37:56+00:00",
-   "url": "https://t.me/bricsnews/20273",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇨🇳 China commits to buying over 2 million Intel $INTC AI chips worth up to $22,000,000,000 after Nvidia suspends shipments.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20272",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-22T06:14:41+00:00",
-   "url": "https://t.me/bricsnews/20272",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇬🇧🇺🇸 UK Ministry of Defense admits it relies on foreign American AI tools to defend against cyberattacks.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74060",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-22T06:10:56+00:00",
-   "url": "https://t.me/cointelegraph/74060",
-   "section": "crypto",
-   "title": "JUST IN: OpenAI CEO Sam Altman calls on cryptographers to help build a safer internet with AI, as the company plans a trusted access pilo…",
-   "body": "JUST IN: OpenAI CEO Sam Altman calls on cryptographers to help build a safer internet with AI, as the company plans a trusted access pilot for researchers.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/74059",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-22T03:55:45+00:00",
-   "url": "https://t.me/cointelegraph/74059",
-   "section": "crypto",
-   "title": "NOW: Ondo's late founder Nate Allman's mother, acting board chair Kathleen Allman, plans to seek a new permanent CEO after Friday's court…",
-   "body": "NOW: Ondo's late founder Nate Allman's mother, acting board chair Kathleen Allman, plans to seek a new permanent CEO after Friday's court ruling.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20271",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-22T02:18:38+00:00",
-   "url": "https://t.me/bricsnews/20271",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇷 Iranian scientist who was assassinated yesterday was leading Iran's chemical weapons program, Axios reports.",
-   "body": "@BRICSNews"
   }
  ]
 }
