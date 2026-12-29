@@ -1,6 +1,136 @@
 {
  "posts": [
   {
+   "id": "ninjanewstr/12519",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-29T17:01:00+00:00",
+   "url": "https://t.me/ninjanewstr/12519",
+   "section": "fundamental",
+   "title": "Alphabet'in Google birimi, 2027'de Nvidia ile çip üretim hacmini eşleştirmeyi bekliyor.",
+   "body": "Nvidia müşterileri ise giderek daha fazla Google ve AMD'yi alternatif olarak görüşüyor. $GOOGL"
+  },
+  {
+   "id": "bricsnews/20430",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-29T16:47:11+00:00",
+   "url": "https://t.me/bricsnews/20430",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇳🇨🇺 China announces support for Cuba in \"defending its sovereignty and dignity.\"",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20429",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-29T16:40:45+00:00",
+   "url": "https://t.me/bricsnews/20429",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇳🇺🇸 China slams the United States for attacking Cuba during emergency UN meeting.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20427",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-29T16:08:11+00:00",
+   "url": "https://t.me/bricsnews/20427",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇮🇷 US President Donald Trump is still considering resuming major military operations against Iran in the coming weeks.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20426",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-29T15:54:05+00:00",
+   "url": "https://t.me/bricsnews/20426",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇺🇺🇸 Cuba denies US claims of negotiations, says no talks are taking place.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74178",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-29T15:37:14+00:00",
+   "url": "https://t.me/cointelegraph/74178",
+   "section": "crypto",
+   "title": "ALERT: Google says an attacker stole copies of code from its Gemini 4 Hydrogen and Gemini 4 Carbon AI models after using an employee cred…",
+   "body": "ALERT: Google says an attacker stole copies of code from its Gemini 4 Hydrogen and Gemini 4 Carbon AI models after using an employee credential to break into a cloud testing environment on Dec. 24-25, per an SEC filing.\nGoogle says it saw no signs of model tampering or access to customer, user or training data.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20425",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-29T14:50:42+00:00",
+   "url": "https://t.me/bricsnews/20425",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇮🇷 President Trump says Iran is \"desperate to make a deal\" but is holding out because of Democrats.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20424",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-29T14:09:35+00:00",
+   "url": "https://t.me/bricsnews/20424",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇬🇧🇺🇸 UK Prime Minister says Britain cannot support US strikes on Cuba without evidence to justify them.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74176",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-29T14:02:13+00:00",
+   "url": "https://t.me/cointelegraph/74176",
+   "section": "crypto",
+   "title": "JUST IN: Kazakhstan begins adding locally mined Bitcoin to its state crypto reserve through its first strategic mining project.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "ninjanewstr/12518",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-29T13:11:12+00:00",
+   "url": "https://t.me/ninjanewstr/12518",
+   "section": "crypto",
+   "title": "Starknet, kuantum bilgisayarlara dayanıklı bir Katman 1 (L1) ağı kurmayı ve ağın faaliyete geçmesinin ardından Katman 2 (L2) işlemlerinin…",
+   "body": "Starknet, kuantum bilgisayarlara dayanıklı bir Katman 1 (L1) ağı kurmayı ve ağın faaliyete geçmesinin ardından Katman 2 (L2) işlemlerinin nihai doğrulamasını Ethereum’dan kendi ağına taşımayı planlıyor."
+  },
+  {
+   "id": "cointelegraph/74174",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-29T13:00:02+00:00",
+   "url": "https://t.me/cointelegraph/74174",
+   "section": "crypto",
+   "title": "JUST IN: Argentina bars Bitcoin, stablecoins and other cryptocurrencies from its $500,000 citizenship-by-investment program, effective Dec.",
+   "body": "30.\nAll payments must go through local banks in foreign currency.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20423",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-29T12:39:34+00:00",
+   "url": "https://t.me/bricsnews/20423",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇺🇺🇸 Cuba's Ambassador to Russia says the US struck densely populated areas of Cuba.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20421",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-29T12:08:26+00:00",
+   "url": "https://t.me/bricsnews/20421",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺🇺🇸 Russia says US did not give President Putin any advanced warning before strikes on Cuba.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "bricsnews/20420",
    "channel": "bricsnews",
    "source": "BRICS News",
@@ -1799,86 +1929,6 @@
    "section": "fundamental",
    "title": "2027 yılı asgari ücreti: 36.521 TL oldu.",
    "body": ""
-  },
-  {
-   "id": "cointelegraph/74069",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-22T17:20:01+00:00",
-   "url": "https://t.me/cointelegraph/74069",
-   "section": "crypto",
-   "title": "LATEST: S&P Global downgraded Nvidia’s credit rating from AA to AA- with a negative outlook, citing increased corporate governance risks.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/74067",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-22T15:15:01+00:00",
-   "url": "https://t.me/cointelegraph/74067",
-   "section": "crypto",
-   "title": "NEW: Vitalik Buterin says EIP-8288 will enable private account abstraction on Ethereum, allowing users to manage multiple accounts and as…",
-   "body": "NEW: Vitalik Buterin says EIP-8288 will enable private account abstraction on Ethereum, allowing users to manage multiple accounts and assets without publicly linking them.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20279",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-22T14:44:23+00:00",
-   "url": "https://t.me/bricsnews/20279",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇱🇮🇷 Netanyahu says Israel's new Prime Minister Eisenkot canceled planned strikes on Iran.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20278",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-22T14:18:14+00:00",
-   "url": "https://t.me/bricsnews/20278",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇦 President Zelensky says Ukraine has secured funding and weapons through the end of 2027.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12501",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-22T14:03:37+00:00",
-   "url": "https://t.me/ninjanewstr/12501",
-   "section": "crypto",
-   "title": "Bitmine, Coinbase, Kraken ve BNY, Ethereum'u kuantum saldırılarından korumak için ittifak kurdu.",
-   "body": ""
-  },
-  {
-   "id": "cointelegraph/74065",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-22T13:24:59+00:00",
-   "url": "https://t.me/cointelegraph/74065",
-   "section": "crypto",
-   "title": "JUST IN: Circle commits $300M to a partnership with Variational to bring derivatives trading to its Arc blockchain.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20277",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-22T12:35:35+00:00",
-   "url": "https://t.me/bricsnews/20277",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇦🇪 Another ship attacked off the UAE coast, all crew members safe.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20276",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-22T10:30:53+00:00",
-   "url": "https://t.me/bricsnews/20276",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇱🇮🇷 New Israeli Prime Minister Gadi Eisenkot says \"the Iranians are now highly motivated to achieve nuclear capability.\"",
-   "body": "\"Together with the US, we will not allow them to do so.\"\n@BRICSNews"
   }
  ]
 }
