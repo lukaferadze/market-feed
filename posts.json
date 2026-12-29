@@ -1,6 +1,76 @@
 {
  "posts": [
   {
+   "id": "cointelegraph/74168",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-29T00:18:42+00:00",
+   "url": "https://t.me/cointelegraph/74168",
+   "section": "crypto",
+   "title": "LATEST: The SEC stands by its decision to scrap the 2005 trade-through rule, a move that could boost tokenized stocks, as Citadel Securit…",
+   "body": "LATEST: The SEC stands by its decision to scrap the 2005 trade-through rule, a move that could boost tokenized stocks, as Citadel Securities sues to block it.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20415",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-28T23:45:26+00:00",
+   "url": "https://t.me/bricsnews/20415",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇮🇷 US military strikes Iranian vessel attempting to lay sea mines in the Strait of Hormuz.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20414",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-28T23:17:50+00:00",
+   "url": "https://t.me/bricsnews/20414",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇨🇺 President Trump says US strike on Cuba was \"stage one.\"",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20413",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-28T22:46:25+00:00",
+   "url": "https://t.me/bricsnews/20413",
+   "section": "geopolitical",
+   "title": "JUST IN: Cristiano Ronaldo calls on world leaders to end all ongoing wars.",
+   "body": "\"The world needs peace.\"\n@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20412",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-28T22:32:09+00:00",
+   "url": "https://t.me/bricsnews/20412",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇪🇺🇺🇸 EU countries issue joint statement saying they are concerned regarding US strikes on Cuba.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20411",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-28T21:58:12+00:00",
+   "url": "https://t.me/bricsnews/20411",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇳🇺🇸🇨🇺 UN Security Council to meet today to discuss US attack on Cuba.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20410",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-28T19:29:43+00:00",
+   "url": "https://t.me/bricsnews/20410",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇺🇺🇸 Cuba's President calls on Cubans living in US to \"defend their nation against the barbarity that the United States.\"",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "bricsnews/20408",
    "channel": "bricsnews",
    "source": "BRICS News",
@@ -1838,116 +1908,6 @@
    "url": "https://t.me/bricsnews/20271",
    "section": "geopolitical",
    "title": "JUST IN: 🇮🇷 Iranian scientist who was assassinated yesterday was leading Iran's chemical weapons program, Axios reports.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20270",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-22T01:03:54+00:00",
-   "url": "https://t.me/bricsnews/20270",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇷🇺🇸 Iran says it will soon end the US blockade in the Strait of Hormuz.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74058",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-22T01:02:52+00:00",
-   "url": "https://t.me/cointelegraph/74058",
-   "section": "crypto",
-   "title": "NOW: OpenAI introduces GPT-6.2 Cyber, its strongest model yet to spot exploits, patch them, and stress-test the fixes before launch.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "ninjanewstr/12499",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-22T00:27:04+00:00",
-   "url": "https://t.me/ninjanewstr/12499",
-   "section": "fundamental",
-   "title": "Kathleen Allman, Ondo'nun geçici başkanı olarak yeni CEO için yönetim kurulu arayışını başlattı.",
-   "body": ""
-  },
-  {
-   "id": "bricsnews/20269",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-22T00:21:27+00:00",
-   "url": "https://t.me/bricsnews/20269",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇨🇳 US moves to ban Chinese companies from accessing AI cloud services in American data centers.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74056",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-22T00:06:29+00:00",
-   "url": "https://t.me/cointelegraph/74056",
-   "section": "crypto",
-   "title": "JUST IN: Michael Novogratz's Galaxy Digital ordered to pay $100M over its scrapped $1.2B BitGo takeover, per Bloomberg.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20268",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-21T23:17:21+00:00",
-   "url": "https://t.me/bricsnews/20268",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇷🇺🇸 Iran says it struck US Patriot air defense system in Kuwait.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20267",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-21T22:08:17+00:00",
-   "url": "https://t.me/bricsnews/20267",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇺 President Putin visits Russia's top nuclear research institute in Gatchina.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20266",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-21T21:51:55+00:00",
-   "url": "https://t.me/bricsnews/20266",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇰🇼 Kuwait says it is intercepting missile and drone attack.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74053",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-21T19:45:01+00:00",
-   "url": "https://t.me/cointelegraph/74053",
-   "section": "crypto",
-   "title": "JUST IN: U.S.",
-   "body": "Congress passes bipartisan legislation banning prediction market bets on deaths, assassinations and wars, sending the bill to President Trump for approval.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "ninjanewstr/12498",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-21T19:30:10+00:00",
-   "url": "https://t.me/ninjanewstr/12498",
-   "section": "fundamental",
-   "title": "Anthropic, Claude Opus 5.6 ve Claude Sonnet 5.6 modellerini tanıttı. (RTRS)",
-   "body": ""
-  },
-  {
-   "id": "bricsnews/20265",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-21T19:02:09+00:00",
-   "url": "https://t.me/bricsnews/20265",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇵🇹 Portugal's largest bank hit by AI cyberattack, temporarily suspends access to its website and mobile app.",
    "body": "@BRICSNews"
   }
  ]
