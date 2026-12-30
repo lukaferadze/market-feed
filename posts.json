@@ -1,6 +1,126 @@
 {
  "posts": [
   {
+   "id": "cointelegraph/74188",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-30T18:02:43+00:00",
+   "url": "https://t.me/cointelegraph/74188",
+   "section": "crypto",
+   "title": "JUST IN: SpaceX engineers secretly used Anthropic's Claude to train Grok, per the NYT.",
+   "body": "They got caught and lost access. Back in February, Elon Musk was calling Anthropic the thief.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20458",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-30T17:59:14+00:00",
+   "url": "https://t.me/bricsnews/20458",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱 Benjamin Netanyahu says Israel belongs to Jewish people and Jewish people only.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20457",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-30T17:21:53+00:00",
+   "url": "https://t.me/bricsnews/20457",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇱🇱🇧 Israel strikes civilian bus in Lebanon, claiming it was carrying weapons for Hezbollah.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74187",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-30T17:01:34+00:00",
+   "url": "https://t.me/cointelegraph/74187",
+   "section": "crypto",
+   "title": "HUGE: $ZEC rips past $960 after devs unveil a plan to quantum-proof its private payments.",
+   "body": "Launch target: January. Security audits started: Monday.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20456",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-30T16:49:17+00:00",
+   "url": "https://t.me/bricsnews/20456",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇻🇦🇨🇺 Pope Leo XIV demands respect for Cuba's sovereignty following US military strikes.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20455",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-30T16:39:42+00:00",
+   "url": "https://t.me/bricsnews/20455",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇰🇵🇨🇳 Kim Jong Un says North Korea will prioritize ties with China in 2027.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20453",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-30T15:57:12+00:00",
+   "url": "https://t.me/bricsnews/20453",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺🇺🇸 Russian President Vladimir Putin holds phone call with US President Donald Trump.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "ninjanewstr/12521",
+   "channel": "ninjanewstr",
+   "source": "Ninja News",
+   "time": "2026-12-30T15:30:45+00:00",
+   "url": "https://t.me/ninjanewstr/12521",
+   "section": "fundamental",
+   "title": "SpaceX ve Tesla, Anthropic'in yapay zeka modellerine erişimi kesti. $TSLA",
+   "body": ""
+  },
+  {
+   "id": "bricsnews/20452",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-30T15:25:12+00:00",
+   "url": "https://t.me/bricsnews/20452",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇺🇺🇸 Cuban insiders reportedly leaked weapons intelligence to the US before strikes.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20451",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-30T14:40:45+00:00",
+   "url": "https://t.me/bricsnews/20451",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺🇺🇦 Russia reportedly threatened to attack Elon Musk's Starlink satellites serving Ukraine.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20450",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-30T14:05:00+00:00",
+   "url": "https://t.me/bricsnews/20450",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇮🇷 US intelligence believes Iran is rebuilding its drone factories.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20449",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-30T12:33:55+00:00",
+   "url": "https://t.me/bricsnews/20449",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇳🇺🇸 China prepares calculated retaliation against US chip restrictions.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "cointelegraph/74186",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -1769,116 +1889,6 @@
    "section": "geopolitical",
    "title": "JUST IN: 🇮🇱🇺🇸 Israeli Prime Minister Gadi Eisenkot warns President Trump that ending US military aid would be very challenging for Israel…",
    "body": "JUST IN: 🇮🇱🇺🇸 Israeli Prime Minister Gadi Eisenkot warns President Trump that ending US military aid would be very challenging for Israel's military.\n@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74086",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-23T18:01:11+00:00",
-   "url": "https://t.me/cointelegraph/74086",
-   "section": "crypto",
-   "title": "NEW: Onchain wallet tracking and trading platform Cielo is shutting down, with services ending by Dec. 31.",
-   "body": "Users have until Jan. 20, 2027, to withdraw funds and export their wallets and data.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20304",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-23T17:19:59+00:00",
-   "url": "https://t.me/bricsnews/20304",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇦 SpaceX $SPCX says it slowed Ukraine's Starlink service in October due to widespread unauthorized drone use.",
-   "body": "\"But quickly and voluntarily lifted the 80-mph limit on UGSP lines there, beyond the contract, to protect Ukrainian civilians.\"\n@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74085",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-23T17:01:07+00:00",
-   "url": "https://t.me/cointelegraph/74085",
-   "section": "crypto",
-   "title": "JUST IN: Ripple and the XRP Ledger Foundation target a full transition to quantum-resistant security in 2027 after successfully testing p…",
-   "body": "JUST IN: Ripple and the XRP Ledger Foundation target a full transition to quantum-resistant security in 2027 after successfully testing post-quantum signatures.\nValidator voting is expected to begin by the end of Q1 2027.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20303",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-23T16:58:54+00:00",
-   "url": "https://t.me/bricsnews/20303",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇺 Russian President Putin awards scientist Alexander Gintsburg the Hero of Labor title for his work on developing a cancer vacc…",
-   "body": "JUST IN: 🇷🇺 Russian President Putin awards scientist Alexander Gintsburg the Hero of Labor title for his work on developing a cancer vaccine.\n@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20302",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-23T14:04:09+00:00",
-   "url": "https://t.me/bricsnews/20302",
-   "section": "geopolitical",
-   "title": "JUST IN: LNG tanker struck by an unknown projectile in the Arabian Gulf.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74083",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-23T14:00:48+00:00",
-   "url": "https://t.me/cointelegraph/74083",
-   "section": "crypto",
-   "title": "JUST IN: Zelenskyy signs crypto law allowing Ukrainians to hold Bitcoin and other crypto without declaring them unless they earn income.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "ninjanewstr/12508",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-23T13:30:28+00:00",
-   "url": "https://t.me/ninjanewstr/12508",
-   "section": "economic",
-   "title": "ABD PCE aylık %0,1 (Beklenti: %0,1)",
-   "body": "Çekirdek aylık %0,2 (Beklenti: %0,2)"
-  },
-  {
-   "id": "ninjanewstr/12507",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-23T13:30:08+00:00",
-   "url": "https://t.me/ninjanewstr/12507",
-   "section": "fundamental",
-   "title": "ABD 3. çeyrek öncü GSYH çeyreklik %4,3 (Beklenti: %4,3)",
-   "body": ""
-  },
-  {
-   "id": "bricsnews/20301",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-23T13:12:43+00:00",
-   "url": "https://t.me/bricsnews/20301",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇮🇱 President Trump says he and Israeli Prime Minister Eisenkot have no immediate plans for Iran.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74081",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-23T11:57:00+00:00",
-   "url": "https://t.me/cointelegraph/74081",
-   "section": "crypto",
-   "title": "JUST IN: UAE-backed investors donate their 49% stake in Trump-backed WLFI to a US trust as Democratic probes loom, per WSJ.",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20299",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-23T11:12:35+00:00",
-   "url": "https://t.me/bricsnews/20299",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇪🇸🇮🇱 Spain pulls out of Eurovision 2027 to boycott Israel's participation.",
-   "body": "@BRICSNews"
   }
  ]
 }
