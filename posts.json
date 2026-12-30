@@ -1,6 +1,66 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20443",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-30T01:49:24+00:00",
+   "url": "https://t.me/bricsnews/20443",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇦🇷🇺🇸 Argentine President Milei declares \"full support\" US for President Trump's strikes on Cuba, calling the Cuban government a…",
+   "body": "JUST IN: 🇦🇷🇺🇸 Argentine President Milei declares \"full support\" US for President Trump's strikes on Cuba, calling the Cuban government a \"murderous dictatorship.\"\n@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20441",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-30T01:02:55+00:00",
+   "url": "https://t.me/bricsnews/20441",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇨🇺 President Trump says \"we're going to have a free Cuba.\"",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20440",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-30T00:40:19+00:00",
+   "url": "https://t.me/bricsnews/20440",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇨🇺 President Trump says Cuba was arming itself with the same weapons used against Ukraine, possibly originating from Iran.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74181",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-30T00:23:16+00:00",
+   "url": "https://t.me/cointelegraph/74181",
+   "section": "crypto",
+   "title": "NEW: Meta's chief AI officer Alexandr Wang told founders at a private retreat that AI will beat humans at business, according to the NYT,…",
+   "body": "NEW: Meta's chief AI officer Alexandr Wang told founders at a private retreat that AI will beat humans at business, according to the NYT, saying \"We're such retards.\"\nHe has since apologized for his language, but says the excerpts were taken out of context.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74179",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-29T23:54:25+00:00",
+   "url": "https://t.me/cointelegraph/74179",
+   "section": "crypto",
+   "title": "JUST IN: CFTC Chair Michael Selig says the agency will appeal a court ruling that blocks single-stock perps on Kalshi, Coinbase and Bitno…",
+   "body": "JUST IN: CFTC Chair Michael Selig says the agency will appeal a court ruling that blocks single-stock perps on Kalshi, Coinbase and Bitnomial.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20439",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-29T23:23:38+00:00",
+   "url": "https://t.me/bricsnews/20439",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇨🇺 Pentagon says Cuba has weapons just 90 miles off the US coast capable of reaching American towns and cities.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "bricsnews/20438",
    "channel": "bricsnews",
    "source": "BRICS News",
@@ -1788,76 +1848,6 @@
    "url": "https://t.me/bricsnews/20296",
    "section": "geopolitical",
    "title": "JUST IN: 🇮🇱🇸🇾 Israeli Prime Minister Gadi Eisenkot says Israel is open to talks with Syria.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20294",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-23T03:15:00+00:00",
-   "url": "https://t.me/bricsnews/20294",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇵🇰🇦🇫 12 killed following Pakistani airstrike in Afghanistan.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74076",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-23T03:05:35+00:00",
-   "url": "https://t.me/cointelegraph/74076",
-   "section": "crypto",
-   "title": "LATEST: Robinhood targets full quantum resistance for all crypto on its platform by the end of 2027, with extra BTC and ETH safeguards du…",
-   "body": "LATEST: Robinhood targets full quantum resistance for all crypto on its platform by the end of 2027, with extra BTC and ETH safeguards due in Q1.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/74075",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-23T02:04:51+00:00",
-   "url": "https://t.me/cointelegraph/74075",
-   "section": "crypto",
-   "title": "NOW: Vitalik Buterin says not to get too excited over the obfuscation protocol in Anthropic's Claude's cryptography research note, callin…",
-   "body": "NOW: Vitalik Buterin says not to get too excited over the obfuscation protocol in Anthropic's Claude's cryptography research note, calling it \"galactic,\" or far too large to be practical.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20293",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-23T01:50:10+00:00",
-   "url": "https://t.me/bricsnews/20293",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇮🇱 President Donald Trump says Israel no longer needs financial aid from the United States.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20292",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-23T01:09:07+00:00",
-   "url": "https://t.me/bricsnews/20292",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇫🇷 French bank Crédit Mutuel Arkéa faces potential losses of $235,000,000 following massive digital heist involving suspected AI…",
-   "body": "JUST IN: 🇫🇷 French bank Crédit Mutuel Arkéa faces potential losses of $235,000,000 following massive digital heist involving suspected AI cyberattack.\n@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74074",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-23T00:16:26+00:00",
-   "url": "https://t.me/cointelegraph/74074",
-   "section": "crypto",
-   "title": "NOW: Bipartisan House Financial Services and Intelligence leaders urge financial firms to adopt post-quantum cryptography immediately, ci…",
-   "body": "NOW: Bipartisan House Financial Services and Intelligence leaders urge financial firms to adopt post-quantum cryptography immediately, citing rapid AI advances.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20291",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-22T23:55:27+00:00",
-   "url": "https://t.me/bricsnews/20291",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇮🇷 President Trump says Iran needs to behave itself following strikes on Kuwait.",
    "body": "@BRICSNews"
   }
  ]
