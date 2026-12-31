@@ -1,6 +1,66 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20465",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-31T05:04:06+00:00",
+   "url": "https://t.me/bricsnews/20465",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺🇨🇳 New Russian military drones are powered by Chinese engines.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74199",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-31T04:30:26+00:00",
+   "url": "https://t.me/cointelegraph/74199",
+   "section": "crypto",
+   "title": "LATEST: Bitcoin developers publish three BIPs for Waystone, a proposed upgrade to bring stronger cryptography to the network.",
+   "body": "The updated plan now lets users stick with Bitcoin's current secp256k1 curve, with no coins frozen.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74198",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-31T03:28:19+00:00",
+   "url": "https://t.me/cointelegraph/74198",
+   "section": "crypto",
+   "title": "JUST IN: US agencies including the NSA call for faster post-quantum cryptography migration after frontier AI labs' math breakthroughs.",
+   "body": "They want it treated with an \"increased sense of urgency and prioritization.\"\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20464",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-31T02:49:15+00:00",
+   "url": "https://t.me/bricsnews/20464",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇳🇷🇺 Chinese President Xi Jinping says cooperation with Russia has led to significant success and he's ready to stay in close co…",
+   "body": "JUST IN: 🇨🇳🇷🇺 Chinese President Xi Jinping says cooperation with Russia has led to significant success and he's ready to stay in close contact with President Putin in 2027.\n@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20462",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-31T01:29:32+00:00",
+   "url": "https://t.me/bricsnews/20462",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇰🇵🇺🇸 Kim Jong Un says US attack on Cuba justifies North Korea building more nuclear missiles.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74196",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-31T00:37:33+00:00",
+   "url": "https://t.me/cointelegraph/74196",
+   "section": "crypto",
+   "title": "JUST IN: $BTC is back above $50,000.",
+   "body": "News | Markets | YouTube"
+  },
+  {
    "id": "bricsnews/20461",
    "channel": "bricsnews",
    "source": "BRICS News",
@@ -1859,56 +1919,6 @@
    "section": "economic",
    "title": "Günlük Haber Bülteni: Günaydınlar!",
    "body": "ABD'de enflasyon ve büyüme verileri Fed'in şahin duruşuna ilişkin beklentileri güçlendirdi. ABD ile Çin ticaret ateşkesini uzatırken Paribu'da çekme işlemleri normale döndü.\n💰 Kripto Paralar\nParibu CEO'su Yasin Oral, saldırganların sıcak cüzdanlardan yaklaşık 13,6 milyon dolar çaldığını açıkladı. Oral'a göre bunun yaklaşık 9,9 milyon dolarlık kısmı henüz hareket ettirilmedi. Borsa, yatırma ve çekme işlemlerinin 23 Aralık akşamı olağan akışına döndüğünü duyurdu.\nBAE Ulusal Güvenlik Danışmanı Şeyh Tahnoon bin Zayed'in desteklediği kuruluş, World Liberty Financial'daki %49 hissesini bir hayır vakfına bağışladı. Trump ailesiyle bağlantılı kripto şirketindeki bu adım, Demokratların Kongre'de çoğunluğu devralmasından haftalar önce geldi.\nABD Para Birimi Denetleme Ofisi (OCC), stablecoin ihraççılarından istenen en az 12 aylık giderleri karşılayacak yedek şartını yeniden değerlendiriyor. Kurum, başvuru sahiplerinin bu şartta değişiklik taleplerini de inceleyecek.\nUkrayna Devlet Başkanı Zelenski, kripto piyasasını düzenleyen ve kazançları vergilendiren yasayı imzaladı. Ana hükümler 1 Temmuz 2027'de yürürlüğe girecek. Bireyler net kripto kazancı üzerinden %18 gelir vergisi ve %5 askeri vergi ödeyecek.\n🏦 Fed & Makro Gündem\nABD'de PCE fiyat endeksi kasımda aylık %0,1, yıllık %3,8 arttı. Çekirdek PCE ise aylık %0,2 artarken yıllık artış %3,4'e yükseldi.\nABD ekonomisinin üçüncü çeyrek büyümesi nihai tahminde yıllıklandırılmış %4,3 ile değişmedi.\n📈 ABD Borsaları / Şirket & AI Haberleri\nNew York Times'a göre SpaceX, gelecek yıl yaklaşık 250 milyar dolarlık Nvidia çipi almaya hazırlanıyor. Nvidia hisseleri çarşamba günü %4,4 yükseldi.\n🌍 Jeopolitik / Siyasi Başlıklar\nABD Hazine Bakanı Scott Bessent, Çin ile gümrük vergilerini sınırlayan ticaret anlaşmasının altı ay uzatılarak 10 Temmuz'a taşındığını açıkladı.\nReuters'ın kaynaklarına göre Çin, ABD'nin çip kısıtlamalarına karşılık nadir toprak elementlerinde ihracat yasağı dahil yeni önlemleri değerlendiriyor.\nRusya'nın Noel ateşkesi öncesinde Ukrayna'ya düzenlediği yoğun füze ve drone saldırılarında 17 kişi hayatını kaybetti.\n📅 Bugün:\nBugün kritik önemde bir veri akışı bulunmuyor.\n📅 Yarın:\n11:00 — Deribit'te yaklaşık 10,6 milyar dolarlık Bitcoin ve Ethereum opsiyon vadesi"
-  },
-  {
-   "id": "cointelegraph/74093",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-24T04:24:58+00:00",
-   "url": "https://t.me/cointelegraph/74093",
-   "section": "crypto",
-   "title": "NOW: Tether CEO Paolo Ardoino says, “I am confident we will have solid post quantum solutions early in the new year.”",
-   "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20311",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-24T03:28:18+00:00",
-   "url": "https://t.me/bricsnews/20311",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇺 President Putin says Russia's economy is stable enough to inspire confidence for years to come.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20310",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-24T02:24:26+00:00",
-   "url": "https://t.me/bricsnews/20310",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇨🇳🇹🇼 China launches new maritime operation and rescue drills in waters east of Taiwan.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74091",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-24T02:17:41+00:00",
-   "url": "https://t.me/cointelegraph/74091",
-   "section": "crypto",
-   "title": "NOW: Coinbase CEO Brian Armstrong says decentralized tech, not a slowdown, is the answer to people's anxiety about their future.",
-   "body": "\"Crypto gives anyone money nobody can freeze. Decentralize to ensure freedom.\"\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/74089",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-24T01:00:48+00:00",
-   "url": "https://t.me/cointelegraph/74089",
-   "section": "crypto",
-   "title": "JUST IN: President Trump says, “The biggest problem we have isn’t China, it’s the Fed, and their ridiculous interest rate hikes!”",
-   "body": "News | Markets | YouTube"
   }
  ]
 }
