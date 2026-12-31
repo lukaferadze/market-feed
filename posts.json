@@ -1,6 +1,156 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20486",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-31T20:07:24+00:00",
+   "url": "https://t.me/bricsnews/20486",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇦🇪 UAE officially enters 2027",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74208",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-31T20:01:54+00:00",
+   "url": "https://t.me/cointelegraph/74208",
+   "section": "crypto",
+   "title": "HUGE: The US seized nearly $475M in Iran-linked crypto in 2026, and it's now going to American victims of Iran-backed attacks.",
+   "body": "More than 1,300 troops, contractors and Gold Star families are getting the money, over attacks in Iraq and Afghanistan from 2003 to 2019.\nThe crypto was tied to Iran's central bank. $125M of it was seized in the last two months.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "cointelegraph/74207",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-31T19:05:11+00:00",
+   "url": "https://t.me/cointelegraph/74207",
+   "section": "crypto",
+   "title": "LATEST: Where $BTC spent every New Year's Eve.",
+   "body": "2020: $29,002\n2021: $46,306\n2022: $16,548\n2023: $42,265\n2024: $93,429\n2025: $87,509\n2026: $50,900\n2027: ❓\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20485",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-31T18:35:37+00:00",
+   "url": "https://t.me/bricsnews/20485",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇳 India officially enters 2027.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20484",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-31T18:08:10+00:00",
+   "url": "https://t.me/bricsnews/20484",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇳 Chinese dancers perform a tribute to the Tang Dynasty to celebrate the 2027 New Year.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20483",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-31T18:08:00+00:00",
+   "url": "https://t.me/bricsnews/20483",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇮🇷 President Trump says he has not yet made a decision regarding resuming strikes on Iran.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20482",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-31T17:40:06+00:00",
+   "url": "https://t.me/bricsnews/20482",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇳 China officially enters 2027",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20480",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-31T15:40:00+00:00",
+   "url": "https://t.me/bricsnews/20480",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇯🇵 Japan officially enters 2027",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20479",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-31T15:19:57+00:00",
+   "url": "https://t.me/bricsnews/20479",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺 Dmitry Medvedev delivers 2027 New Years address.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20478",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-31T14:59:23+00:00",
+   "url": "https://t.me/bricsnews/20478",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇳🇹🇼 Chinese President Xi Jinping calls on Taiwan to support reunification with China in his New Year's address.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20476",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-31T14:50:09+00:00",
+   "url": "https://t.me/bricsnews/20476",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷 Iranian Navy says two oil tankers caught fire after hitting sea mines east of the Strait of Hormuz.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20475",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-31T14:40:28+00:00",
+   "url": "https://t.me/bricsnews/20475",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺 Russian President Putin delivers 2027 New Years address.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20474",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-31T14:34:01+00:00",
+   "url": "https://t.me/bricsnews/20474",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸 US President Donald Trump wishes Americans a Happy New Year, says he accomplished more in one year than most presidents do in…",
+   "body": "JUST IN: 🇺🇸 US President Donald Trump wishes Americans a Happy New Year, says he accomplished more in one year than most presidents do in four.\n@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20473",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-31T14:24:01+00:00",
+   "url": "https://t.me/bricsnews/20473",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇳 Chinese President Xi Jinping delivers 2027 New Years address.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20472",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-31T14:18:57+00:00",
+   "url": "https://t.me/bricsnews/20472",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇦🇺 Australia officially enters 2027.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "cointelegraph/74205",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -1908,86 +2058,6 @@
    "url": "https://t.me/bricsnews/20321",
    "section": "geopolitical",
    "title": "JUST IN: 🇺🇸🇮🇷 President Trump says \"we control everything in Iran.\"",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20319",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-24T20:22:48+00:00",
-   "url": "https://t.me/bricsnews/20319",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇨🇺 President Trump reportedly considers killing or capturing Cuba's leaders.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74098",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-24T19:34:06+00:00",
-   "url": "https://t.me/cointelegraph/74098",
-   "section": "crypto",
-   "title": "INSIGHT: Nearly 80% of the global OTC derivatives market consists of interest-rate derivatives, with $669.5 trillion in outstanding notio…",
-   "body": "INSIGHT: Nearly 80% of the global OTC derivatives market consists of interest-rate derivatives, with $669.5 trillion in outstanding notional value.\nMeanwhile, crypto's derivatives markets remain heavily concentrated in perpetual futures.\nWhere is crypto's next major derivatives market likely to emerge?\nhttps://s3-images.ctmedia.io/media/documents/the-missing-risk-layer-cryptos-largest-unbuilt-market.pdf\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20318",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-24T18:40:49+00:00",
-   "url": "https://t.me/bricsnews/20318",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇨🇺 President Trump says decision on US military action against Cuba will come within the next few weeks.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20317",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-24T18:32:31+00:00",
-   "url": "https://t.me/bricsnews/20317",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇺🇺🇦 President Putin says Russia wants \"lasting peace with Ukraine.\"",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20316",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-24T17:41:06+00:00",
-   "url": "https://t.me/bricsnews/20316",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇷🇺🇺🇸 Russian President Putin says Europe and Ukraine interfered in US elections and denies Russia's involvement.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "ninjanewstr/12511",
-   "channel": "ninjanewstr",
-   "source": "Ninja News",
-   "time": "2026-12-24T17:39:20+00:00",
-   "url": "https://t.me/ninjanewstr/12511",
-   "section": "fundamental",
-   "title": "Trump, çekincelerine rağmen kapsamlı ihracat kontrolleri yasasını imzalayacak.",
-   "body": "Çin, yeni ABD ihracat kısıtlamalarına karşı kararlı karşı tedbirler alacağını açıkladı."
-  },
-  {
-   "id": "bricsnews/20315",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-24T16:40:42+00:00",
-   "url": "https://t.me/bricsnews/20315",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇮🇷 Iran releases first-ever footage inside its army's underground FPV drone factories.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20314",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-24T14:06:25+00:00",
-   "url": "https://t.me/bricsnews/20314",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇦🇺🇸 Ukrainian President Zelensky says Ukraine will ask the US to engage Russia to secure a full ceasefire.",
    "body": "@BRICSNews"
   }
  ]
