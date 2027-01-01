@@ -1,6 +1,86 @@
 {
  "posts": [
   {
+   "id": "cointelegraph/74214",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2027-01-01T01:44:38+00:00",
+   "url": "https://t.me/cointelegraph/74214",
+   "section": "crypto",
+   "title": "NOW: Crypto market finishes 2026 mostly in the red.",
+   "body": "$BTC : -43.9%\n$ETH : -46.5%\n$SOL : -52.1%\n$XRP : -59.9%\n$ZEC : +92.6%\n$HYPE : +173.9%\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20491",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2027-01-01T01:21:10+00:00",
+   "url": "https://t.me/bricsnews/20491",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇮🇷 US prepares for strikes against Iran, Fox reports.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74212",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2027-01-01T00:35:06+00:00",
+   "url": "https://t.me/cointelegraph/74212",
+   "section": "crypto",
+   "title": "JUST IN: President Trump to hike tariffs on Canadian-made cars and auto parts to 35%.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20490",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-31T23:08:01+00:00",
+   "url": "https://t.me/bricsnews/20490",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷 Explosions heard in Iran.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20489",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-31T23:03:31+00:00",
+   "url": "https://t.me/bricsnews/20489",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇫🇷 France officially enters 2027.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20488",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-31T22:28:34+00:00",
+   "url": "https://t.me/bricsnews/20488",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺 Russia officially enters 2027",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74210",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2026-12-31T21:08:07+00:00",
+   "url": "https://t.me/cointelegraph/74210",
+   "section": "crypto",
+   "title": "NEW: Binance just landed a full license in Bhutan's Gelephu Mindfulness City.",
+   "body": "Selected users move from its Abu Dhabi entities to Binance Asia on January 1. Balances and open orders stay the same.\nAnyone telling you to transfer funds to \"migrate\" is scamming you.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20487",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2026-12-31T21:00:27+00:00",
+   "url": "https://t.me/bricsnews/20487",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇷🇺🇹🇷🇸🇦 Russia, Turkey, and Saudi Arabia officially enter 2027.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "bricsnews/20486",
    "channel": "bricsnews",
    "source": "BRICS News",
@@ -2039,26 +2119,6 @@
    "section": "crypto",
    "title": "LATEST: Elon Musk says a Grok 4.8 beta will arrive shortly after Christmas, with a model twice its size already in training.",
    "body": "News | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/74099",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-25T00:16:38+00:00",
-   "url": "https://t.me/cointelegraph/74099",
-   "section": "crypto",
-   "title": "JUST IN: President Trump says he'll sign a bill to tighten limits on China's access to advanced US AI chips.",
-   "body": "\"I think it's a bill that can cause lots of problems, but I'm going to sign it.\"\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20321",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-24T22:35:14+00:00",
-   "url": "https://t.me/bricsnews/20321",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇺🇸🇮🇷 President Trump says \"we control everything in Iran.\"",
-   "body": "@BRICSNews"
   }
  ]
 }
