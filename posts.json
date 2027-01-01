@@ -1,6 +1,36 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20495",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2027-01-01T14:11:17+00:00",
+   "url": "https://t.me/bricsnews/20495",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷🇺🇸 Iran to hold talks with regional powers as President Trump weighs military strikes.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20494",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2027-01-01T12:34:55+00:00",
+   "url": "https://t.me/bricsnews/20494",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇰🇵 North Korea celebrates New Year's.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74218",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2027-01-01T12:03:19+00:00",
+   "url": "https://t.me/cointelegraph/74218",
+   "section": "crypto",
+   "title": "ETF FLOWS: US spot ETF net flows in 2026:",
+   "body": "BTC: -$7.36B\nETH: -$1.75B\nSOL: +$624.16M\nXRP: +$591M\nNews | Markets | YouTube"
+  },
+  {
    "id": "cointelegraph/74216",
    "channel": "cointelegraph",
    "source": "Cointelegraph",
@@ -2079,46 +2109,6 @@
    "section": "crypto",
    "title": "What’s on your wishlist this Christmas?",
    "body": "Happy holidays from Cointelegraph! 🎄\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20325",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-25T15:50:04+00:00",
-   "url": "https://t.me/bricsnews/20325",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇰🇷 South Korea hit by AI cyberattack exposing personal data of over 860,000 people.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "bricsnews/20324",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-25T13:10:18+00:00",
-   "url": "https://t.me/bricsnews/20324",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇫🇮🇷🇺 Finland says it shot down a Russian cruise missile.",
-   "body": "@BRICSNews"
-  },
-  {
-   "id": "cointelegraph/74107",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-25T12:53:37+00:00",
-   "url": "https://t.me/cointelegraph/74107",
-   "section": "crypto",
-   "title": "JUST IN: Coinbase confirms a platform exploit led to the theft of corporate funds on Christmas Day.",
-   "body": "The bug is patched, and customer funds are unaffected.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/74106",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-25T11:36:05+00:00",
-   "url": "https://t.me/cointelegraph/74106",
-   "section": "crypto",
-   "title": "TODAY: $BTC surges past $50,000.",
-   "body": "Is the Santa Claus rally finally here?\nNews | Markets | YouTube"
   }
  ]
 }
