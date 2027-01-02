@@ -1,6 +1,216 @@
 {
  "posts": [
   {
+   "id": "bricsnews/20590",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2027-01-02T10:03:25+00:00",
+   "url": "https://t.me/bricsnews/20590",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇫🇷 Air France cancels flights to Dubai, Beirut and Tel Aviv as Iran retaliates against US and Israeli strikes.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74229",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2027-01-02T10:01:26+00:00",
+   "url": "https://t.me/cointelegraph/74229",
+   "section": "crypto",
+   "title": "BIG: Iran has struck Israel and the UAE in retaliatory strikes, after earlier attacks on UAE sites.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20589",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2027-01-02T09:28:18+00:00",
+   "url": "https://t.me/bricsnews/20589",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇨🇳 China condemns US and Israeli strikes on Iran.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20588",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2027-01-02T09:12:43+00:00",
+   "url": "https://t.me/bricsnews/20588",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇶🇦 QatarEnergy says all port operations have been halted until further notice.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20587",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2027-01-02T08:56:17+00:00",
+   "url": "https://t.me/bricsnews/20587",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇮🇷 President Trump says the US struck 159 sites across 27 Iranian provinces.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20586",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2027-01-02T08:39:08+00:00",
+   "url": "https://t.me/bricsnews/20586",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇸🇦 US Embassy in Riyadh, Saudi Arabia, reportedly on fire following an attack.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20585",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2027-01-02T08:25:21+00:00",
+   "url": "https://t.me/bricsnews/20585",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇮🇶 US Embassy in Baghdad targeted in five drone attacks.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20583",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2027-01-02T08:13:50+00:00",
+   "url": "https://t.me/bricsnews/20583",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸 US military suspends protection for ships passing through the Strait of Hormuz.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74228",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2027-01-02T08:03:12+00:00",
+   "url": "https://t.me/cointelegraph/74228",
+   "section": "crypto",
+   "title": "BIG: The Wall Street Journal says Israel has launched a new wave of attacks targeting Iran.",
+   "body": "News | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20582",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2027-01-02T07:32:46+00:00",
+   "url": "https://t.me/bricsnews/20582",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇶🇦🇮🇷 Qatar calls on Iran to halt attacks and return to negotiations.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20581",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2027-01-02T07:25:25+00:00",
+   "url": "https://t.me/bricsnews/20581",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷🇮🇱 Iran launches another ballistic missile attack on Israel.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20579",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2027-01-02T07:18:07+00:00",
+   "url": "https://t.me/bricsnews/20579",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇶 Iraq shuts down its airspace.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20577",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2027-01-02T07:10:23+00:00",
+   "url": "https://t.me/bricsnews/20577",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷🇺🇸🇮🇱 Iranian President Pezeshkian vows a \"crushing\" response to US-Israeli attacks.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20576",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2027-01-02T07:02:10+00:00",
+   "url": "https://t.me/bricsnews/20576",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷🇨🇾 Iranian missile en route to Cyprus intercepted.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20575",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2027-01-02T06:56:55+00:00",
+   "url": "https://t.me/bricsnews/20575",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷🇶🇦 Iran launches drone attack on Qatar.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20574",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2027-01-02T06:49:47+00:00",
+   "url": "https://t.me/bricsnews/20574",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷🇦🇪 Iran launches ballistic missile attack on the UAE.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20573",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2027-01-02T06:44:45+00:00",
+   "url": "https://t.me/bricsnews/20573",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇺🇸🇮🇷 US says Iran was accelerating plans to assassinate President Trump.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20572",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2027-01-02T06:33:46+00:00",
+   "url": "https://t.me/bricsnews/20572",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷 Iranians are out in the streets of Tehran despite US-Israeli attacks.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "bricsnews/20571",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2027-01-02T06:25:11+00:00",
+   "url": "https://t.me/bricsnews/20571",
+   "section": "geopolitical",
+   "title": "JUST IN: US-Israeli strikes target bridge in northwestern Iran.",
+   "body": "@BRICSNews"
+  },
+  {
+   "id": "cointelegraph/74227",
+   "channel": "cointelegraph",
+   "source": "Cointelegraph",
+   "time": "2027-01-02T06:23:03+00:00",
+   "url": "https://t.me/cointelegraph/74227",
+   "section": "crypto",
+   "title": "BREAKING: The Iran war is spreading across the Gulf. Saudi Arabia says it shot down five ballistic missiles fired from Iran.",
+   "body": "The UAE and Kuwait are also responding to attacks.\n$BTC has already dropped as low as $46,346.\nNews | Markets | YouTube"
+  },
+  {
+   "id": "bricsnews/20569",
+   "channel": "bricsnews",
+   "source": "BRICS News",
+   "time": "2027-01-02T06:16:37+00:00",
+   "url": "https://t.me/bricsnews/20569",
+   "section": "geopolitical",
+   "title": "JUST IN: 🇮🇷 International Atomic Energy Agency requests information from Iran regarding nuclear safety following strikes on its facilities.",
+   "body": "@BRICSNews"
+  },
+  {
    "id": "bricsnews/20549",
    "channel": "bricsnews",
    "source": "BRICS News",
@@ -2399,36 +2609,6 @@
    "section": "crypto",
    "title": "REGULATION: Tether and Circle just sat down with Thailand's central bank and SEC.",
    "body": "A plan to block stablecoin transfers to other people's wallets may be softened.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/74111",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-26T10:01:09+00:00",
-   "url": "https://t.me/cointelegraph/74111",
-   "section": "crypto",
-   "title": "BIG: $289M in staked $ETH reportedly went offline two days before Lido disclosed the breach.",
-   "body": "Lido hasn't confirmed the figure.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "cointelegraph/74109",
-   "channel": "cointelegraph",
-   "source": "Cointelegraph",
-   "time": "2026-12-26T05:40:46+00:00",
-   "url": "https://t.me/cointelegraph/74109",
-   "section": "crypto",
-   "title": "BIG: North Korean hackers used Gemini, Claude, ChatGPT and Grok in a $400M+ crypto theft scheme, per the WSJ.",
-   "body": "Even the hackers have AI assistants now.\nNews | Markets | YouTube"
-  },
-  {
-   "id": "bricsnews/20330",
-   "channel": "bricsnews",
-   "source": "BRICS News",
-   "time": "2026-12-26T05:14:01+00:00",
-   "url": "https://t.me/bricsnews/20330",
-   "section": "geopolitical",
-   "title": "JUST IN: 🇨🇺🇺🇸 Cuban military forces mobilize in Camaguey and camouflaged rocket launchers placed around Guantanamo amid US threats.",
-   "body": "@BRICSNews"
   }
  ]
 }
